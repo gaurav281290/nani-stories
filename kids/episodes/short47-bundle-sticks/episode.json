@@ -1,0 +1,261 @@
+{
+  "slug": "short47-bundle-sticks",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "आम गिनो!",
+    "en": "Count the mangoes!"
+  },
+  "thumbTitle": {
+    "hi": "आम गिनो!",
+    "en": "Count the mangoes!"
+  },
+  "source": "Original counting Short for our retelling of The Bundle of Sticks (Retold in our own words from Aesop's fable The Old Man and His Sons, or The Bundle of Sticks (Aesop's Fables, public domain).).",
+  "musicSeed": 647,
+  "thumbFrom": 4,
+  "bank": "06-bundle-sticks.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ हरिया किसान। चलो, मेरे साथ आम गिनो!",
+        "en": "Namaste! I am Hariya the farmer. Come, count the mangoes with me!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.82,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 2.05,
+          "n": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "खट खट! एक आम! एक!",
+        "en": "One mango! One!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.82,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 2.05,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "दो आम! एक, दो!",
+        "en": "Two mangoes! One, Two!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.82,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 2.05,
+          "n": [
+            2,
+            2
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "तीन आम! एक, दो, तीन!",
+        "en": "Three mangoes! One, Two, Three!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.82,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 2.05,
+          "n": [
+            3,
+            3
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "चार आम! एक, दो, तीन, चार! वाह!",
+        "en": "Four mangoes! One, Two, Three, Four! Wow!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.82,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 2.05,
+          "n": [
+            4,
+            4
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "sparkles",
+          "x": 0.5,
+          "y": 0.45,
+          "s": 1.2,
+          "at": 0.5
+        }
+      ],
+      "minSec": 4.6
+    },
+    {
+      "text": {
+        "hi": "एक लकड़ी टूटी, पर गट्ठर क्यों नहीं? पूरी कहानी नानी के साथ देखो!",
+        "en": "One stick broke, so why not the bundle? Watch the full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.3,
+          "y": 0.97,
+          "s": 1.3,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.42,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    }
+  ]
+}
