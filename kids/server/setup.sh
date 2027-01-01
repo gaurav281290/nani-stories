@@ -17,8 +17,8 @@ fi
 # code and programs belong to root; the uploader may only write its own data folders
 chown root:root /opt/nani; chown -R root:root /opt/nani/repo /opt/nani/venv
 chown -R nani:nani /opt/nani/profile /opt/nani/work /opt/nani/vnc /opt/nani/state; chmod 700 /opt/nani/vnc /opt/nani/profile
-if [ ! -s /opt/nani/state/Xauthority ]; then touch /opt/nani/state/Xauthority; xauth -q -f /opt/nani/state/Xauthority add :98 . "$(mcookie)"; fi
-chown nani:nani /opt/nani/state/Xauthority; chmod 600 /opt/nani/state/Xauthority
+# the screen key is made by the uploader user itself (no root file work in its folder; the key never appears in a command line)
+sudo -u nani bash -c 'umask 077; [ -s /opt/nani/state/Xauthority ] || printf "add :98 . %s\n" "$(mcookie)" | xauth -q -f /opt/nani/state/Xauthority source -'
 cp /opt/nani/repo/kids/server/nani-*.service /opt/nani/repo/kids/server/nani-*.timer /etc/systemd/system/
 systemctl daemon-reload
 systemctl enable --now nani-guard.service
