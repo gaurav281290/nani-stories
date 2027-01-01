@@ -34,8 +34,8 @@ from finish_video import add_subs, set_thumb  # noqa: E402
 
 KIDS = Path(__file__).resolve().parent.parent
 CDP = "http://127.0.0.1:9334"
-SHOTS = KIDS / "logs" / "upload-shots"
-LEDGER = KIDS / "uploads.csv"
+SHOTS = Path(os.environ.get("NANI_SHOTS", KIDS / "logs" / "upload-shots"))
+LEDGER = Path(os.environ.get("NANI_LEDGER", KIDS / "uploads.csv"))
 
 
 def already_uploaded(slug: str, lang: str) -> bool:

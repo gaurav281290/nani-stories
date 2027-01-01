@@ -7,12 +7,13 @@ Prints one line: thumb=ok|skip|fail subs=ok|skip|fail
 """
 import argparse
 import asyncio
+import os
 from pathlib import Path
 
 from playwright.async_api import async_playwright
 
 CDP = "http://127.0.0.1:9334"
-SHOTS = Path(__file__).resolve().parent.parent / "logs" / "upload-shots"
+SHOTS = Path(os.environ.get("NANI_SHOTS", Path(__file__).resolve().parent.parent / "logs" / "upload-shots"))
 
 
 async def set_thumb(ctx, vid, thumb):

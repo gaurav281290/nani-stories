@@ -2,6 +2,7 @@
 Description=Nani's Story Garden uploader tick (GitHub releases -> YouTube, Made for kids, public)
 After=network-online.target nani-xvfb.service
 Wants=nani-xvfb.service
+Requires=nani-guard.service
 
 [Service]
 Type=oneshot
@@ -10,7 +11,8 @@ WorkingDirectory=/opt/nani/repo
 Environment=NANI_HOME=/opt/nani
 Environment=NANI_PROFILE=/opt/nani/profile
 Environment=DISPLAY=:98
-ExecStartPre=/usr/bin/git -C /opt/nani/repo pull -q --ff-only
+Environment=XAUTHORITY=/opt/nani/state/Xauthority
+ExecStartPre=+/usr/bin/git -C /opt/nani/repo pull -q --ff-only
 ExecStart=/opt/nani/venv/bin/python kids/pipeline/cloud_publisher.py
 TimeoutStartSec=90min
 MemoryMax=700M

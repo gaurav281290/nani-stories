@@ -11,6 +11,7 @@ the checks and is never uploaded. The list of used stories lives in kids/bank/us
 """
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -39,15 +40,25 @@ def cmd_next():
     if not todo:
         todo = autorun.compose_next()
     names = [d.name for d in todo]
+    for n in names:  # only plain episode names go on to the next steps
+        if not re.fullmatch(r"(ep|short)\d+-[a-z0-9-]+", n):
+            sys.exit(f"unexpected episode name: {n!r}")
     output("episodes", " ".join(names))
     output("any", "yes" if names else "no")
     if not names:
         print("the story bank is empty: add stories to kids/bank/ (see AUTONOMY.md)")
 
 
+def safe(dirs):
+    for n in dirs:
+        if not re.fullmatch(r"(ep|short)\d+-[a-z0-9-]+", n):
+            sys.exit(f"unexpected episode name: {n!r}")
+    return dirs
+
+
 def cmd_check(dirs):
     bad = False
-    for name in dirs:
+    for name in safe(dirs):
         d = EP / name
         vlogs = sorted((KIDS / "cache/voice").glob(f"log-part-*-{name}.txt"))
         with open(d / "render.log", "a") as f:  # voice warnings from the 8 voice computers
@@ -67,7 +78,7 @@ def cmd_check(dirs):
 
 
 def cmd_release(dirs):
-    for name in dirs:
+    for name in safe(dirs):
         d = EP / name
         ep = autorun.load(d / "episode.json")
         r = ep["renders"]["hi"]

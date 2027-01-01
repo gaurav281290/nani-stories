@@ -1,9 +1,11 @@
 [Unit]
+Requires=nani-guard.service
+After=nani-guard.service
 Description=Virtual display :98 for the Nani's Story Garden uploader's Chrome
 
 [Service]
 User=nani
-ExecStart=/usr/bin/Xvfb :98 -screen 0 1400x900x24 -nolisten tcp
+ExecStart=/usr/bin/Xvfb :98 -screen 0 1400x900x24 -nolisten tcp -auth /opt/nani/state/Xauthority
 MemoryMax=200M
 Restart=on-failure
 

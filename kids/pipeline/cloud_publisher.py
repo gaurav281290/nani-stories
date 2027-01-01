@@ -26,10 +26,12 @@ PIPE = Path(__file__).resolve().parent
 KIDS = PIPE.parent
 HOME = Path(os.environ.get("NANI_HOME", "/opt/nani"))
 WORK = HOME / "work"
-STATE = HOME / "state.json"
+DATA = HOME / "state"
+STATE = DATA / "state.json"
 REPO = os.environ.get("NANI_REPO", "gaurav281290/nani-stories")
 PY = sys.executable
-ENV = {**os.environ, "NANI_CHROME": str(PIPE / "nani_chrome_linux.sh"), "PYTHONUNBUFFERED": "1"}
+ENV = {**os.environ, "NANI_CHROME": str(PIPE / "nani_chrome_linux.sh"), "PYTHONUNBUFFERED": "1",
+       "NANI_LEDGER": str(HOME / "state" / "uploads.csv"), "NANI_SHOTS": str(HOME / "state" / "shots")}
 MAX_TRIES = 3
 
 
@@ -149,13 +151,13 @@ def tick():
 
 
 def main():
-    HOME.mkdir(parents=True, exist_ok=True)
-    WORK.mkdir(exist_ok=True)
+    WORK.mkdir(parents=True, exist_ok=True)
+    DATA.mkdir(parents=True, exist_ok=True)
     if "--status" in sys.argv:
         for tag, st in load_state().items():
             print(f"{tag}: {'PUBLIC' if st.get('public') else 'not public yet'} {st.get('url', '')} tries={st.get('tries', 0)}")
         return
-    with open(HOME / ".lock", "w") as lk:
+    with open(DATA / ".lock", "w") as lk:
         try:
             fcntl.flock(lk, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:

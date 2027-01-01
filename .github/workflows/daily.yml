@@ -21,10 +21,11 @@ jobs:
         run: python3 kids/pipeline/cloud.py next
       - name: remember the used story
         if: steps.next.outputs.any == 'yes'
+        env: { EPISODES: "${{ steps.next.outputs.episodes }}" }
         run: |
           git config user.name "Nani's Story Garden"; git config user.email "nani@users.noreply.github.com"
           git add kids/bank kids/episodes
-          git diff --cached --quiet || { git commit -qm "Story for $(date -u +%F): ${{ steps.next.outputs.episodes }}"; git push -q; }
+          git diff --cached --quiet || { git commit -qm "Story for $(date -u +%F): $EPISODES"; git push -q; }
   voice:
     needs: pick
     if: needs.pick.outputs.any == 'yes'

@@ -1,0 +1,13 @@
+[Unit]
+Description=Only the nani uploader may talk to the Nani Chrome control port 9334 (other users on this server are refused)
+Before=nani-xvfb.service nani-publisher.service
+After=network-pre.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c 'iptables -C OUTPUT -o lo -p tcp --dport 9334 -m owner ! --uid-owner nani -j REJECT 2>/dev/null || iptables -I OUTPUT 1 -o lo -p tcp --dport 9334 -m owner ! --uid-owner nani -j REJECT'
+ExecStop=/bin/sh -c 'iptables -D OUTPUT -o lo -p tcp --dport 9334 -m owner ! --uid-owner nani -j REJECT || true'
+
+[Install]
+WantedBy=multi-user.target
