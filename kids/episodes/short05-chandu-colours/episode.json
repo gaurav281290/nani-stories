@@ -1,0 +1,286 @@
+{
+  "slug": "short05-chandu-colours",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Learn colours with Chandu!",
+    "hi": "चंदू के साथ रंग सीखो!"
+  },
+  "thumbTitle": {
+    "en": "Colours with Chandu!",
+    "hi": "चंदू के साथ रंग!"
+  },
+  "source": "Original colours short based on our retelling of the public-domain Panchatantra tale 'The Blue Jackal'.",
+  "musicSeed": 53,
+  "thumbScene": "jackal",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste! I am Chandu the jackal. My colour is brown.",
+        "hi": "नमस्ते! मैं हूँ चंदू सियार। मेरा रंग है भूरा।"
+      },
+      "bg": "village",
+      "mood": "day",
+      "minSec": 4.5,
+      "cam": {
+        "zoom": [
+          1.12,
+          1
+        ],
+        "x": 0.45,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.45,
+          "y": 0.8,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Look, three tubs of colour! Let's learn colours together!",
+        "hi": "देखो, रंगों के तीन टब! चलो, साथ में रंग सीखें!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "vat",
+          "x": 0.18,
+          "y": 0.95,
+          "s": 0.95,
+          "color": "#f03e3e"
+        },
+        {
+          "what": "vat",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 0.95,
+          "color": "#fcc419"
+        },
+        {
+          "what": "vat",
+          "x": 0.8200000000000001,
+          "y": 0.95,
+          "s": 0.95,
+          "color": "#3b5bdb"
+        },
+        {
+          "what": "bulb",
+          "x": 0.72,
+          "y": 0.48,
+          "s": 1.1,
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "First tub, splash! What colour am I now? Red!",
+        "hi": "पहला टब, छपाक! अब मैं किस रंग का हूँ? लाल!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "minSec": 6,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.2,
+          "action": "run",
+          "jumpTo": {
+            "x": 0.7,
+            "y": 0.84
+          },
+          "vanishAt": 0.56
+        },
+        {
+          "who": "jackal",
+          "x": 0.32,
+          "y": 0.86,
+          "s": 1.25,
+          "action": "happy",
+          "tint": "#f03e3e",
+          "appearAt": 0.66
+        }
+      ],
+      "props": [
+        {
+          "what": "vat",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.3,
+          "color": "#f03e3e"
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.76,
+          "s": 1.6,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Second tub, splash! What colour now? Yellow!",
+        "hi": "दूसरा टब, छपाक! अब किस रंग का? पीला!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "minSec": 6,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.2,
+          "action": "run",
+          "jumpTo": {
+            "x": 0.7,
+            "y": 0.84
+          },
+          "vanishAt": 0.56
+        },
+        {
+          "who": "jackal",
+          "x": 0.32,
+          "y": 0.86,
+          "s": 1.25,
+          "action": "happy",
+          "tint": "#fcc419",
+          "appearAt": 0.66
+        }
+      ],
+      "props": [
+        {
+          "what": "vat",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.76,
+          "s": 1.6,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Third tub, splash! And now? Blue! A blue jackal!",
+        "hi": "तीसरा टब, छपाक! और अब? नीला! नीला सियार!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "minSec": 6,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.2,
+          "action": "run",
+          "jumpTo": {
+            "x": 0.7,
+            "y": 0.84
+          },
+          "vanishAt": 0.56
+        },
+        {
+          "who": "jackal",
+          "x": 0.32,
+          "y": 0.86,
+          "s": 1.25,
+          "action": "happy",
+          "tint": "#3b5bdb",
+          "appearAt": 0.66
+        }
+      ],
+      "props": [
+        {
+          "what": "vat",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.3,
+          "color": "#3b5bdb"
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.76,
+          "s": 1.6,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Watch the full story of the Blue Jackal with Nani!",
+        "hi": "नीले सियार की पूरी कहानी नानी के साथ देखो!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.45,
+          "y": 0.8,
+          "s": 1.5,
+          "action": "proud",
+          "tint": "#3b5bdb",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.1,
+          "y": 0.82,
+          "s": 1.2
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.82,
+          "s": 1.1
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short05-chandu-colours/hi/short05-chandu-colours-hi.mp4",
+      "thumb": "kids/episodes/short05-chandu-colours/hi/thumb.png",
+      "sheet": "kids/episodes/short05-chandu-colours/hi/sheet.jpg",
+      "seconds": 35,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/HcH85OZ6QaM",
+      "visibility": "public"
+    }
+  }
+}

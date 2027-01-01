@@ -1,0 +1,938 @@
+{
+  "slug": "ep12-jackal-drum",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Jackal and the Drum",
+    "hi": "सियार और ढोल"
+  },
+  "thumbTitle": {
+    "en": "The Jackal and the Drum",
+    "hi": "सियार और ढोल"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), 'The Jackal and the Drum'. Softened: no battlefield; the jackal goes to look with his friends, and they find jamuns.",
+  "musicSeed": 121,
+  "thumbScene": "drum",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी चंदू सियार की कहानी, जिसने जंगल में एक अजीब आवाज़ सुनी!",
+        "en": "Namaste, children! Today Nani will tell the story of Chandu the jackal, who heard a strange sound in the forest!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में चंदू सियार रहता था। एक दिन उसे बहुत भूख लगी।",
+        "en": "In a forest lived Chandu the jackal. One day he was very hungry."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "वह खाना ढूँढने निकला। इधर देखा, उधर देखा, पर कुछ नहीं मिला।",
+        "en": "He went out to look for food. He looked here, he looked there, but found nothing."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "walk",
+          "to": {
+            "x": 0.66,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी दूर से एक आवाज़ आई। ढम! ढम! ढम!",
+        "en": "Just then, a sound came from far away. Dham! Dham! Dham!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "soundwaves",
+          "x": 1,
+          "y": 0.55,
+          "s": 1.3,
+          "beatsEnd": [
+            0.2,
+            0.95,
+            1.7
+          ],
+          "beats": [
+            4.16,
+            4.91,
+            5.66
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चंदू डर गया। बाप रे! इतनी बड़ी आवाज़! ज़रूर कोई बहुत बड़ा जानवर होगा!",
+        "en": "Chandu got scared. Oh my! Such a big sound! It must be a very big animal!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.34,
+          "y": 0.9,
+          "s": 1.45,
+          "action": "scared",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "noisebubble",
+          "x": 0.71,
+          "y": 0.36,
+          "s": 1.25,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वह भागा, और एक झाड़ी के पीछे छिप गया।",
+        "en": "He ran, and hid behind a bush."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.85,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "run",
+          "flip": true,
+          "to": {
+            "x": 0.36,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bush",
+          "x": 0.35,
+          "y": 0.89,
+          "s": 1.9,
+          "top": true
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "वहाँ गोलू खरगोश और चीकू बंदर भी छिपे थे। गोलू बोला, भागो चंदू, भागो!",
+        "en": "Golu the rabbit and Chiku the monkey were hiding there too. Golu said, Run, Chandu, run!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.26,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "scared"
+        },
+        {
+          "who": "hare",
+          "x": 0.62,
+          "y": 0.89,
+          "s": 1.4,
+          "action": "scared",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "scared",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ढम! ढम! ढम! आवाज़ फिर आई। तीनों काँपने लगे।",
+        "en": "Dham! Dham! Dham! The sound came again. All three began to tremble."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.24,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "scared"
+        },
+        {
+          "who": "hare",
+          "x": 0.48,
+          "y": 0.89,
+          "s": 1.4,
+          "action": "scared"
+        },
+        {
+          "who": "monkey",
+          "x": 0.67,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "soundwaves",
+          "x": 1.02,
+          "y": 0.5,
+          "s": 1.3,
+          "beatsEnd": [
+            0.2,
+            0.95,
+            1.7
+          ],
+          "beats": [
+            4.48,
+            5.23,
+            5.98
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर चंदू ने सोचा, हमने तो उसे देखा ही नहीं। फिर बिना देखे क्यों डरें?",
+        "en": "But Chandu thought, We have not even seen it. So why be scared without looking?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bulb",
+          "x": 0.63,
+          "y": 0.38,
+          "s": 0.9,
+          "at": 0.45
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.02,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "वह बोला, चलो दोस्तों! हम सब साथ मिलकर देखते हैं।",
+        "en": "He said, Come, friends! Let us all go and look together."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "proud",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.62,
+          "y": 0.89,
+          "s": 1.4,
+          "action": "idle",
+          "flip": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तीनों धीरे-धीरे चले। चुपके-चुपके, दबे पाँव।",
+        "en": "The three walked slowly. Quietly, quietly, on tiptoe."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "walk",
+          "to": {
+            "x": 0.68,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.89,
+          "s": 1.3,
+          "action": "walk",
+          "to": {
+            "x": 0.48,
+            "y": 0.89
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0.04,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "walk",
+          "to": {
+            "x": 0.3,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "उन्होंने झाड़ी के पीछे से झाँका। और वहाँ क्या था?",
+        "en": "They peeked from behind a bush. And what was there?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.1,
+          "y": 0.82,
+          "s": 1.35,
+          "action": "idle"
+        },
+        {
+          "who": "jackal",
+          "x": 0.3,
+          "y": 0.82,
+          "s": 1.35,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.52,
+          "y": 0.82,
+          "s": 1.2,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.1,
+          "y": 0.87,
+          "s": 1.15,
+          "top": true
+        },
+        {
+          "what": "bush",
+          "x": 0.27,
+          "y": 0.885,
+          "s": 1.3,
+          "top": true
+        },
+        {
+          "what": "bush",
+          "x": 0.48,
+          "y": 0.87,
+          "s": 1.25,
+          "top": true
+        },
+        {
+          "what": "thinkbubble",
+          "x": 0.78,
+          "y": 0.36,
+          "s": 1.2,
+          "kind": "q",
+          "at": 0.5
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "अरे! वहाँ तो बस एक बड़ा सा ढोल रखा था!",
+        "en": "Oh! There was only a big drum sitting there!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.2,
+          "y": 0.83,
+          "s": 1.25,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "drumtree",
+          "x": 0.56,
+          "y": 0.83,
+          "s": 1.08
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.55,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "जब हवा चलती, तो पेड़ की डाली ढोल पर लगती। ढम! ढम! ढम!",
+        "en": "When the wind blew, the branch of the tree hit the drum. Dham! Dham! Dham!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "drumtree",
+          "x": 0.45,
+          "y": 0.83,
+          "s": 1.1,
+          "kind": "wind",
+          "beats": [
+            1,
+            5.08,
+            5.83,
+            6.58
+          ],
+          "beatsEnd": [
+            0.2,
+            0.95,
+            1.7
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तीनों ज़ोर से हँस पड़े। हा हा हा! हम एक ढोल से डर गए!",
+        "en": "All three burst out laughing. Ha ha ha! We were scared of a drum!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.1,
+          "y": 0.83,
+          "s": 1.35,
+          "action": "laugh"
+        },
+        {
+          "who": "jackal",
+          "x": 0.31,
+          "y": 0.83,
+          "s": 1.35,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.87,
+          "y": 0.83,
+          "s": 1.25,
+          "action": "laugh",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "drum",
+          "x": 0.63,
+          "y": 0.83,
+          "s": 1.45
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब चंदू ने ढोल बजाया, और गोलू और चीकू खूब नाचे!",
+        "en": "Now Chandu played the drum, and Golu and Chiku danced and danced!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.27,
+          "y": 0.83,
+          "s": 1.45,
+          "action": "drum"
+        },
+        {
+          "who": "hare",
+          "x": 0.66,
+          "y": 0.83,
+          "s": 1.45,
+          "action": "happy"
+        },
+        {
+          "who": "monkey",
+          "x": 0.86,
+          "y": 0.83,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "drum",
+          "x": 0.44,
+          "y": 0.835,
+          "s": 1.04,
+          "beats": [
+            0.4,
+            1,
+            1.6,
+            1.9,
+            2.2,
+            2.8,
+            3.4,
+            4,
+            4.3,
+            4.6,
+            5.2
+          ]
+        }
+      ],
+      "minSec": 5.8
+    },
+    {
+      "text": {
+        "hi": "पास में एक जामुन का पेड़ भी था। सबने पेट भर कर मीठे जामुन खाए।",
+        "en": "Nearby there was a jamun tree too. Everyone ate sweet jamuns until they were full."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "happy"
+        },
+        {
+          "who": "hare",
+          "x": 0.4,
+          "y": 0.89,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "monkey",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "throw",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.85,
+          "y": 0.9,
+          "s": 1
+        }
+      ],
+      "drops": {
+        "n": 3,
+        "fruit": "jamun",
+        "from": {
+          "x": 0.8,
+          "y": 0.5
+        },
+        "to": {
+          "x": 0.42,
+          "y": 0.74
+        }
+      }
+    },
+    {
+      "text": {
+        "hi": "चंदू बोला, अगर मैं डरकर भाग जाता, तो न ढोल मिलता, न जामुन!",
+        "en": "Chandu said, If I had run away in fear, I would have found no drum and no jamuns!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "proud",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "drum",
+          "x": 0.74,
+          "y": 0.83,
+          "s": 1.4
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.45,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? बिना देखे मत डरो! और डर लगे, तो किसी बड़े को साथ ले जाओ।",
+        "en": "So children, what did we learn? Don't be scared before you look! And if you feel scared, take a grown-up with you."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 0.85,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "पहले देखो, फिर समझो!",
+        "en": "Look first, then decide!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 0.85,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.97,
+          "s": 0.5
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep12-jackal-drum/hi/ep12-jackal-drum-hi.mp4",
+      "thumb": "kids/episodes/ep12-jackal-drum/hi/thumb.png",
+      "sheet": "kids/episodes/ep12-jackal-drum/hi/sheet.jpg",
+      "seconds": 119,
+      "status": "uploaded",
+      "url": "https://youtu.be/fVc1hP4dE4k",
+      "visibility": "public"
+    }
+  }
+}

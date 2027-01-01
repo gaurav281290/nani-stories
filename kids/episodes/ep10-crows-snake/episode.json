@@ -1,0 +1,1063 @@
+{
+  "slug": "ep10-crows-snake",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Crows and the Snake",
+    "hi": "कौआ और साँप"
+  },
+  "thumbTitle": {
+    "en": "The Crows and the Snake",
+    "hi": "कौआ और साँप"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Arthur W. Ryder, 1925), 'How the Crow-Hen Killed the Black Snake'. Softened: no eggs are lost, the snake is only chased away, and the crow returns the necklace and says sorry.",
+  "musicSeed": 101,
+  "thumbScene": "crowsnake",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी चतुर कौए और साँप की कहानी!",
+        "en": "Namaste, children! Today Nani has a story about a clever crow and a snake!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक बड़े पेड़ पर कालू कौआ और कजरी रहते थे।",
+        "en": "In a big tree lived Kalu the crow and his wife Kajri."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.347,
+          "y": 0.46499999999999997,
+          "s": 0.78,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "kajri",
+          "x": 0.562,
+          "y": 0.473,
+          "s": 0.78,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "empty"
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.86,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.42,
+        "y": 0.45
+      }
+    },
+    {
+      "text": {
+        "hi": "उनके घोंसले में तीन प्यारे अंडे थे।",
+        "en": "In their nest were three lovely eggs."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.347,
+          "y": 0.46499999999999997,
+          "s": 0.78,
+          "action": "idle"
+        },
+        {
+          "who": "kajri",
+          "x": 0.562,
+          "y": 0.473,
+          "s": 0.78,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.35,
+          1.55
+        ],
+        "x": 0.46,
+        "y": 0.4
+      }
+    },
+    {
+      "text": {
+        "hi": "एक दिन पेड़ के नीचे एक साँप रहने आया। सर सर सर!",
+        "en": "One day a snake came to live under the tree. Sss sss sss!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.347,
+          "y": 0.46499999999999997,
+          "s": 0.78,
+          "action": "think"
+        },
+        {
+          "who": "kajri",
+          "x": 0.562,
+          "y": 0.473,
+          "s": 0.78,
+          "action": "sad",
+          "flip": true
+        },
+        {
+          "who": "snake",
+          "x": 1,
+          "y": 0.88,
+          "s": 1,
+          "action": "slither",
+          "flip": true,
+          "to": {
+            "x": 0.62,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "साँप बोला, मुझे भूख लगी है। मैं ये अंडे खाऊँगा!",
+        "en": "The snake said, I am hungry. I will eat these eggs!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.347,
+          "y": 0.46499999999999997,
+          "s": 0.78,
+          "action": "sad"
+        },
+        {
+          "who": "kajri",
+          "x": 0.562,
+          "y": 0.473,
+          "s": 0.78,
+          "action": "sad",
+          "flip": true
+        },
+        {
+          "who": "snake",
+          "x": 0.75,
+          "y": 0.88,
+          "s": 1.05,
+          "action": "tall",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.5,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "hi": "काँव काँव! भागो यहाँ से! कालू और कजरी ने अंडे बचा लिए।",
+        "en": "Caw caw! Go away from here! Kalu and Kajri saved the eggs."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.56,
+          "y": 0.4,
+          "s": 1,
+          "action": "fly",
+          "talk": true
+        },
+        {
+          "who": "kajri",
+          "x": 0.83,
+          "y": 0.42,
+          "s": 1,
+          "action": "fly",
+          "flip": true
+        },
+        {
+          "who": "snake",
+          "x": 0.68,
+          "y": 0.88,
+          "s": 1,
+          "action": "scared",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर साँप रोज़ आता था। कजरी बहुत डर गई।",
+        "en": "But the snake came back every day. Kajri was very scared."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.347,
+          "y": 0.46499999999999997,
+          "s": 0.78,
+          "action": "sad"
+        },
+        {
+          "who": "kajri",
+          "x": 0.562,
+          "y": 0.473,
+          "s": 0.78,
+          "action": "sad",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "snake",
+          "x": 0.68,
+          "y": 0.88,
+          "s": 1,
+          "action": "laugh",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कालू अपने दोस्त चंदू सियार के पास गया।",
+        "en": "Kalu went to his friend, Chandu the jackal."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.05,
+          "y": 0.45,
+          "s": 1.2,
+          "action": "fly",
+          "to": {
+            "x": 0.4,
+            "y": 0.6
+          }
+        },
+        {
+          "who": "jackal",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चंदू बोला, लड़ो मत। दिमाग से काम लो!",
+        "en": "Chandu said, Don't fight. Use your brain!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "think"
+        },
+        {
+          "who": "jackal",
+          "x": 0.66,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "चंदू ने कालू को एक तरकीब बताई। अरे वाह!",
+        "en": "Chandu told Kalu a clever plan. Oh, wonderful!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "jackal",
+          "x": 0.62,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bulb",
+          "x": 0.47,
+          "y": 0.33,
+          "s": 0.9,
+          "at": 0.35
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.5,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "hi": "कालू उड़कर राजा के महल पहुँचा।",
+        "en": "Kalu flew to the king's palace."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.02,
+          "y": 0.4,
+          "s": 1.2,
+          "action": "fly",
+          "to": {
+            "x": 0.36,
+            "y": 0.5
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.67,
+          "y": 0.8,
+          "s": 0.95
+        },
+        {
+          "what": "flower",
+          "x": 0.1,
+          "y": 0.93,
+          "s": 1.2
+        },
+        {
+          "what": "flower",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.2,
+          "color": "#f06595"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वहाँ रानी का सोने का हार रखा था। चम चम चम!",
+        "en": "The queen's golden necklace was lying there. Shine, shine, shine!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.24,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "think"
+        },
+        {
+          "who": "rani",
+          "x": 0.85,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "jeweltable",
+          "x": 0.55,
+          "y": 0.86,
+          "s": 1.25,
+          "kind": "necklace"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "कालू ने हार उठाया, और उड़ गया! फुर्र!",
+        "en": "Kalu picked up the necklace and flew away! Whoosh!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.6,
+          "s": 1.35,
+          "action": "fly",
+          "necklace": true,
+          "flip": true,
+          "to": {
+            "x": 0.2,
+            "y": 0.4
+          }
+        },
+        {
+          "who": "rani",
+          "x": 0.84,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "jeweltable",
+          "x": 0.55,
+          "y": 0.86,
+          "s": 1.25
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रानी बोली, अरे! मेरा हार! पकड़ो उस कौए को!",
+        "en": "The queen said, Oh! My necklace! Catch that crow!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "rani",
+          "x": 0.62,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "point",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "guard",
+          "x": 0.86,
+          "y": 0.89,
+          "s": 1.2,
+          "action": "surprised",
+          "flip": true
+        },
+        {
+          "who": "guard2",
+          "x": 0.2,
+          "y": 0.89,
+          "s": 1.2,
+          "action": "surprised"
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 0.6
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.6,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "hi": "सिपाही कालू के पीछे दौड़े। भागो, भागो!",
+        "en": "The guards ran after Kalu. Run, run!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.38,
+          "s": 1.25,
+          "action": "fly",
+          "necklace": true,
+          "to": {
+            "x": 0.68,
+            "y": 0.34
+          }
+        },
+        {
+          "who": "guard",
+          "x": 0.22,
+          "y": 0.89,
+          "s": 1.15,
+          "action": "run",
+          "to": {
+            "x": 0.52,
+            "y": 0.89
+          }
+        },
+        {
+          "who": "guard2",
+          "x": 0.04,
+          "y": 0.89,
+          "s": 1.15,
+          "action": "run",
+          "to": {
+            "x": 0.3,
+            "y": 0.89
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "dust",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "कालू ने हार साँप के बिल में डाल दिया। छन्न!",
+        "en": "Kalu dropped the necklace into the snake's hole. Clink!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.335,
+          "y": 0.43,
+          "s": 1.15,
+          "action": "fly",
+          "necklace": true,
+          "vanishAt": 0.45
+        },
+        {
+          "who": "crow",
+          "x": 0.335,
+          "y": 0.43,
+          "s": 1.15,
+          "action": "fly",
+          "appearAt": 0.45,
+          "to": {
+            "x": 0.62,
+            "y": 0.36
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1,
+          "kind": "none"
+        },
+        {
+          "what": "necklace",
+          "x": 0.3,
+          "y": 0.82,
+          "s": 0.75,
+          "at": 0.45,
+          "top": true
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "सिपाही आए। अरे! यहाँ तो साँप है!",
+        "en": "The guards came. Oh! There is a snake here!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "guard",
+          "x": 0.62,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "surprised",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "guard2",
+          "x": 0.84,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "surprised",
+          "flip": true
+        },
+        {
+          "who": "snake",
+          "x": 0.34,
+          "y": 0.89,
+          "s": 0.85,
+          "action": "angry"
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.14,
+          "y": 0.86,
+          "s": 1,
+          "kind": "none|loot"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उन्होंने लाठी बजाई। ठक ठक ठक! साँप दूर भाग गया!",
+        "en": "They banged their sticks. Thud thud thud! The snake ran far away!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "guard",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "thump"
+        },
+        {
+          "who": "guard2",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "thump"
+        },
+        {
+          "who": "snake",
+          "x": 0.69,
+          "y": 0.89,
+          "s": 0.95,
+          "action": "scared",
+          "flip": true,
+          "vanishAt": 0.35
+        },
+        {
+          "who": "snake",
+          "x": 0.4,
+          "y": 0.89,
+          "s": 0.95,
+          "action": "flee",
+          "to": {
+            "x": 1.25,
+            "y": 0.89
+          },
+          "appearAt": 0.35
+        }
+      ],
+      "props": [
+        {
+          "what": "dust",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "रानी को हार मिल गया। कालू बोला, माफ़ करना रानी जी!",
+        "en": "The queen got her necklace back. Kalu said, I am sorry, dear queen!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "rani",
+          "x": 0.62,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "happy",
+          "flip": true,
+          "necklace": true
+        },
+        {
+          "who": "guard",
+          "x": 0.86,
+          "y": 0.89,
+          "s": 1.15,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.1,
+          "y": 0.93,
+          "s": 1.2
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.45,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "फिर अंडों से तीन नन्हे बच्चे निकले। चीं चीं चीं!",
+        "en": "Then three tiny chicks came out of the eggs. Cheep cheep cheep!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.347,
+          "y": 0.46499999999999997,
+          "s": 0.78,
+          "action": "happy"
+        },
+        {
+          "who": "kajri",
+          "x": 0.562,
+          "y": 0.473,
+          "s": 0.78,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "chicks"
+        }
+      ],
+      "minSec": 5,
+      "cam": {
+        "zoom": [
+          1.35,
+          1.6
+        ],
+        "x": 0.46,
+        "y": 0.4
+      }
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? मुश्किल आए, तो डरो मत। दिमाग से काम लो!",
+        "en": "So children, what did we learn? When trouble comes, don't be afraid. Use your brain!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.05,
+          "action": "idle"
+        },
+        {
+          "who": "kajri",
+          "x": 0.89,
+          "y": 0.86,
+          "s": 1.05,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.97,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "डरो मत, दिमाग लगाओ!",
+        "en": "Don't fear, think!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.05,
+          "action": "happy"
+        },
+        {
+          "who": "kajri",
+          "x": 0.89,
+          "y": 0.86,
+          "s": 1.05,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep10-crows-snake/hi/ep10-crows-snake-hi.mp4",
+      "thumb": "kids/episodes/ep10-crows-snake/hi/thumb.png",
+      "sheet": "kids/episodes/ep10-crows-snake/hi/sheet.jpg",
+      "seconds": 102,
+      "status": "uploaded",
+      "url": "https://youtu.be/XxUfVmvpZzM",
+      "visibility": "public"
+    }
+  }
+}

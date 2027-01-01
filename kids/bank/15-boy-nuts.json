@@ -1,0 +1,32 @@
+{
+  "name": "boy-nuts",
+  "title": {"hi": "लड़का और मटका", "en": "The Boy and the Jar"},
+  "emoji": "🏺",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Boy and the Nuts (public domain). Peanuts in a clay pot; the boy's greedy fist gets stuck until he lets some go.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, मुन्ना और मूँगफली वाले मटके की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Munna and the pot of peanuts."},
+  "scenes": [
+    {"hi": "एक गाँव में, मुन्ना नाम का एक छोटा लड़का रहता था। उसे मूँगफली बहुत पसंद थी।", "en": "In a village lived a little boy named Munna. He loved peanuts very much.", "bg": "room", "a": [["gopal", "happy"]], "p": ["pot"]},
+    {"hi": "अम्मा ने एक मटके में, ढेर सारी मूँगफली रखी थी।", "en": "Mother had kept lots and lots of peanuts in a clay pot.", "bg": "room", "a": [["kamla", "happy"]], "p": ["pot"]},
+    {"hi": "अम्मा बोली: मुन्ना, थोड़ी सी मूँगफली ले लो।", "en": "Mother said: Munna, take a few peanuts.", "bg": "room", "a": [["kamla", "point"], ["gopal", "happy"]], "p": ["pot"]},
+    {"hi": "मुन्ना ने सोचा: थोड़ी क्यों? मैं तो पूरी मुट्ठी भर कर लूँगा!", "en": "Munna thought: Why only a few? I will take a whole fistful!", "bg": "room", "a": [["gopal", "laugh"]], "p": ["pot"], "zoom": true},
+    {"hi": "उसने मटके में हाथ डाला, और कस कर मुट्ठी भर ली। ढेर सारी मूँगफली!", "en": "He put his hand into the pot and grabbed a big fistful. So many peanuts!", "bg": "room", "a": [["gopal", "happy"]], "p": ["pot"]},
+    {"hi": "पर, ओह! हाथ बाहर नहीं निकला! मटके का मुँह छोटा था।", "en": "But oh! His hand would not come out! The mouth of the pot was small.", "bg": "room", "a": [["gopal", "surprised"]], "p": ["pot"], "zoom": true},
+    {"hi": "मुन्ना ने खींचा, और खींचा। ऊँ ऊँ! हाथ फँस गया!", "en": "Munna pulled, and pulled. Oof, oof! His hand was stuck!", "bg": "room", "a": [["gopal", "sorry"]], "p": ["pot"]},
+    {"hi": "मुन्ना ने पुकारा: अम्मा! अम्मा! मेरा हाथ फँस गया!", "en": "Munna called out: Mother! Mother! My hand is stuck!", "bg": "room", "a": [["gopal", "sorry"]]},
+    {"hi": "अम्मा दौड़ कर आई। अरे मुन्ना, क्या हुआ?", "en": "Mother came running. Oh Munna, what happened?", "bg": "room", "a": [["kamla", "surprised"], ["gopal", "sorry"]], "p": ["pot"]},
+    {"hi": "अम्मा मुस्कुराई। बोली: मुट्ठी खोलो, और थोड़ी सी मूँगफली छोड़ दो।", "en": "Mother smiled. She said: Open your fist, and let go of some peanuts.", "bg": "room", "a": [["kamla", "think"], ["gopal", "sorry"]]},
+    {"hi": "मुन्ना ने थोड़ी मूँगफली छोड़ दी, और छोटी सी मुट्ठी बनाई।", "en": "Munna let go of some peanuts and made a small fist.", "bg": "room", "a": [["gopal", "think"]], "p": ["pot"]},
+    {"hi": "और, फुर्र! हाथ बाहर निकल आया! वाह!", "en": "And, whoosh! His hand came out! Wow!", "bg": "room", "a": [["gopal", "happy"]], "p": ["pot"], "zoom": true},
+    {"hi": "मुन्ना हँसा: अम्मा, अब मैं थोड़ा थोड़ा लूँगा!", "en": "Munna laughed: Mother, now I will take a little at a time!", "bg": "room", "a": [["gopal", "laugh"], ["kamla", "happy"]]},
+    {"hi": "मुन्ना ने थोड़ी थोड़ी करके, कई बार मूँगफली ली। कुट कुट, मज़े से खाई।", "en": "Munna took a few peanuts at a time, many times. Crunch crunch, he ate them happily.", "bg": "room", "a": [["gopal", "happy"]], "p": ["grains"]},
+    {"hi": "अम्मा बोली: शाबाश मुन्ना! थोड़ा थोड़ा लो, तो हाथ कभी नहीं फँसेगा।", "en": "Mother said: Well done, Munna! Take a little at a time, and your hand will never get stuck.", "bg": "room", "a": [["kamla", "happy"], ["gopal", "happy"]], "p": ["hearts"]}
+  ],
+  "moral": {"hi": "लालच मत करो। थोड़ा थोड़ा लो।", "en": "Don't be greedy. Take a little at a time."},
+  "card": {"hi": "थोड़ा थोड़ा लो!", "en": "Take a little at a time!"},
+  "describe": "मुन्ना को मूँगफली बहुत पसंद है, और वह पूरी मुट्ठी भर लेता है। पर अब उसका हाथ मटके में फँस गया! देखो नानी की कहानी में।",
+  "tags": ["लड़का और मटका", "boy and the nuts story hindi", "lalach buri bala hai", "greedy boy moral story", "aesop fables in hindi"],
+  "thumb": 8,
+  "short": {"host": "gopal", "name": {"hi": "मुन्ना", "en": "Munna"}, "bg": "room", "count": "grainpile", "upto": 4,
+            "sound": "कुट कुट!", "end": {"hi": "मुन्ना का हाथ मटके में कैसे फँसा? पूरी कहानी नानी के साथ देखो!", "en": "How did Munna's hand get stuck in the pot? Watch the full story with Nani!"}}
+}

@@ -1,0 +1,274 @@
+{
+  "slug": "short45-fox-stork",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "अंगूर गिनो!",
+    "en": "Count the grapes!"
+  },
+  "thumbTitle": {
+    "hi": "अंगूर गिनो!",
+    "en": "Count the grapes!"
+  },
+  "source": "Original counting Short for our retelling of The Fox and the Stork (Retold in our own words from Aesop's fable The Fox and the Stork (Aesop's Fables, public domain). Gentle version: they say sorry and share a meal fairly at the end.).",
+  "musicSeed": 645,
+  "thumbFrom": 4,
+  "bank": "04-fox-stork.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ लाली लोमड़ी। चलो, मेरे साथ अंगूर गिनो!",
+        "en": "Namaste! I am Lali the fox. Come, count the grapes with me!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.3,
+          "flip": true,
+          "talk": true,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 0.85,
+          "n": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "हि हि हि! एक अंगूर! एक!",
+        "en": "One grape! One!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.3,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 0.85,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "दो अंगूर! एक, दो!",
+        "en": "Two grapes! One, Two!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.3,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 0.85,
+          "n": [
+            2,
+            2
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "तीन अंगूर! एक, दो, तीन!",
+        "en": "Three grapes! One, Two, Three!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.3,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 0.85,
+          "n": [
+            3,
+            3
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "चार अंगूर! एक, दो, तीन, चार! वाह!",
+        "en": "Four grapes! One, Two, Three, Four! Wow!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.3,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 0.85,
+          "n": [
+            4,
+            4
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "sparkles",
+          "x": 0.5,
+          "y": 0.45,
+          "s": 1.2,
+          "at": 0.5
+        }
+      ],
+      "minSec": 4.6
+    },
+    {
+      "text": {
+        "hi": "लाली और लंबू ने क्या खाया? पूरी कहानी नानी के साथ देखो!",
+        "en": "What did Lali and Lambu eat? Watch the full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.3,
+          "y": 0.97,
+          "s": 1.3,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "fox",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.37,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short45-fox-stork/hi/short45-fox-stork-hi.mp4",
+      "thumb": "kids/episodes/short45-fox-stork/hi/thumb.png",
+      "sheet": "kids/episodes/short45-fox-stork/hi/sheet.jpg",
+      "seconds": 29,
+      "status": "uploaded",
+      "tries": 1,
+      "url": "https://youtube.com/shorts/rbpwgEuNEhM",
+      "visibility": "public",
+      "publishedAt": "2027-01-01T13:23"
+    }
+  }
+}

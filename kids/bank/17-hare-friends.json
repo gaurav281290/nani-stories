@@ -1,0 +1,32 @@
+{
+  "name": "hare-friends",
+  "title": {"hi": "खरगोश के दोस्त", "en": "The Hare with Many Friends"},
+  "emoji": "🐇",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Hare with Many Friends (public domain). Gentle version: the hare is simply lost far from home in the evening; the busy friends say sorry, and the slow tortoise walks him home.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चिंटू खरगोश और उसके बहुत सारे दोस्तों की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Chintu the hare and his many friends."},
+  "scenes": [
+    {"hi": "एक जंगल के पास, चिंटू खरगोश रहता था। उसके बहुत सारे दोस्त थे।", "en": "Near a forest lived Chintu the hare. He had lots and lots of friends.", "bg": "field", "a": [["cow", "happy"], ["hare", "happy"], ["goat", "happy"]], "say": 1},
+    {"hi": "एक दिन चिंटू, फुदक फुदक कर, खेलता रहा, खेलता रहा। फुदक, फुदक!", "en": "One day Chintu played and played, hopping along. Hop, hop!", "bg": "field", "a": [["hare", "hop"]]},
+    {"hi": "खेलते खेलते शाम हो गई। चिंटू घर से बहुत दूर आ गया था।", "en": "While he played, evening came. Chintu had come very far from home.", "bg": "forest", "mood": "evening", "a": [["hare", "think"]]},
+    {"hi": "चिंटू बोला: अरे! मेरा घर किधर है? मैं तो रास्ता भूल गया!", "en": "Chintu said: Oh! Which way is my home? I have lost my way!", "bg": "forest", "mood": "evening", "a": [["hare", "sad"]], "zoom": true},
+    {"hi": "तभी लाली गाय दिखी। चिंटू बोला: लाली दीदी, मुझे घर पहुँचा दो!", "en": "Just then he saw Laali the cow. Chintu said: Sister Laali, please take me home!", "bg": "field", "mood": "evening", "a": [["hare", "think"], ["cow", "walk"]]},
+    {"hi": "लाली बोली: माफ़ करना चिंटू, मेरा बछड़ा मेरी राह देख रहा है। म्बाँ!", "en": "Laali said: Sorry, Chintu, my calf is waiting for me. Moo!", "bg": "field", "mood": "evening", "a": [["cow", "moo"], ["hare", "sad"]]},
+    {"hi": "फिर मिमी बकरी आई। मिमी बोली: में में! मुझे तो जल्दी घर जाना है।", "en": "Then Mimi the goat came. Mimi said: Meh meh! I must hurry home.", "bg": "field", "mood": "evening", "a": [["goat", "bleat"], ["hare", "sad"]]},
+    {"hi": "रुई भेड़ बोली: बाँ बाँ! मुझे बहुत नींद आ रही है, चिंटू।", "en": "Rui the sheep said: Baa baa! I am very sleepy, Chintu.", "bg": "field", "mood": "evening", "a": [["sheep", "walk"], ["hare", "sad"]]},
+    {"hi": "नंदू बैल बोला: अभी मैं खाना खा रहा हूँ। कल मिलते हैं!", "en": "Nandu the bull said: I am eating my dinner now. See you tomorrow!", "bg": "field", "mood": "evening", "a": [["nandi", "eat"], ["hare", "sad"]]},
+    {"hi": "चिंटू अकेला रह गया। उसकी आँखों में आँसू आ गए। सूँ सूँ...", "en": "Chintu was left all alone. Tears came to his eyes. Sniff sniff...", "bg": "forest", "mood": "evening", "a": [["hare", "sad"]], "zoom": true},
+    {"hi": "तभी धीरे धीरे, धीमू कछुआ आया। बोला: क्या हुआ, चिंटू?", "en": "Just then, slowly slowly, Dheemu the tortoise came. He said: What happened, Chintu?", "bg": "forest", "mood": "evening", "a": [["tortoise", "walk"], ["hare", "sad"]]},
+    {"hi": "धीमू बोला: रोओ मत! मैं तुम्हारा घर जानता हूँ। चलो, मेरे साथ।", "en": "Dheemu said: Don't cry! I know where your home is. Come with me.", "bg": "forest", "mood": "evening", "a": [["tortoise", "talk"], ["hare", "happy"]]},
+    {"hi": "दोनों धीरे धीरे चले। टुक टुक, फुदक फुदक! ऊपर चंदा मामा चमक रहे थे।", "en": "The two walked slowly. Step step, hop hop! Above them, Uncle Moon was shining.", "bg": "forest", "mood": "night", "a": [["tortoise", "walk"], ["hare", "walk"], ["chandamama", "happy"]]},
+    {"hi": "और लो! चिंटू का घर आ गया! चिंटू खुशी से उछला। वाह!", "en": "And look! Chintu's home was here! Chintu jumped with joy. Wow!", "bg": "forest", "mood": "night", "a": [["hare", "happy"], ["tortoise", "happy"]], "p": ["burrow"], "zoom": true},
+    {"hi": "चिंटू बोला: धन्यवाद धीमू भैया! तुम मेरे सच्चे दोस्त हो।", "en": "Chintu said: Thank you, Brother Dheemu! You are my true friend.", "bg": "forest", "mood": "night", "a": [["hare", "happy"], ["tortoise", "nod"]], "p": ["hearts"]}
+  ],
+  "moral": {"hi": "सच्चा दोस्त वही है, जो मुश्किल में मदद करे।", "en": "A true friend is one who helps when you need it."},
+  "card": {"hi": "सच्चा दोस्त मदद करता है!", "en": "A true friend helps!"},
+  "describe": "चिंटू खरगोश के बहुत सारे दोस्त हैं, पर एक शाम वह रास्ता भूल जाता है। सब दोस्त व्यस्त हैं, तो उसे घर कौन पहुँचाएगा? देखो नानी की कहानी में।",
+  "tags": ["खरगोश के दोस्त", "hare with many friends hindi", "sachcha dost kahani", "true friend story for kids", "aesop fables in hindi"],
+  "thumb": 13,
+  "short": {"host": "hare", "name": {"hi": "चिंटू खरगोश", "en": "Chintu the hare"}, "bg": "field", "count": "cloudrow", "upto": 4,
+            "sound": "फुदक फुदक!", "end": {"hi": "चिंटू रास्ता भूल गया, उसे घर किसने पहुँचाया? पूरी कहानी नानी के साथ देखो!", "en": "Chintu lost his way. Who took him home? Watch the full story with Nani!"}}
+}

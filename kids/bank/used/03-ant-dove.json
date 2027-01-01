@@ -1,0 +1,32 @@
+{
+  "name": "ant-dove",
+  "title": {"hi": "चींटी और कबूतर", "en": "The Ant and the Dove"},
+  "emoji": "🐜",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Ant and the Dove (Aesop's Fables, public domain). Gentle version: the hunter only says ouch and misses; nobody is hurt.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चिंकी चींटी और गुटरू कबूतर की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Chinki the ant and Gutru the dove."},
+  "scenes": [
+    {"hi": "नदी के पास, चिंकी चींटी रहती थी। चिंकी दिन भर काम करती थी।", "en": "Chinki the ant lived near a river. Chinki worked all day long.", "bg": "river", "a": [["ant", "walk"]]},
+    {"hi": "एक दिन बहुत गर्मी थी। चिंकी को प्यास लगी। चलो, पानी पीते हैं!", "en": "One day it was very hot. Chinki was thirsty. Come, let's drink some water!", "bg": "river", "mood": "hot", "a": [["ant", "think"]]},
+    {"hi": "चिंकी पानी पीने झुकी, और छप! वह नदी में गिर गई!", "en": "Chinki bent down to drink, and splash! She fell into the river!", "bg": "river", "mood": "hot", "a": [["ant", "sad"]], "p": ["splash"], "zoom": true},
+    {"hi": "बचाओ! बचाओ! पानी में चिंकी, गोल गोल घूमने लगी।", "en": "Help! Help! Chinki began spinning round and round in the water.", "bg": "river", "mood": "hot", "a": [["ant", "sad"]], "p": ["splash"]},
+    {"hi": "पेड़ पर बैठे गुटरू कबूतर ने देखा। ओहो! चींटी को मदद चाहिए!", "en": "Gutru the dove, sitting in a tree, saw her. Oh! The ant needs help!", "bg": "river", "mood": "hot", "a": [["dove", "think"], ["ant", "sad"]]},
+    {"hi": "गुटरू ने एक बड़ा पत्ता तोड़ा, और पानी में गिरा दिया। टप!", "en": "Gutru picked a big leaf and dropped it into the water. Plop!", "bg": "river", "mood": "hot", "a": [["dove", "fly"], ["ant", "sad"]]},
+    {"hi": "चिंकी पत्ते पर चढ़ गई। पत्ता तैरता तैरता, किनारे पहुँच गया। वाह!", "en": "Chinki climbed onto the leaf. The leaf floated and floated to the bank. Wow!", "bg": "river", "a": [["ant", "happy"]]},
+    {"hi": "चिंकी बोली: धन्यवाद गुटरू भैया! तुमने मुझे बचा लिया।", "en": "Chinki said: Thank you, Brother Gutru! You saved me.", "bg": "river", "a": [["ant", "wave"], ["dove", "happy"]]},
+    {"hi": "कुछ दिन बाद, एक शिकारी आया। उसके हाथ में एक बड़ा जाल था।", "en": "A few days later a hunter came. He had a big net in his hands.", "bg": "river", "a": [["hunter", "sneak"]], "p": [["net", "spread"]]},
+    {"hi": "शिकारी चुपके चुपके, गुटरू की तरफ़ बढ़ा। श्श्श!", "en": "The hunter crept quietly towards Gutru. Shhh!", "bg": "river", "a": [["hunter", "sneak"], ["dove", "idle"]]},
+    {"hi": "चिंकी ने देखा। अरे! मेरे दोस्त को बचाना होगा!", "en": "Chinki saw it. Oh! I must save my friend!", "bg": "river", "a": [["ant", "think"], ["hunter", "sneak"]], "zoom": true},
+    {"hi": "चिंकी ने शिकारी के पैर पर, ज़ोर से काटा। चुट! शिकारी बोला: उई!", "en": "Chinki bit the hunter hard on his foot. Nip! The hunter said: Ouch!", "bg": "river", "a": [["ant", "point"], ["hunter", "surprised"]], "say": 1, "zoom": true},
+    {"hi": "शिकारी उछल पड़ा, और जाल नीचे गिर गया। फुर्र! गुटरू उड़ गया!", "en": "The hunter jumped up and the net fell down. Whoosh! Gutru flew away!", "bg": "river", "a": [["hunter", "surprised"], ["dove", "fly"]]},
+    {"hi": "शिकारी बड़बड़ाता हुआ, खाली हाथ घर चला गया।", "en": "The hunter grumbled and went home empty-handed.", "bg": "river", "a": [["hunter", "tired"]]},
+    {"hi": "गुटरू बोला: धन्यवाद चिंकी! आज तुमने मुझे बचाया। दोनों पक्के दोस्त बन गए!", "en": "Gutru said: Thank you, Chinki! Today you saved me. The two became best friends!", "bg": "river", "a": [["dove", "happy"], ["ant", "happy"]], "p": ["hearts"]}
+  ],
+  "moral": {"hi": "जो हमारी मदद करे, हमें भी उसकी मदद करनी चाहिए।", "en": "When someone helps us, we should help them too."},
+  "card": {"hi": "भलाई का बदला भलाई!", "en": "One good turn deserves another!"},
+  "describe": "गुटरू कबूतर पत्ता गिराकर चिंकी चींटी को बचाता है। फिर नन्ही चिंकी अपने दोस्त को कैसे बचाती है? देखो नानी की कहानी में।",
+  "tags": ["चींटी और कबूतर", "ant and dove story hindi", "chinti aur kabootar", "aesop fables hindi", "kids story hindi"],
+  "thumb": 11,
+  "short": {"host": "ant", "name": {"hi": "चिंकी चींटी", "en": "Chinki the ant"}, "bg": "garden", "count": "grainpile", "upto": 4,
+            "sound": "टुक टुक!", "end": {"hi": "नन्ही चिंकी ने अपने दोस्त को कैसे बचाया? पूरी कहानी नानी के साथ देखो!", "en": "How did little Chinki save her friend? Watch the full story with Nani!"}}
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "short10-kalu-updown",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Up or down?",
+    "hi": "ऊपर या नीचे?"
+  },
+  "thumbTitle": {
+    "en": "Up or down?",
+    "hi": "ऊपर या नीचे?"
+  },
+  "source": "Original up/down game Short based on our retelling of the public-domain Panchatantra tale of the crows and the snake (Ryder 1925).",
+  "musicSeed": 103,
+  "thumbScene": "updown",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ कालू कौआ। चलो खेलें, ऊपर या नीचे!",
+        "en": "Namaste! I am Kalu the crow. Let's play up or down!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.45,
+          "y": 0.84,
+          "s": 2.4,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "arrow",
+          "x": 0.2,
+          "y": 0.58,
+          "s": 0.9,
+          "kind": "up"
+        },
+        {
+          "what": "arrow",
+          "x": 0.8,
+          "y": 0.58,
+          "s": 0.9,
+          "kind": "down"
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मैं पेड़ पर बैठा हूँ। ऊपर या नीचे? ऊपर!",
+        "en": "I am sitting in the tree. Up or down? Up!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.72,
+          "y": 0.6124479166666668,
+          "s": 1.35,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.36,
+          "y": 0.87,
+          "s": 1.15,
+          "kind": "none"
+        },
+        {
+          "what": "arrow",
+          "x": 0.82,
+          "y": 0.78,
+          "s": 1,
+          "kind": "up",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "साँप ज़मीन पर बैठा है। ऊपर या नीचे? नीचे!",
+        "en": "The snake is sitting on the ground. Up or down? Down!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.72,
+          "y": 0.6124479166666668,
+          "s": 1.2,
+          "action": "idle"
+        },
+        {
+          "who": "snake",
+          "x": 0.68,
+          "y": 0.89,
+          "s": 1.05,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.36,
+          "y": 0.87,
+          "s": 1.15,
+          "kind": "none"
+        },
+        {
+          "what": "arrow",
+          "x": 0.26,
+          "y": 0.8,
+          "s": 0.8,
+          "kind": "down",
+          "at": 0.72,
+          "top": true
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सूरज कहाँ है? ऊपर! फूल कहाँ है? नीचे!",
+        "en": "Where is the sun? Up! Where is the flower? Down!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.9,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.76,
+          "y": 0.88,
+          "s": 3
+        },
+        {
+          "what": "flower",
+          "x": 0.9,
+          "y": 0.87,
+          "s": 2.2,
+          "color": "#f06595"
+        },
+        {
+          "what": "arrow",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 0.8,
+          "kind": "up",
+          "at": 0.2
+        },
+        {
+          "what": "arrow",
+          "x": 0.8,
+          "y": 0.62,
+          "s": 0.8,
+          "kind": "down",
+          "at": 0.75
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "फुर्र! मैं उड़ा ऊपर! अब आया नीचे! शाबाश!",
+        "en": "Whoosh! I flew up! Now I come down! Well done!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.42,
+          "y": 0.84,
+          "s": 1.9,
+          "action": "fly",
+          "to": {
+            "x": 0.45,
+            "y": 0.56
+          },
+          "vanishAt": 0.5,
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.45,
+          "y": 0.5,
+          "s": 1.9,
+          "action": "fly",
+          "to": {
+            "x": 0.45,
+            "y": 0.86
+          },
+          "appearAt": 0.5,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.1,
+          "y": 0.93,
+          "s": 1.6
+        },
+        {
+          "what": "flower",
+          "x": 0.9,
+          "y": 0.93,
+          "s": 1.6,
+          "color": "#fcc419"
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "कौए और साँप की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the crow and the snake with Nani!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.36,
+          "y": 0.55,
+          "s": 1.6,
+          "action": "fly",
+          "necklace": true
+        },
+        {
+          "who": "snake",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "scared",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short10-kalu-updown/hi/short10-kalu-updown-hi.mp4",
+      "thumb": "kids/episodes/short10-kalu-updown/hi/thumb.png",
+      "sheet": "kids/episodes/short10-kalu-updown/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/i74_Uw_0c_k",
+      "visibility": "public"
+    }
+  }
+}

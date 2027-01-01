@@ -1,0 +1,274 @@
+{
+  "slug": "short44-ant-dove",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "दाने गिनो!",
+    "en": "Count the grains!"
+  },
+  "thumbTitle": {
+    "hi": "दाने गिनो!",
+    "en": "Count the grains!"
+  },
+  "source": "Original counting Short for our retelling of The Ant and the Dove (Retold in our own words from Aesop's fable The Ant and the Dove (Aesop's Fables, public domain). Gentle version: the hunter only says ouch and misses).",
+  "musicSeed": 644,
+  "thumbFrom": 4,
+  "bank": "03-ant-dove.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ चिंकी चींटी। चलो, मेरे साथ दाने गिनो!",
+        "en": "Namaste! I am Chinki the ant. Come, count the grains with me!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.82,
+          "s": 2,
+          "flip": true,
+          "talk": true,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "n": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टुक टुक! एक दाना! एक!",
+        "en": "One grain! One!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.82,
+          "s": 2,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "दो दाने! एक, दो!",
+        "en": "Two grains! One, Two!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.82,
+          "s": 2,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "n": [
+            2,
+            2
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "तीन दाने! एक, दो, तीन!",
+        "en": "Three grains! One, Two, Three!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.82,
+          "s": 2,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "n": [
+            3,
+            3
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "चार दाने! एक, दो, तीन, चार! वाह!",
+        "en": "Four grains! One, Two, Three, Four! Wow!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.82,
+          "s": 2,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "n": [
+            4,
+            4
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "sparkles",
+          "x": 0.5,
+          "y": 0.45,
+          "s": 1.2,
+          "at": 0.5
+        }
+      ],
+      "minSec": 4.6
+    },
+    {
+      "text": {
+        "hi": "नन्ही चिंकी ने अपने दोस्त को कैसे बचाया? पूरी कहानी नानी के साथ देखो!",
+        "en": "How did little Chinki save her friend? Watch the full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.3,
+          "y": 0.97,
+          "s": 1.3,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.58,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short44-ant-dove/hi/short44-ant-dove-hi.mp4",
+      "thumb": "kids/episodes/short44-ant-dove/hi/thumb.png",
+      "sheet": "kids/episodes/short44-ant-dove/hi/sheet.jpg",
+      "seconds": 28,
+      "status": "uploaded",
+      "tries": 1,
+      "url": "https://youtube.com/shorts/Lx9y9ec65jk",
+      "visibility": "public",
+      "publishedAt": "2026-12-30T17:42"
+    }
+  }
+}

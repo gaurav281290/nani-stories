@@ -1,0 +1,714 @@
+{
+  "slug": "ep31-fox-grapes",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Fox and the Grapes",
+    "hi": "लोमड़ी और अंगूर"
+  },
+  "thumbTitle": {
+    "en": "Sour grapes?",
+    "hi": "अंगूर खट्टे हैं?"
+  },
+  "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Fox and the Grapes (e.g. Townsend 1867 translation). Softened: the fox later admits she wanted the grapes, and Kalu the crow (our own character) helps her.",
+  "musicSeed": 311,
+  "thumbScene": "foxgrapes",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक भूखी लोमड़ी और मीठे अंगूरों की कहानी।",
+        "en": "Namaste, children! Today Nani will tell a story of a hungry fox and some sweet grapes."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में लाली लोमड़ी रहती थी। एक दिन उसे बहुत भूख लगी।",
+        "en": "In a forest lived Lali the fox. One day she felt very hungry."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "walk",
+          "talk": true,
+          "to": {
+            "x": 0.45,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "लाली का पेट बोला, गुड़, गुड़, गुड़! उसने सोचा, कुछ खाने को मिल जाए!",
+        "en": "Lali's tummy went grr, grr, grr! She thought, I wish I could find something to eat!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.45,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "चलते चलते, लाली एक बाग में पहुँची। वहाँ एक ऊँची अंगूर की बेल थी।",
+        "en": "Walking along, Lali reached a garden. There was a tall grape vine."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.1,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "walk",
+          "talk": true,
+          "to": {
+            "x": 0.36,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बेल पर बड़े बड़े, बैंगनी अंगूर लटक रहे थे। वाह! कितने रसीले!",
+        "en": "Big purple grapes hung from the vine. Wow! So juicy!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        },
+        {
+          "what": "grapewish",
+          "x": 0.2,
+          "y": 0.32,
+          "s": 1,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लाली के मुँह में पानी आ गया। उसने कहा, ये अंगूर तो मैं ज़रूर खाऊँगी!",
+        "en": "Lali's mouth watered. She said, I will surely eat these grapes!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लाली ने एक छलाँग लगाई। हूप! पर अंगूर बहुत ऊँचे थे।",
+        "en": "Lali took a leap. Hoop! But the grapes were very high."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.48,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "idle",
+          "talk": true,
+          "jumpTo": {
+            "x": 0.56,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "धप! लाली नीचे गिर गई। अंगूर तक पहुँच ही नहीं पाई।",
+        "en": "Thud! Lali fell down. She could not reach the grapes at all."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.56,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        },
+        {
+          "what": "dust",
+          "x": 0.6,
+          "y": 0.93,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लाली ने फिर से कोशिश की। एक, दो, तीन, हूप! फिर भी नहीं!",
+        "en": "Lali tried again. One, two, three, hoop! Still no!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.44,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "idle",
+          "talk": true,
+          "jumpTo": {
+            "x": 0.54,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लाली ने बार बार छलाँग लगाई। हूप! हूप! हूप! पर अंगूर हाथ नहीं आए।",
+        "en": "Lali jumped again and again. Hoop! Hoop! Hoop! But she could not get the grapes."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.54,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "angry",
+          "talk": true,
+          "jumpTo": {
+            "x": 0.46,
+            "y": 0.93
+          },
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब लाली बहुत थक गई। हाँफ, हाँफ! उसके पैर दुखने लगे।",
+        "en": "Now Lali was very tired. Huff, huff! Her legs began to hurt."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लाली ने नाक ऊपर की और बोली, हुँह! ये अंगूर तो खट्टे हैं। मुझे चाहिए ही नहीं!",
+        "en": "Lali lifted her nose and said, Hmph! These grapes are sour. I don't even want them!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "proud",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और लाली मुँह फुलाकर, वहाँ से चली गई।",
+        "en": "And Lali puffed up her face and walked away."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "walk",
+          "talk": true,
+          "flip": true,
+          "to": {
+            "x": 0.08,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बेल पर बैठा कालू कौआ हँसा। काँव काँव! अंगूर खट्टे नहीं थे। लाली उन्हें तोड़ नहीं पाई थी!",
+        "en": "Kalu the crow, sitting on the vine, laughed. Caw caw! The grapes were not sour. Lali just could not reach them!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.62,
+          "y": 0.13,
+          "s": 0.9,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अगले दिन, लाली फिर आई। उसने सच कहा, कालू, मुझे अंगूर चाहिए थे। पर मैं पहुँच नहीं पाई।",
+        "en": "The next day, Lali came again. She told the truth: Kalu, I did want the grapes. But I could not reach them."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.62,
+          "y": 0.13,
+          "s": 0.9,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कालू बोला, सच बोलने के लिए शाबाश! लो, मैं तोड़ देता हूँ। टप!",
+        "en": "Kalu said, Well done for telling the truth! Here, I will pick them for you. Plop!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.24,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "happy"
+        },
+        {
+          "who": "crow",
+          "x": 0.62,
+          "y": 0.13,
+          "s": 0.9,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            4,
+            3
+          ],
+          "at": 0.5
+        },
+        {
+          "what": "grapes",
+          "x": 0.42,
+          "y": 0.66,
+          "s": 1,
+          "fallFrom": 0.2,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "लाली ने अंगूर खाए। अरे वाह! ये तो बहुत मीठे हैं! धन्यवाद कालू!",
+        "en": "Lali ate the grapes. Oh wow! They are so sweet! Thank you, Kalu!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.24,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "laugh",
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.62,
+          "y": 0.13,
+          "s": 0.9,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grapevine",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.2,
+          "n": [
+            3,
+            3
+          ]
+        },
+        {
+          "what": "grapes",
+          "x": 0.42,
+          "y": 0.66,
+          "s": 1
+        },
+        {
+          "what": "hearts",
+          "x": 0.4,
+          "y": 0.4,
+          "s": 1,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? जो चीज़ न मिले, उसे बुरा मत कहो। सच बोलो, और मदद माँगो!",
+        "en": "So children, what did we learn? If you cannot get something, don't call it bad. Tell the truth, and ask for help!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "fox",
+          "x": 0.7,
+          "y": 0.95,
+          "s": 1,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "card": {
+        "hi": "सच बोलो, मदद माँगो!",
+        "en": "Tell the truth, ask for help!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! कुछ मुश्किल लगे, तो किसी बड़े से मदद माँगना!",
+        "en": "Bye-bye, children! If something feels hard, ask a grown-up for help!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "fox",
+          "x": 0.66,
+          "y": 0.95,
+          "s": 1,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep31-fox-grapes/hi/ep31-fox-grapes-hi.mp4",
+      "thumb": "kids/episodes/ep31-fox-grapes/hi/thumb.png",
+      "sheet": "kids/episodes/ep31-fox-grapes/hi/sheet.jpg",
+      "seconds": 117,
+      "status": "uploaded",
+      "url": "https://youtu.be/VPHNueuwqPA",
+      "visibility": "public"
+    }
+  }
+}

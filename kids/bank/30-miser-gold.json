@@ -1,0 +1,31 @@
+{
+  "name": "miser-gold",
+  "title": {"hi": "कंजूस और सोना", "en": "The Miser and His Gold"},
+  "emoji": "💰",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Miser and His Gold (Aesop's Fables, public domain). Gentle version: the robber just runs off, and the miser learns to share.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, कंजूस कल्लू की कहानी, जो अपना सोना छुपाकर रखता था।", "en": "Namaste, children! Today Nani will tell the story of Kallu the miser, who kept his gold hidden."},
+  "scenes": [
+    {"hi": "एक गाँव में, कल्लू नाम का, एक कंजूस आदमी रहता था।", "en": "In a village lived a stingy man named Kallu.", "bg": "village", "a": [["farmer", "idle"]]},
+    {"hi": "कल्लू के पास, सोने के सिक्कों की, एक बड़ी थैली थी। खन खन!", "en": "Kallu had a big bag of gold coins. Clink clink!", "bg": "village", "a": [["farmer", "happy"]], "p": ["coinbag"]},
+    {"hi": "पर वह किसी को, एक सिक्का भी नहीं देता था। न खुद खाता, न बाँटता।", "en": "But he never gave anyone even one coin. He didn't spend it, he didn't share it.", "bg": "village", "a": [["farmer", "think"]], "p": ["coinbag"]},
+    {"hi": "भूखी गाय आई: मूँ! पर कल्लू बोला: जाओ, कुछ नहीं मिलेगा!", "en": "A hungry cow came: Moo! But Kallu said: Go away, you'll get nothing!", "bg": "village", "a": [["cow", "sad"], ["farmer", "point"]], "say": 1},
+    {"hi": "कल्लू ने थैली, पेड़ के नीचे, एक गड्ढे में छुपा दी। खोद खोद!", "en": "Kallu hid the bag in a hole under a tree. Dig dig!", "bg": "field", "a": [["farmer", "happy"]], "p": ["tree"]},
+    {"hi": "हर रात, कल्लू जाकर थैली गिनता, और फिर छुपा देता। एक, दो, तीन!", "en": "Every night Kallu went and counted the bag, and hid it again. One, two, three!", "bg": "field", "mood": "night", "a": [["farmer", "happy"]], "p": ["coinbag"]},
+    {"hi": "एक रात, एक चोर ने यह देख लिया। चुपके चुपके!", "en": "One night, a robber saw this. Sneak, sneak!", "bg": "field", "mood": "night", "a": [["thug", "sneak", "a"]], "p": ["tree"]},
+    {"hi": "चोर थैली लेकर भाग गया। धप धप धप!", "en": "The robber ran away with the bag. Thud thud thud!", "bg": "field", "mood": "night", "a": [["thug", "run", "a"]], "p": ["coinbag"]},
+    {"hi": "सुबह कल्लू आया। गड्ढा खाली! अरे! मेरा सोना कहाँ गया?", "en": "In the morning Kallu came. The hole was empty! Oh! Where did my gold go?", "bg": "field", "a": [["farmer", "surprised"]], "p": ["tree"], "zoom": true},
+    {"hi": "कल्लू रोने लगा: ऊँ ऊँ! मेरा सोना! मेरा सारा सोना!", "en": "Kallu began to cry: Boo hoo! My gold! All my gold!", "bg": "field", "a": [["farmer", "sad"]], "zoom": true},
+    {"hi": "तभी बाबा जी आए: क्या हुआ बेटा? क्या तुमने, कभी वह सोना खर्च किया था?", "en": "Just then Baba ji came: What happened, son? Did you ever spend that gold?", "bg": "field", "a": [["baba", "walk"], ["farmer", "sad"]]},
+    {"hi": "कल्लू बोला: नहीं बाबा, कभी नहीं। मैं बस, उसे देखता था।", "en": "Kallu said: No, Baba, never. I only looked at it.", "bg": "field", "a": [["farmer", "sorry"], ["baba", "think"]]},
+    {"hi": "बाबा मुस्कुराए: तो गड्ढे में, एक पत्थर रख दो। तुम्हारे लिए, वह भी वैसा ही है!", "en": "Baba smiled: Then put a stone in the hole. For you, it is just the same!", "bg": "field", "a": [["baba", "happy"], ["farmer", "think"]], "p": ["rock"], "zoom": true},
+    {"hi": "कल्लू समझ गया: पैसा छुपाने के लिए नहीं, काम में लाने और बाँटने के लिए है!", "en": "Kallu understood: Money is not for hiding, it is for using and sharing!", "bg": "village", "a": [["farmer", "think"]], "p": ["bulb"]},
+    {"hi": "उस दिन से कल्लू ने, जो कमाया, सबके साथ बाँटा। गाय को भी, हरी घास दी! मूँ!", "en": "From that day, Kallu shared what he earned with everyone. He gave the cow green grass too! Moo!", "bg": "village", "a": [["farmer", "happy"], ["cow", "happy"]], "p": ["grass"]}
+  ],
+  "moral": {"hi": "चीज़ें छुपाने के लिए नहीं, काम में लाने और बाँटने के लिए होती हैं।", "en": "Things are not for hiding away; they are for using and sharing."},
+  "card": {"hi": "मिलकर बाँटो!", "en": "Share with others!"},
+  "describe": "कंजूस कल्लू अपना सोना गड्ढे में छुपाता है, और कभी किसी को कुछ नहीं देता! फिर बाबा जी उसे क्या सिखाते हैं? देखो नानी की कहानी में।",
+  "tags": ["कंजूस की कहानी", "miser and his gold story hindi", "aesop fables hindi", "sharing story for kids", "kanjoos ki kahani"],
+  "thumb": 14,
+  "short": {"host": "farmer", "name": {"hi": "कल्लू", "en": "Kallu"}, "bg": "village", "count": "rotiplate", "upto": 4, "sound": "खन खन!", "end": {"hi": "कल्लू का सोना कहाँ गया? पूरी कहानी नानी के साथ देखो!", "en": "Where did Kallu's gold go? Watch the full story with Nani!"}}
+}

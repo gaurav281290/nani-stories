@@ -1,0 +1,30 @@
+{
+  "name": "monkey-peas",
+  "title": {"hi": "बंदर और मटर", "en": "The Monkey and the Peas"},
+  "emoji": "🐒",
+  "type": "जातक कथा",
+  "source": "Retold in our own words from the Kalayamutthi Jataka (No. 176, The Jataka, ed. E. B. Cowell, 1895-1907; public domain), also known as an Aesop-style fable. Gentle version: the farmer kindly gives more peas and the monkey learns.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चुन्नू बंदर की कहानी, जिसे मटर बहुत पसंद थे।", "en": "Namaste, children! Today Nani will tell the story of Chunnu the monkey, who loved peas."},
+  "scenes": [
+    {"hi": "एक खेत के पास, एक पेड़ पर, चुन्नू बंदर रहता था। ची ची!", "en": "Near a field, in a tree, lived Chunnu the monkey. Chee chee!", "bg": "field", "a": [["monkey", "happy"]], "p": ["tree"]},
+    {"hi": "एक दिन, हरिया किसान खेत में आया। उसके पास, मीठे हरे मटर थे।", "en": "One day, Hariya the farmer came to the field. He had sweet green peas.", "bg": "field", "a": [["farmer", "walk"]], "p": ["grainpile"]},
+    {"hi": "हरिया ने मटर रखे, और पानी पीने चला गया।", "en": "Hariya put the peas down and went to drink water.", "bg": "field", "a": [["farmer", "walk"], ["monkey", "idle"]], "p": ["grainpile"]},
+    {"hi": "चुन्नू ने देखा, और बोला: वाह! मटर! ची ची!", "en": "Chunnu saw them and said: Wow! Peas! Chee chee!", "bg": "field", "a": [["monkey", "surprised"]], "p": ["grainpile"], "zoom": true},
+    {"hi": "चुन्नू कूदा, और दोनों मुट्ठियों में, मटर भर लिए।", "en": "Chunnu jumped down and filled both his fists with peas.", "bg": "field", "a": [["monkey", "jump"]], "p": ["grainpile"]},
+    {"hi": "फिर वह पेड़ पर बैठ गया। एक मटर मुँह में, दो मटर मुँह में। कुरकुर!", "en": "Then he sat in the tree. One pea in his mouth, two peas in his mouth. Crunch crunch!", "bg": "field", "a": [["monkey", "sit"]], "p": ["tree"]},
+    {"hi": "तभी, टप! एक मटर, नीचे गिर गया।", "en": "Just then, plop! One pea fell down.", "bg": "field", "a": [["monkey", "surprised"]], "p": ["seed"]},
+    {"hi": "चुन्नू बोला: अरे! मेरा मटर! मुझे वह मटर चाहिए!", "en": "Chunnu said: Oh no! My pea! I want that pea!", "bg": "field", "a": [["monkey", "point"]], "p": ["seed"], "zoom": true},
+    {"hi": "वह नीचे कूदा। और उसकी मुट्ठी के, सारे मटर गिर गए। टप टप टप!", "en": "He jumped down. And all the peas fell out of his fists. Plop plop plop!", "bg": "field", "a": [["monkey", "jump"]], "p": ["grains"]},
+    {"hi": "चुन्नू ने इधर ढूँढा, उधर ढूँढा। पर वह एक मटर, कहीं नहीं मिला।", "en": "Chunnu looked here, he looked there. But that one pea was nowhere to be found.", "bg": "field", "a": [["monkey", "think"]], "p": ["grass"]},
+    {"hi": "तभी चिड़िया और कबूतर आए, और सारे मटर चुग गए। चुग चुग चुग!", "en": "Just then a sparrow and a dove came and pecked up all the peas. Peck peck peck!", "bg": "field", "a": [["sparrow", "happy"], ["dove", "peck"]], "p": ["grains"]},
+    {"hi": "चुन्नू उदास होकर बैठ गया। एक मटर के पीछे, सारे मटर चले गए!", "en": "Chunnu sat down, sad. Chasing one pea, he lost all the peas!", "bg": "field", "a": [["monkey", "sad"]], "zoom": true},
+    {"hi": "हरिया किसान वापस आया, और हँसा: कोई बात नहीं चुन्नू, ये लो, थोड़े और मटर।", "en": "Hariya the farmer came back and laughed: Never mind, Chunnu, here, have some more peas.", "bg": "field", "a": [["farmer", "laugh"], ["monkey", "happy"]], "p": ["grainpile"]},
+    {"hi": "चुन्नू ने मटर कसकर पकड़े, और बोला: अब मैं, एक के लिए, सब नहीं छोड़ूँगा!", "en": "Chunnu held the peas tight and said: Now I will not drop them all for just one!", "bg": "field", "a": [["monkey", "happy"], ["farmer", "happy"]]}
+  ],
+  "moral": {"hi": "थोड़े के पीछे भागकर, बहुत कुछ मत खोओ।", "en": "Don't lose a lot by chasing a little."},
+  "card": {"hi": "थोड़े के लिए, सब मत खोओ!", "en": "Don't lose a lot for a little!"},
+  "describe": "चुन्नू बंदर एक गिरे हुए मटर के पीछे कूदता है, और उसके सारे मटर गिर जाते हैं! फिर वह क्या सीखता है? देखो नानी की कहानी में।",
+  "tags": ["बंदर और मटर", "monkey and the peas story hindi", "bandar ki kahani", "jataka tales hindi", "moral stories for kids"],
+  "thumb": 12,
+  "short": {"host": "monkey", "name": {"hi": "चुन्नू बंदर", "en": "Chunnu the monkey"}, "bg": "field", "count": "grainpile", "upto": 4, "sound": "ची ची!", "end": {"hi": "चुन्नू के मटर कहाँ गए? पूरी कहानी नानी के साथ देखो!", "en": "Where did Chunnu's peas go? Watch the full story with Nani!"}}
+}

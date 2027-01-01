@@ -1,0 +1,894 @@
+{
+ "slug": "ep37-tiger-brahmin",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "The Tiger, the Brahmin and the Jackal",
+  "hi": "बाघ, पंडित और सियार"
+ },
+ "thumbTitle": {
+  "en": "The Tiger and the Jackal",
+  "hi": "बाघ और चतुर सियार"
+ },
+ "source": "Retold in our own words from the Indian folk tale 'The Tiger, the Brahman, and the Jackal' (Joseph Jacobs, Indian Fairy Tales, 1892; public domain). Softened for small children: nobody is hurt, the tiger is simply shut back in his cage and learns that he broke his promise; the buffalo and road are replaced by a cow.",
+ "musicSeed": 371,
+ "thumbScene": "tigercage",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, एक बाघ, एक पंडित जी, और एक चतुर सियार की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of a tiger, a kind priest, and a clever jackal."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "एक दिन, पंडित जी जंगल के रास्ते से जा रहे थे। तभी आवाज़ आई: बचाओ! बचाओ!",
+    "en": "One day, the priest was walking along a forest road. Suddenly he heard: Help! Help!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pandit",
+     "x": 0.3,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "walk"
+    },
+    {
+     "who": "tiger",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "beg",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "closed",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "एक पिंजरे में, धारी बाघ बंद था। पंडित जी, मुझे बाहर निकालो! मुझे बहुत प्यास लगी है।",
+    "en": "Dhaari the tiger was locked in a cage. Priest ji, let me out! I am very thirsty."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pandit",
+     "x": 0.25,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "surprised"
+    },
+    {
+     "who": "tiger",
+     "x": 0.68,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "beg",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.68,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "closed",
+     "top": true
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.6,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "पंडित जी बोले: पर तुम तो बाघ हो! बाहर आकर, तुम मुझे खा जाओगे।",
+    "en": "The priest said: But you are a tiger! Once you are out, you will eat me."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pandit",
+     "x": 0.25,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "think",
+     "talk": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.68,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.68,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "closed",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "नहीं नहीं! मैं वादा करता हूँ। मैं आपका दोस्त बनूँगा। प्लीज़!",
+    "en": "No, no! I promise. I will be your friend. Please!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pandit",
+     "x": 0.25,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "think"
+    },
+    {
+     "who": "tiger",
+     "x": 0.68,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "sorry",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.68,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "closed",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पंडित जी का दिल बहुत अच्छा था। उन्होंने पिंजरे का दरवाज़ा खोल दिया। चर्र!",
+    "en": "The priest had a kind heart. He opened the cage door. Creak!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pandit",
+     "x": 0.86,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "reach",
+     "flip": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "opening",
+     "top": true,
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "बाघ कूदकर बाहर आया। दहाड़! अब तो मुझे भूख लगी है! मैं तुम्हें गप्प से खा जाऊँगा!",
+    "en": "The tiger jumped out. Roar! Now I am hungry! I will gobble you up!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "roar",
+     "talk": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.82,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "surprised",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.12,
+     "y": 0.95,
+     "s": 0.96,
+     "kind": "open",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पंडित जी बोले: यह तो गलत है! तुमने वादा किया था। चलो, किसी और से पूछते हैं।",
+    "en": "The priest said: That is not fair! You made a promise. Let's ask someone else."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.35,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "angry"
+    },
+    {
+     "who": "pandit",
+     "x": 0.78,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "point",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.08,
+     "y": 0.95,
+     "s": 0.84,
+     "kind": "open",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "उन्होंने बरगद दादा से पूछा। पेड़ बोला: लोग मेरी छाँव में बैठते हैं, फिर मेरी डालियाँ तोड़ते हैं। बाघ ठीक कहता है।",
+    "en": "They asked old Grandpa Banyan. The tree said: People rest in my shade, then break my branches. The tiger is right."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pandit",
+     "x": 0.6,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "sad"
+    },
+    {
+     "who": "tiger",
+     "x": 0.84,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "laugh",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "banyan",
+     "x": 0.24,
+     "y": 0.95,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "फिर उन्होंने गाय से पूछा। गाय बोली: जब मैं दूध देती थी, सब मुझे प्यार करते थे। अब कोई नहीं पूछता। बाघ ठीक है।",
+    "en": "Then they asked a cow. The cow said: When I gave milk, everyone loved me. Now nobody cares. The tiger is right."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "cow",
+     "x": 0.26,
+     "y": 0.93,
+     "s": 1.3,
+     "action": "sad"
+    },
+    {
+     "who": "pandit",
+     "x": 0.58,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "sad",
+     "flip": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.84,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.06,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तभी वहाँ आया, चंपू सियार। टुक टुक टुक! क्या हुआ, पंडित जी?",
+    "en": "Just then came Champu the jackal. Trot, trot, trot! What happened, priest ji?"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "jackal",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "walk",
+     "to": {
+      "x": 0.36,
+      "y": 0.95
+     },
+     "talk": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.62,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "sad",
+     "flip": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.86,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "पंडित जी ने सारी बात बताई। सियार ने सिर खुजाया: हम्म! मुझे तो कुछ समझ नहीं आया!",
+    "en": "The priest told him everything. The jackal scratched his head: Hmm! I don't understand at all!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "jackal",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "think",
+     "talk": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.62,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "idle",
+     "flip": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.86,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "बाघ पिंजरे में था? या पंडित जी पिंजरे में थे? या पिंजरा बाघ में था? ओहो!",
+    "en": "Was the tiger in the cage? Or was the priest in the cage? Or was the cage in the tiger? Oh dear!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "jackal",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "think",
+     "talk": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.55,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "surprised",
+     "flip": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.8,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "angry",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.06,
+     "y": 0.95,
+     "s": 0.72,
+     "kind": "open",
+     "top": true
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "x": 0.4,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "बाघ चिल्लाया: अरे बुद्धू सियार! मैं पिंजरे में था! ऐसे!",
+    "en": "The tiger shouted: Oh, silly jackal! I was in the cage! Like this!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "walk",
+     "to": {
+      "x": 0.42,
+      "y": 0.95
+     },
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.79,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "idle",
+     "flip": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.94,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "open",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "सियार बोला: अच्छा! और दरवाज़ा कैसा था? बंद था क्या?",
+    "en": "The jackal said: I see! And the door? Was it shut?"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "idle"
+    },
+    {
+     "who": "jackal",
+     "x": 0.79,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "think",
+     "talk": true,
+     "flip": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.94,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "think",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "open",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पंडित जी ने झट से दरवाज़ा बंद किया। धड़ाम! खट! अब बाघ, फिर से पिंजरे में!",
+    "en": "The priest quickly shut the door. Bang! Click! Now the tiger was back in the cage!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "surprised"
+    },
+    {
+     "who": "pandit",
+     "x": 0.74,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "reach",
+     "flip": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.92,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "closing",
+     "top": true,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "बाघ उदास होकर बोला: ओह! मैंने अपना वादा तोड़ा, इसलिए मैं फिर से बंद हो गया।",
+    "en": "The tiger said sadly: Oh! I broke my promise, so I got locked up again."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "sad",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.76,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "idle",
+     "flip": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.92,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.2,
+     "kind": "closed",
+     "top": true
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.42,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "सियार बोला: पंडित जी, सबकी मदद करो, पर सोच समझकर! चलो, अब घर चलें।",
+    "en": "The jackal said: Priest ji, help everyone, but think carefully! Come, let's go home now."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "jackal",
+     "x": 0.4,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "pandit",
+     "x": 0.66,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cage",
+     "x": 0.88,
+     "y": 0.95,
+     "s": 0.9,
+     "kind": "closed",
+     "top": true
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पंडित जी ने चंपू को धन्यवाद कहा। दोनों हँसते हँसते, घर की ओर चल दिए।",
+    "en": "The priest thanked Champu. Laughing together, the two walked home."
+   },
+   "bg": "village",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "jackal",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "walk"
+    },
+    {
+     "who": "pandit",
+     "x": 0.55,
+     "y": 0.96,
+     "s": 1.3,
+     "action": "walk"
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? सबकी मदद करो, पर समझदारी से। और जो वादा करो, उसे ज़रूर निभाओ।",
+    "en": "So children, what did we learn? Help everyone, but wisely. And always keep the promises you make."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "दया करो, समझदारी से!",
+    "en": "Be kind, and be wise!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep37-tiger-brahmin/hi/ep37-tiger-brahmin-hi.mp4",
+   "thumb": "kids/episodes/ep37-tiger-brahmin/hi/thumb.png",
+   "sheet": "kids/episodes/ep37-tiger-brahmin/hi/sheet.jpg",
+   "seconds": 146,
+   "status": "uploaded",
+   "url": "https://youtu.be/mySvD9VXSGk",
+   "visibility": "public"
+  }
+ }
+}

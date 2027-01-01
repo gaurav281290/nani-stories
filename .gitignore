@@ -1,0 +1,9 @@
+node_modules/
+*.mp4
+*.wav
+*.png
+kids/cache/
+kids/models/
+kids/logs/
+kids/.chrome-nani/
+__pycache__/

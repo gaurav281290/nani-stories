@@ -1,0 +1,187 @@
+{
+  "slug": "short21-sunehra-softhard",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Soft or hard?",
+    "hi": "नरम या सख्त?"
+  },
+  "thumbTitle": {
+    "en": "Soft or hard?",
+    "hi": "नरम या सख्त?"
+  },
+  "source": "Original soft/hard game Short based on our retelling of the public-domain Suvannahamsa Jataka (Cowell 1895-1907).",
+  "musicSeed": 213,
+  "thumbScene": "softhard",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ सुनहरा हंस। चलो खेलें, नरम या सख्त!",
+        "en": "Namaste! I am Sunehra the swan. Let's play soft or hard!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "swan",
+          "x": 0.44,
+          "y": 0.86,
+          "s": 2.4,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह पंख देखो। नरम या सख्त? नरम!",
+        "en": "Look at this feather. Soft or hard? Soft!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "feather",
+          "x": 0.5,
+          "y": 0.6,
+          "s": 3.2
+        },
+        {
+          "what": "softhard",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "soft",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह पत्थर देखो। नरम या सख्त? सख्त!",
+        "en": "Look at this stone. Soft or hard? Hard!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "boulder",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.3
+        },
+        {
+          "what": "softhard",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "hard",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह खरगोश देखो। नरम या सख्त? नरम!",
+        "en": "Look at this rabbit. Soft or hard? Soft!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 2.1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "softhard",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "soft",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह लकड़ी देखो। नरम या सख्त? सख्त!",
+        "en": "Look at this wood. Soft or hard? Hard!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1.35,
+          "kind": "whole"
+        },
+        {
+          "what": "softhard",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "hard",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सुनहरे हंस की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch Sunehra the swan's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "swan",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short21-sunehra-softhard/hi/short21-sunehra-softhard-hi.mp4",
+      "thumb": "kids/episodes/short21-sunehra-softhard/hi/thumb.png",
+      "sheet": "kids/episodes/short21-sunehra-softhard/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/64ADmPNOo_Q",
+      "visibility": "public"
+    }
+  }
+}

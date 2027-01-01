@@ -1,0 +1,32 @@
+{
+  "name": "donkey-salt",
+  "title": {"hi": "गधा और नमक", "en": "The Donkey and the Salt"},
+  "emoji": "🫏",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Donkey Carrying Salt (public domain). The sponges of the old fable become sacks of cotton; the donkey laughs at himself and works honestly.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गुड्डू गधे और उसकी चालाकी की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Guddu the donkey and his clever trick."},
+  "scenes": [
+    {"hi": "एक गाँव में, हरि काका और उनका गधा गुड्डू रहते थे।", "en": "In a village lived Uncle Hari and his donkey, Guddu.", "bg": "village", "a": [["donkey", "happy"], ["farmer", "happy"]]},
+    {"hi": "हरि काका नमक बेचते थे। रोज़ गुड्डू की पीठ पर, नमक की भारी बोरियाँ रखते।", "en": "Uncle Hari sold salt. Every day he put heavy sacks of salt on Guddu's back.", "bg": "village", "a": [["farmer", "point"], ["donkey", "idle"]]},
+    {"hi": "रास्ते में एक नदी थी। गुड्डू धीरे धीरे, पानी में चलता। छप, छप!", "en": "On the way there was a river. Guddu walked slowly through the water. Splish, splash!", "bg": "river", "a": [["donkey", "walk"]]},
+    {"hi": "एक दिन, गुड्डू का पैर फिसला, और वह पानी में बैठ गया। छपाक!", "en": "One day Guddu's foot slipped, and he sat down in the water. Splash!", "bg": "river", "a": [["donkey", "scared"]], "p": ["splash"], "zoom": true},
+    {"hi": "जब वह उठा, तो पीठ एकदम हल्की थी! अरे वाह! नमक तो पानी में घुल गया!", "en": "When he got up, his back felt so light! Oh wow! The salt had melted in the water!", "bg": "river", "a": [["donkey", "happy"]]},
+    {"hi": "गुड्डू ने सोचा: अहा! पानी में बैठो, तो बोझ हल्का! बढ़िया तरकीब है!", "en": "Guddu thought: Aha! Sit in the water and the load gets light! What a good trick!", "bg": "river", "a": [["donkey", "proud"]], "p": [["thinkbubble", "q"]]},
+    {"hi": "अगले दिन भी, गुड्डू जानबूझ कर पानी में बैठ गया। छपाक! नमक फिर घुल गया।", "en": "The next day too, Guddu sat down in the water on purpose. Splash! The salt melted again.", "bg": "river", "a": [["donkey", "proud"], ["farmer", "think"]], "p": ["splash"]},
+    {"hi": "हरि काका समझ गए। बोले: अच्छा गुड्डू! तो यह तुम्हारी शरारत है!", "en": "Uncle Hari understood. He said: I see, Guddu! So this is your little trick!", "bg": "river", "a": [["farmer", "laugh"], ["donkey", "idle"]], "zoom": true},
+    {"hi": "अगले दिन हरि काका ने, नमक की जगह, रुई की बोरियाँ रख दीं। रुई, जो पानी पी लेती है!", "en": "The next day Uncle Hari loaded sacks of cotton instead of salt. Cotton, which drinks up water!", "bg": "village", "a": [["farmer", "laugh"], ["donkey", "idle"]]},
+    {"hi": "नदी आई, और गुड्डू फिर से, पानी में बैठ गया। छपाक!", "en": "The river came, and Guddu sat down in the water again. Splash!", "bg": "river", "a": [["donkey", "proud"]], "p": ["splash"]},
+    {"hi": "पर यह क्या? बोरियाँ भारी, और भारी हो गईं! उफ़! उफ़!", "en": "But what is this? The sacks got heavier and heavier! Oof! Oof!", "bg": "river", "a": [["donkey", "sad"]], "zoom": true},
+    {"hi": "रुई ने सारा पानी पी लिया था। गुड्डू धीरे धीरे, मुश्किल से खड़ा हुआ।", "en": "The cotton had soaked up all the water. Slowly, with great effort, Guddu stood up.", "bg": "river", "a": [["donkey", "sad"]]},
+    {"hi": "हरि काका हँसे: देखा गुड्डू? हर बार चालाकी काम नहीं आती!", "en": "Uncle Hari laughed: You see, Guddu? Tricks don't work every time!", "bg": "river", "a": [["farmer", "laugh"], ["donkey", "sad"]]},
+    {"hi": "गुड्डू भी हँस पड़ा। ढेंचू ढेंचू! काका, अब मैं मेहनत से काम करूँगा।", "en": "Guddu laughed too. Hee-haw, hee-haw! Uncle, now I will work honestly.", "bg": "village", "a": [["donkey", "happy"], ["farmer", "happy"]]},
+    {"hi": "उस दिन से गुड्डू ने, ईमानदारी से काम किया। और हरि काका ने उसे मीठी गाजर दी।", "en": "From that day Guddu worked honestly. And Uncle Hari gave him a sweet carrot.", "bg": "village", "a": [["donkey", "happy"], ["farmer", "happy"]], "p": ["carrot"]}
+  ],
+  "moral": {"hi": "चालाकी हर बार काम नहीं आती। मेहनत और ईमानदारी से काम करो।", "en": "Tricks don't always work. Work hard and honestly."},
+  "card": {"hi": "ईमानदारी से काम करो!", "en": "Work honestly!"},
+  "describe": "गुड्डू गधा पानी में बैठ कर, नमक का बोझ हल्का कर लेता है। पर अगले दिन बोरी में नमक नहीं, रुई है! देखो नानी की कहानी में।",
+  "tags": ["गधा और नमक", "donkey and salt story hindi", "gadha aur namak", "aesop fables in hindi", "honesty moral story for kids"],
+  "thumb": 12,
+  "short": {"host": "donkey", "name": {"hi": "गुड्डू गधा", "en": "Guddu the donkey"}, "bg": "village", "count": "potrow", "upto": 4,
+            "sound": "ढेंचू ढेंचू!", "end": {"hi": "गुड्डू की तरकीब का क्या हुआ? पूरी कहानी नानी के साथ देखो!", "en": "What happened to Guddu's trick? Watch the full story with Nani!"}}
+}

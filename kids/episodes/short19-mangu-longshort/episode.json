@@ -1,0 +1,208 @@
+{
+  "slug": "short19-mangu-longshort",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Long or short?",
+    "hi": "लंबा या छोटा?"
+  },
+  "thumbTitle": {
+    "en": "Long or short?",
+    "hi": "लंबा या छोटा?"
+  },
+  "source": "Original long/short game Short based on our retelling of the public-domain Mahakapi Jataka (Cowell 1895-1907).",
+  "musicSeed": 193,
+  "thumbScene": "longshort",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ मंगू बंदर। चलो खेलें, लंबा या छोटा!",
+        "en": "Namaste! I am Mangu the monkey. Let's play long or short!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.46,
+          "y": 0.88,
+          "s": 2,
+          "action": "happy",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह साँप देखो। लंबा या छोटा? लंबा!",
+        "en": "Look at this snake. Long or short? Long!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "snake",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "slither"
+        }
+      ],
+      "props": [
+        {
+          "what": "lengthbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "long",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह चूहा देखो। लंबा या छोटा? छोटा!",
+        "en": "Look at this mouse. Long or short? Short!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 2.2,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "lengthbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "short",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मंगू का पुल देखो। लंबा या छोटा? लंबा!",
+        "en": "Look at Mangu's bridge. Long or short? Long!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "farbank",
+          "x": 0.86,
+          "y": 0.62,
+          "s": 1
+        },
+        {
+          "what": "mangotree",
+          "x": -0.05,
+          "y": 0.72,
+          "s": 0.7
+        },
+        {
+          "what": "monkeybridge",
+          "x": 0.105,
+          "y": 0.6,
+          "s": 0.8,
+          "n": [
+            2,
+            1060
+          ]
+        },
+        {
+          "what": "lengthbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "long",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "नन्हा चिंटू बंदर देखो। लंबा या छोटा? छोटा!",
+        "en": "Look at little Chintu the monkey. Long or short? Short!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "lengthbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "short",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मंगू बंदर की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of Mangu the monkey with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.74,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short19-mangu-longshort/hi/short19-mangu-longshort-hi.mp4",
+      "thumb": "kids/episodes/short19-mangu-longshort/hi/thumb.png",
+      "sheet": "kids/episodes/short19-mangu-longshort/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/olnrSbjxpxU",
+      "visibility": "public"
+    }
+  }
+}

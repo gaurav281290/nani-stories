@@ -1,0 +1,31 @@
+{
+  "name": "elephant-good-words",
+  "title": {"hi": "हाथी और अच्छी बातें", "en": "The Elephant Who Heard Good Words"},
+  "emoji": "🐘",
+  "type": "जातक कथा",
+  "source": "Retold in our own words from the Mahilamukha Jataka (No. 26, The Jataka, ed. E. B. Cowell, 1895-1907; public domain). Gentle version: the elephant only grumbles and trumpets, nobody is hurt, and the robbers run away ashamed.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गजू हाथी की कहानी, जिसने रात में कुछ बातें सुनीं।", "en": "Namaste, children! Today Nani will tell the story of Gaju the elephant, who heard some words at night."},
+  "scenes": [
+    {"hi": "राजा के महल में, गजू नाम का, एक प्यारा हाथी रहता था।", "en": "At the king's palace lived a lovely elephant named Gaju.", "bg": "village", "a": [["elephant", "happy"]], "p": ["palace"]},
+    {"hi": "गजू सबसे प्यार करता था। वह बच्चों को, सूँड़ से झुलाता था। झूम झूम!", "en": "Gaju loved everyone. He swung the children with his trunk. Swing swing!", "bg": "village", "a": [["elephant", "swing"], ["gudiya", "happy"]]},
+    {"hi": "एक रात, गजू के तबेले के पास, दो चोर आकर बैठे।", "en": "One night, two robbers came and sat near Gaju's stable.", "bg": "village", "mood": "night", "a": [["thug", "sneak", "a"], ["thug", "sneak", "b"]], "p": ["stable"]},
+    {"hi": "चोर फुसफुसाए: किसी की बात मत सुनो! सबको धक्का दो! गुस्सा करो!", "en": "The robbers whispered: Don't listen to anyone! Push everyone! Be angry!", "bg": "village", "mood": "night", "a": [["thug", "laugh", "a"], ["thug", "point", "b"]]},
+    {"hi": "गजू ने रोज़ रात, यही बातें सुनीं। और वह सोचने लगा।", "en": "Every night Gaju heard these words. And he began to think.", "bg": "village", "mood": "night", "a": [["elephant", "think"]], "p": ["stable"], "zoom": true},
+    {"hi": "अब गजू बदल गया। वह गुस्से में चिंघाड़ता: पूँ पूँ! कोई पास मत आओ!", "en": "Now Gaju changed. He trumpeted crossly: Pooo pooo! Nobody come near me!", "bg": "village", "a": [["elephant", "trumpet"]], "zoom": true},
+    {"hi": "चंदू महावत घबरा कर भागा: अरे! गजू को क्या हो गया?", "en": "Chandu the elephant keeper ran off, worried: Oh! What has happened to Gaju?", "bg": "village", "a": [["ramu", "run"], ["elephant", "trumpet"]]},
+    {"hi": "राजा चिंता में पड़ गए। उन्होंने, बुद्धिमान पंडित जी को बुलाया।", "en": "The king was worried. He called the wise Pandit ji.", "bg": "village", "a": [["raja", "think"], ["pandit", "walk"]], "p": ["palace"]},
+    {"hi": "पंडित जी ने तबेला देखा, और समझ गए: गजू ने बुरी बातें सुनी हैं!", "en": "Pandit ji looked at the stable and understood: Gaju has heard bad words!", "bg": "village", "a": [["pandit", "think"]], "p": ["stable"], "zoom": true},
+    {"hi": "पंडित जी बोले: महाराज, अब यहाँ, अच्छे लोग बैठें, और अच्छी बातें करें।", "en": "Pandit ji said: Your Majesty, now let good people sit here and say good things.", "bg": "village", "a": [["pandit", "point"], ["raja", "happy"]]},
+    {"hi": "अब रोज़ रात, अच्छी बातें होतीं: सबसे प्यार करो, सबकी मदद करो।", "en": "Now every night there were good words: Love everyone, help everyone.", "bg": "village", "mood": "night", "a": [["pandit", "read"], ["baba", "happy"]], "p": ["stable"]},
+    {"hi": "चोरों ने भी ये बातें सुनीं। वे शरमा गए, और भाग गए।", "en": "The robbers heard these words too. They felt ashamed and ran away.", "bg": "village", "mood": "night", "a": [["thug", "sorry", "a"], ["thug", "run", "b"]]},
+    {"hi": "गजू ने ध्यान से सुना। धीरे धीरे, उसका गुस्सा पिघल गया।", "en": "Gaju listened carefully. Slowly, slowly, his anger melted away.", "bg": "village", "a": [["elephant", "happy"], ["pandit", "read"]]},
+    {"hi": "सुबह गजू ने सूँड़ उठाई, और प्यार से बोला: पूँ! चंदू, मुझे माफ़ करना।", "en": "In the morning Gaju raised his trunk and said lovingly: Pooo! Chandu, I'm sorry.", "bg": "village", "a": [["elephant", "trumpet"], ["ramu", "surprised"]]},
+    {"hi": "गजू फिर सबका प्यारा दोस्त बन गया। बच्चों का झूला, फिर चलने लगा। झूम झूम!", "en": "Gaju became everyone's dear friend again. The children's swing began again. Swing swing!", "bg": "village", "a": [["elephant", "swing"], ["gudiya", "happy"], ["raja", "happy"]]}
+  ],
+  "moral": {"hi": "जैसी बातें सुनोगे, वैसे बनोगे। हमेशा अच्छी बातें सुनो।", "en": "We become like the words we hear. Always listen to good words."},
+  "card": {"hi": "अच्छी बातें सुनो!", "en": "Listen to good words!"},
+  "describe": "प्यारा गजू हाथी रात में चोरों की बुरी बातें सुनकर गुस्सैल बन जाता है! फिर पंडित जी उसे कैसे ठीक करते हैं? देखो नानी की कहानी में।",
+  "tags": ["हाथी की कहानी", "elephant story hindi", "jataka tales hindi", "good company moral story", "hathi ki kahani"],
+  "thumb": 14,
+  "short": {"host": "elephant", "name": {"hi": "गजू हाथी", "en": "Gaju the elephant"}, "bg": "village", "count": "basket", "upto": 4, "sound": "पूँ पूँ!", "end": {"hi": "गजू गुस्सा क्यों हो गया? पूरी कहानी नानी के साथ देखो!", "en": "Why did Gaju get cross? Watch the full story with Nani!"}}
+}

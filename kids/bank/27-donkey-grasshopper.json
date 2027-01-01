@@ -1,0 +1,31 @@
+{
+  "name": "donkey-grasshopper",
+  "title": {"hi": "गधा और टिड्डा", "en": "The Donkey and the Grasshopper"},
+  "emoji": "🦗",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Ass and the Grasshopper (Aesop's Fables, public domain). Gentle version: the donkey only gets hungry and tired, and his friend helps him eat well again.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गप्पू गधे की कहानी, जो टिड्डे जैसा गाना चाहता था।", "en": "Namaste, children! Today Nani will tell the story of Gappu the donkey, who wanted to sing like a grasshopper."},
+  "scenes": [
+    {"hi": "एक खेत में, गप्पू गधा रहता था। वह रोज़, हरी हरी घास खाता था। चप चप!", "en": "In a field lived Gappu the donkey. Every day he ate green, green grass. Munch munch!", "bg": "field", "a": [["donkey", "eat"]], "p": ["grass"]},
+    {"hi": "एक सुबह गप्पू ने, एक प्यारा गाना सुना। चीं चीं चीं!", "en": "One morning Gappu heard a lovely song. Cheen cheen cheen!", "bg": "field", "a": [["donkey", "idle"], ["grasshopper", "sing"]], "say": 1},
+    {"hi": "यह टिड्डू टिड्डा था। वह नाच नाच कर, गा रहा था।", "en": "It was Tiddu the grasshopper. He was dancing and singing.", "bg": "field", "a": [["grasshopper", "dance"]], "p": ["notes"]},
+    {"hi": "गप्पू बोला: वाह टिड्डू! तुम कितना मीठा गाते हो!", "en": "Gappu said: Wow, Tiddu! How sweetly you sing!", "bg": "field", "a": [["donkey", "happy"], ["grasshopper", "bow"]]},
+    {"hi": "गप्पू ने पूछा: तुम क्या खाते हो, जो इतना मीठा गाते हो?", "en": "Gappu asked: What do you eat, that you sing so sweetly?", "bg": "field", "a": [["donkey", "idle"], ["grasshopper", "idle"]]},
+    {"hi": "टिड्डू बोला: मैं तो बस, सुबह की ओस की बूँदें पीता हूँ। टप टप!", "en": "Tiddu said: I just drink the morning dewdrops. Drip drop!", "bg": "field", "a": [["grasshopper", "happy"], ["donkey", "idle"]], "zoom": true},
+    {"hi": "गप्पू ने सोचा: अब मैं भी, सिर्फ़ ओस पिऊँगा, और मीठा गाऊँगा!", "en": "Gappu thought: Now I too will drink only dew, and sing sweetly!", "bg": "field", "a": [["donkey", "happy"]], "p": [["thinkbubble", "q"]], "zoom": true},
+    {"hi": "अगले दिन, गप्पू ने घास नहीं खाई। बस ओस की बूँदें चाटीं।", "en": "The next day, Gappu did not eat grass. He only licked the dewdrops.", "bg": "field", "a": [["donkey", "idle"]], "p": ["grass"]},
+    {"hi": "फिर उसने गाया: ढेंचू ढेंचू! पर आवाज़ तो, वैसी ही रही!", "en": "Then he sang: Hee-haw, hee-haw! But his voice stayed just the same!", "bg": "field", "a": [["donkey", "sing"]], "p": ["notes"]},
+    {"hi": "दूसरे दिन भी, गप्पू ने कुछ नहीं खाया। उसका पेट, गुड़ गुड़ करने लगा।", "en": "The next day too, Gappu ate nothing. His tummy began to rumble, grrr grrr.", "bg": "field", "a": [["donkey", "sad"]]},
+    {"hi": "गप्पू बहुत थक गया। उसकी आँखें बंद होने लगीं। उफ़!", "en": "Gappu got very tired. His eyes began to close. Oof!", "bg": "field", "a": [["donkey", "sleep"]], "zoom": true},
+    {"hi": "टिड्डू कूदता आया: गप्पू भैया! तुम ठीक तो हो?", "en": "Tiddu came hopping: Brother Gappu! Are you all right?", "bg": "field", "a": [["grasshopper", "wave"], ["donkey", "sad"]]},
+    {"hi": "टिड्डू बोला: मेरा खाना मेरे लिए है। तुम्हें तो, घास और पानी चाहिए!", "en": "Tiddu said: My food is for me. You need grass and water!", "bg": "field", "a": [["grasshopper", "think"], ["donkey", "idle"]]},
+    {"hi": "गप्पू ने पेट भर कर, घास खाई और पानी पिया। चप चप! गट गट!", "en": "Gappu ate grass and drank water till his tummy was full. Munch munch! Gulp gulp!", "bg": "field", "a": [["donkey", "eat"]], "p": ["grass"]},
+    {"hi": "गप्पू फिर ताकतवर हो गया। दोनों ने मिलकर गाया: ढेंचू! चीं चीं! वाह!", "en": "Gappu was strong again. Both sang together: Hee-haw! Cheen cheen! Wow!", "bg": "field", "a": [["donkey", "sing"], ["grasshopper", "sing"]], "p": ["notes"]}
+  ],
+  "moral": {"hi": "दूसरों की नकल मत करो। अपना सही खाना खाओ, और जैसे हो, वैसे अच्छे हो।", "en": "Don't copy others. Eat your proper food, and be happy being you."},
+  "card": {"hi": "अच्छा खाना खाओ!", "en": "Eat good food!"},
+  "describe": "गप्पू गधा टिड्डे जैसा गाने के लिए, घास खाना छोड़ देता है! फिर उसे क्या होता है? देखो नानी की कहानी में।",
+  "tags": ["गधा और टिड्डा", "donkey and grasshopper story hindi", "aesop fables hindi", "healthy eating story for kids", "gadha ki kahani"],
+  "thumb": 14,
+  "short": {"host": "donkey", "name": {"hi": "गप्पू गधा", "en": "Gappu the donkey"}, "bg": "field", "count": "canerow", "upto": 4, "sound": "ढेंचू ढेंचू!", "end": {"hi": "गप्पू ने घास खाना क्यों छोड़ा? पूरी कहानी नानी के साथ देखो!", "en": "Why did Gappu stop eating grass? Watch the full story with Nani!"}}
+}

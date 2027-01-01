@@ -1,0 +1,32 @@
+{
+  "name": "crow-swan",
+  "title": {"hi": "कौआ और हंस", "en": "The Crow Who Wanted to Be White"},
+  "emoji": "🐦‍⬛",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Crow and the Swan (Aesop's Fables, public domain). Gentle version: the crow learns he is fine just as he is.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, कालू कौए और चाँदनी हंसिनी की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Kalu the crow and Chandni the swan."},
+  "scenes": [
+    {"hi": "तालाब के पास एक पेड़ पर, कालू कौआ रहता था। काँव काँव!", "en": "Kalu the crow lived in a tree near a pond. Caw, caw!", "bg": "pond", "a": [["crow", "fly"]]},
+    {"hi": "एक दिन कालू ने तालाब में, एक सफ़ेद हंसिनी देखी। उसका नाम था चाँदनी।", "en": "One day Kalu saw a white swan in the pond. Her name was Chandni.", "bg": "pond", "a": [["swan", "happy", "white"]]},
+    {"hi": "कालू ने सोचा: वाह! कितनी सफ़ेद! और मैं? मैं तो काला हूँ।", "en": "Kalu thought: Wow! So white! And me? I am black.", "bg": "pond", "a": [["crow", "think"], ["swan", "idle", "white"]], "zoom": true},
+    {"hi": "कालू उदास हो गया। ऊँह! मुझे भी सफ़ेद बनना है!", "en": "Kalu became sad. Hmm! I want to be white too!", "bg": "pond", "a": [["crow", "sad"]]},
+    {"hi": "कालू तालाब में कूदा। छप छप! मल मल कर नहाया।", "en": "Kalu jumped into the pond. Splish, splash! He scrubbed and scrubbed.", "bg": "pond", "a": [["crow", "hop"]], "p": ["splash"]},
+    {"hi": "फिर कालू ने अपने पंख देखे। अरे! अब भी काले!", "en": "Then Kalu looked at his feathers. Oh! Still black!", "bg": "pond", "a": [["crow", "sad"]]},
+    {"hi": "कालू ने फिर नहाया। छप छप छप! सुबह नहाया, शाम नहाया।", "en": "Kalu bathed again. Splish, splash, splash! He bathed in the morning, he bathed in the evening.", "bg": "pond", "mood": "evening", "a": [["crow", "hop"]], "p": ["splash"]},
+    {"hi": "पर कालू अब भी काला था। और वह बहुत थक गया। ऊँह!", "en": "But Kalu was still black. And he got very tired. Hmm!", "bg": "pond", "mood": "evening", "a": [["crow", "sad"]], "zoom": true},
+    {"hi": "चाँदनी पास आई: कालू भैया, तुम रोज़ इतना क्यों नहाते हो?", "en": "Chandni came close: Brother Kalu, why do you bathe so much every day?", "bg": "pond", "a": [["swan", "happy", "white"], ["crow", "sad"]]},
+    {"hi": "कालू बोला: मुझे तुम्हारी तरह, सफ़ेद बनना है।", "en": "Kalu said: I want to be white, just like you.", "bg": "pond", "a": [["crow", "sad"], ["swan", "idle", "white"]]},
+    {"hi": "चाँदनी हँसी: कालू, तुम काले ही अच्छे हो! तुम्हारे पंख कितने चमकते हैं!", "en": "Chandni laughed: Kalu, you are lovely black! How your feathers shine!", "bg": "pond", "a": [["swan", "happy", "white"], ["crow", "idle"]], "zoom": true},
+    {"hi": "और तुम कितने चतुर हो! तुम्हें कंकड़ डालकर, पानी पीना आता है!", "en": "And you are so clever! You know how to drink water by dropping in pebbles!", "bg": "pond", "a": [["swan", "give", "white"], ["crow", "happy"]], "p": ["pebbles"]},
+    {"hi": "कालू ने सोचा: सच में! मैं जैसा हूँ, वैसा ही अच्छा हूँ!", "en": "Kalu thought: It's true! I am good just the way I am!", "bg": "pond", "a": [["crow", "think"]], "p": ["sparkles"], "zoom": true},
+    {"hi": "कालू ने पंख फैलाए: काँव काँव! मैं कालू, काला और खुश!", "en": "Kalu spread his wings: Caw, caw! I am Kalu, black and happy!", "bg": "pond", "a": [["crow", "happy"], ["swan", "happy", "white"]]},
+    {"hi": "दोनों दोस्त, साथ साथ नीले आसमान में उड़े। काँव काँव! वाह!", "en": "The two friends flew together in the blue sky. Caw, caw! Wow!", "bg": "sky", "a": [["crow", "fly"], ["swan", "fly", "white"]]}
+  ],
+  "moral": {"hi": "तुम जैसे हो, वैसे ही सबसे अच्छे हो। खुश रहो!", "en": "You are best just as you are. Be happy!"},
+  "card": {"hi": "जैसे हो, वैसे खुश रहो!", "en": "Be happy as you are!"},
+  "describe": "कालू कौआ सफ़ेद हंसिनी जैसा बनना चाहता है, और रोज़ नहाता है। फिर चाँदनी उसे क्या सिखाती है? देखो नानी की कहानी में।",
+  "tags": ["कौआ और हंस", "crow and swan story hindi", "kauwa ki kahani", "be yourself story for kids", "aesop fables hindi"],
+  "thumb": 13,
+  "short": {"host": "crow", "name": {"hi": "कालू कौआ", "en": "Kalu the crow"}, "bg": "pond", "count": "pebbles", "upto": 4,
+            "sound": "काँव काँव!", "end": {"hi": "कालू सफ़ेद क्यों बनना चाहता था? पूरी कहानी नानी के साथ देखो!", "en": "Why did Kalu want to be white? Watch the full story with Nani!"}}
+}

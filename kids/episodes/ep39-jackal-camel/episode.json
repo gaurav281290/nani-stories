@@ -1,0 +1,870 @@
+{
+ "slug": "ep39-jackal-camel",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Tit for Tat: The Jackal and the Camel",
+  "hi": "जैसे को तैसा: सियार और ऊँट"
+ },
+ "thumbTitle": {
+  "en": "The Jackal and the Camel",
+  "hi": "सियार और ऊँट"
+ },
+ "source": "Retold in our own words from the Indian folk tale 'Tit for Tat' (Joseph Jacobs, Indian Fairy Tales, 1892; public domain). Softened for small children: the farmers only shoo the camel out of the field (no beating); the jackal falls in the water, the camel carries him safely to the shore, he says sorry and they stay friends. The jackal eats melons instead of crabs.",
+ "musicSeed": 391,
+ "thumbScene": "camelroll",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, लंबू ऊँट और टिंकू सियार की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of Lambu the camel and Tinku the jackal."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "एक नदी के किनारे रहते थे, दो दोस्त। लंबा सा लंबू ऊँट, और छोटा सा टिंकू सियार।",
+    "en": "By a river lived two friends. Tall Lambu the camel, and small Tinku the jackal."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "happy"
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "टिंकू बोला: लंबू भैया, नदी के उस पार, मीठे मीठे गन्ने हैं! और रसीले खरबूज़े भी!",
+    "en": "Tinku said: Brother Lambu, across the river there is sweet sugarcane! And juicy melons too!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "think"
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लंबू बोला: पर तुम्हें तैरना नहीं आता। ठीक है, मेरी पीठ पर बैठ जाओ!",
+    "en": "Lambu said: But you can't swim. All right, sit on my back!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "टिंकू कूदकर, लंबू की पीठ पर बैठ गया। छप छप छप! लंबू नदी पार करने लगा।",
+    "en": "Tinku jumped onto Lambu's back. Splish, splash! Lambu started to cross the river."
+   },
+   "bg": "river",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.3,
+     "y": 0.82,
+     "s": 1.1,
+     "action": "wade",
+     "to": {
+      "x": 0.85,
+      "y": 0.82
+     }
+    },
+    {
+     "who": "jackal",
+     "x": 0,
+     "y": 0.95,
+     "s": 1,
+     "action": "happy",
+     "on": 0,
+     "dx": 0,
+     "dy": -0.26
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.33,
+     "y": 0.97,
+     "s": 0.9
+    },
+    {
+     "what": "reeds",
+     "x": 0.95,
+     "y": 0.99,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "उस पार, लंबू ने गन्ने खाए। कुरकुर कुरकुर! टिंकू ने खरबूज़े खाए। वाह, मज़ा आ गया!",
+    "en": "On the other side, Lambu ate sugarcane. Crunch, crunch! Tinku ate melons. Wow, what fun!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "eat"
+    },
+    {
+     "who": "jackal",
+     "x": 0.78,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true,
+     "hold": "half"
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.7,
+     "y": 0.97,
+     "s": 0.9
+    },
+    {
+     "what": "sugarcane",
+     "x": 0.94,
+     "y": 0.97,
+     "s": 0.85
+    },
+    {
+     "what": "melon",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "टिंकू का पेट जल्दी भर गया। वह बोला: मेरा खाना हो गया! अब मैं गाना गाऊँगा!",
+    "en": "Tinku's tummy was soon full. He said: I've finished eating! Now I will sing!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "eat"
+    },
+    {
+     "who": "jackal",
+     "x": 0.78,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.7,
+     "y": 0.97,
+     "s": 0.9
+    },
+    {
+     "what": "sugarcane",
+     "x": 0.94,
+     "y": 0.97,
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "हुआँ हुआँ! हुआँ हुआँ! टिंकू ज़ोर ज़ोर से गाने लगा। लंबू बोला: अरे, चुप हो जाओ!",
+    "en": "Howl, howl! Tinku sang very loudly. Lambu said: Hey, please be quiet!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "think",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.78,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "howl",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.7,
+     "y": 0.97,
+     "s": 0.9
+    },
+    {
+     "what": "sugarcane",
+     "x": 0.94,
+     "y": 0.97,
+     "s": 0.85
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "x": 0.6,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "आवाज़ सुनकर, खेत के किसान दौड़े आए। कौन है हमारे खेत में?",
+    "en": "Hearing the noise, the farmers came running. Who is in our field?"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "sad"
+    },
+    {
+     "who": "farmer",
+     "x": 1.1,
+     "y": 0.97,
+     "s": 1.3,
+     "action": "run",
+     "flip": true,
+     "talk": true,
+     "to": {
+      "x": 0.72,
+      "y": 0.97
+     }
+    },
+    {
+     "who": "ramu",
+     "x": 1.25,
+     "y": 0.97,
+     "s": 1.25,
+     "action": "run",
+     "flip": true,
+     "to": {
+      "x": 0.88,
+      "y": 0.97
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.55,
+     "y": 0.97,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "टिंकू झट से झाड़ी में छिप गया। पर बड़ा सा लंबू कहाँ छिपता? किसानों ने उसे खेत से भगा दिया।",
+    "en": "Tinku quickly hid in a bush. But where could big Lambu hide? The farmers shooed him out of the field."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.45,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "run",
+     "flip": true,
+     "to": {
+      "x": 0.1,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "farmer",
+     "x": 0.75,
+     "y": 0.97,
+     "s": 1.3,
+     "action": "point",
+     "flip": true
+    },
+    {
+     "who": "ramu",
+     "x": 0.9,
+     "y": 0.97,
+     "s": 1.25,
+     "action": "point",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "bush",
+     "x": 0.12,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "बेचारा लंबू! उसका आधा खाना भी नहीं हुआ था। उसका पेट खाली रह गया।",
+    "en": "Poor Lambu! He had not even eaten half his meal. His tummy stayed empty."
+   },
+   "bg": "field",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "sad"
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "फिर टिंकू आया: लंबू भैया, चलो घर चलें! मुझे वापस ले चलो।",
+    "en": "Then Tinku came: Brother Lambu, let's go home! Take me back."
+   },
+   "bg": "field",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "sly"
+    },
+    {
+     "who": "jackal",
+     "x": 0.95,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "walk",
+     "flip": true,
+     "talk": true,
+     "to": {
+      "x": 0.7,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लंबू ने पूछा: तुमने इतनी ज़ोर से क्यों गाया? टिंकू हँसा: खाने के बाद गाना, मेरी आदत है!",
+    "en": "Lambu asked: Why did you sing so loudly? Tinku laughed: Singing after dinner is my habit!"
+   },
+   "bg": "field",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "think",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "laugh",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लंबू ने टिंकू को पीठ पर बिठाया, और नदी में चल पड़ा। बीच नदी में, लंबू रुक गया।",
+    "en": "Lambu put Tinku on his back and walked into the river. In the middle of the river, Lambu stopped."
+   },
+   "bg": "river",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.3,
+     "y": 0.82,
+     "s": 1.1,
+     "action": "wade",
+     "flip": true,
+     "to": {
+      "x": 0.6,
+      "y": 0.82
+     }
+    },
+    {
+     "who": "jackal",
+     "x": 0,
+     "y": 0.95,
+     "s": 1,
+     "action": "happy",
+     "on": 0,
+     "dx": 0,
+     "dy": -0.26
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.33,
+     "y": 0.97,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लंबू बोला: खाने के बाद पानी में लोटना, मेरी आदत है! और वह लोटने लगा। छपाक!",
+    "en": "Lambu said: Rolling in the water after dinner is my habit! And he started to roll. Splash!"
+   },
+   "bg": "river",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.6,
+     "y": 0.82,
+     "s": 1.1,
+     "action": "roll",
+     "flip": true,
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.6,
+     "y": 0.52,
+     "s": 1,
+     "action": "scared",
+     "jumpTo": {
+      "x": 0.44,
+      "y": 0.86
+     },
+     "vanishAt": 0.56
+    }
+   ],
+   "props": [
+    {
+     "what": "splash",
+     "x": 0.44,
+     "y": 0.86,
+     "s": 1.3,
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "टिंकू पानी में गिर गया। बचाओ! बचाओ! वह भीग गया, और हाथ पाँव मारने लगा।",
+    "en": "Tinku fell into the water. Help! Help! He got all wet and paddled hard."
+   },
+   "bg": "river",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.68,
+     "y": 0.82,
+     "s": 1.1,
+     "action": "wade",
+     "flip": true
+    },
+    {
+     "who": "jackalswim",
+     "x": 0.42,
+     "y": 0.85,
+     "s": 1.25,
+     "action": "swim",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.95,
+     "y": 0.99,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लंबू ने उसे फिर से पीठ पर बिठाया, और किनारे पर ले आया।",
+    "en": "Lambu put him on his back again, and brought him to the shore."
+   },
+   "bg": "river",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.75,
+     "y": 0.82,
+     "s": 1.1,
+     "action": "wade",
+     "flip": true,
+     "to": {
+      "x": 0.38,
+      "y": 0.82
+     }
+    },
+    {
+     "who": "jackal",
+     "x": 0,
+     "y": 0.95,
+     "s": 1,
+     "action": "sad",
+     "kind": "wet",
+     "on": 0,
+     "dx": 0,
+     "dy": -0.26
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.33,
+     "y": 0.97,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "भीगा हुआ टिंकू बोला: लंबू भैया, माफ़ करना। मेरे गाने की वजह से, तुम्हें भागना पड़ा।",
+    "en": "Wet Tinku said: Brother Lambu, I'm sorry. Because of my singing, you had to run away."
+   },
+   "bg": "field",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle"
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "sad",
+     "flip": true,
+     "talk": true,
+     "kind": "wet"
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लंबू मुस्कुराया: जैसे को तैसा, टिंकू! अब हम दोनों, एक दूसरे का ध्यान रखेंगे। और दोनों फिर से, पक्के दोस्त बन गए।",
+    "en": "Lambu smiled: Tit for tat, Tinku! Now we will both take care of each other. And they were best friends again."
+   },
+   "bg": "field",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? दूसरों के साथ वैसा ही करो, जैसा तुम अपने साथ चाहते हो।",
+    "en": "So children, what did we learn? Treat others the way you want to be treated."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.75,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "जैसा करोगे, वैसा पाओगे!",
+    "en": "As you treat others, so they treat you!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.75,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep39-jackal-camel/hi/ep39-jackal-camel-hi.mp4",
+   "thumb": "kids/episodes/ep39-jackal-camel/hi/thumb.png",
+   "sheet": "kids/episodes/ep39-jackal-camel/hi/sheet.jpg",
+   "seconds": 145,
+   "status": "uploaded",
+   "url": "https://youtu.be/nC391tCVStQ",
+   "visibility": "public"
+  }
+ }
+}

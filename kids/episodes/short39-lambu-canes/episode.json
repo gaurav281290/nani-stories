@@ -1,0 +1,321 @@
+{
+ "slug": "short39-lambu-canes",
+ "format": "short",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Count the sugarcanes!",
+  "hi": "लंबू के गन्ने गिनो!"
+ },
+ "thumbTitle": {
+  "en": "Count with Lambu!",
+  "hi": "लंबू के साथ गिनो!"
+ },
+ "source": "Original counting Short based on our retelling of the Indian folk tale Tit for Tat (Jacobs 1892, public domain).",
+ "musicSeed": 393,
+ "thumbScene": "canecount",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते! मैं हूँ लंबू ऊँट। मुझे मीठे गन्ने बहुत पसंद हैं! चलो, गन्ने गिनें!",
+    "en": "Namaste! I am Lambu the camel. I love sweet sugarcane! Let's count the sugarcanes!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.64,
+     "y": 0.97,
+     "s": 1.45,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.13,
+     "y": 0.97,
+     "s": 1.35,
+     "n": [
+      4,
+      4
+     ]
+    },
+    {
+     "what": "canerow",
+     "x": 0.42,
+     "y": 0.47,
+     "s": 1.6,
+     "n": [
+      0,
+      0
+     ]
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "एक गन्ना! एक!",
+    "en": "One sugarcane! One!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.64,
+     "y": 0.97,
+     "s": 1.45,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.13,
+     "y": 0.97,
+     "s": 1.35,
+     "n": [
+      4,
+      4
+     ]
+    },
+    {
+     "what": "canerow",
+     "x": 0.42,
+     "y": 0.47,
+     "s": 1.6,
+     "n": [
+      1,
+      1
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      1,
+      1
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 3.1
+  },
+  {
+   "text": {
+    "hi": "दो गन्ने! एक, दो!",
+    "en": "Two sugarcanes! One, two!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.64,
+     "y": 0.97,
+     "s": 1.45,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.13,
+     "y": 0.97,
+     "s": 1.35,
+     "n": [
+      4,
+      4
+     ]
+    },
+    {
+     "what": "canerow",
+     "x": 0.42,
+     "y": 0.47,
+     "s": 1.6,
+     "n": [
+      2,
+      2
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      2,
+      2
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 3.6
+  },
+  {
+   "text": {
+    "hi": "तीन गन्ने! एक, दो, तीन!",
+    "en": "Three sugarcanes! One, two, three!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.64,
+     "y": 0.97,
+     "s": 1.45,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.13,
+     "y": 0.97,
+     "s": 1.35,
+     "n": [
+      4,
+      4
+     ]
+    },
+    {
+     "what": "canerow",
+     "x": 0.42,
+     "y": 0.47,
+     "s": 1.6,
+     "n": [
+      3,
+      3
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      3,
+      3
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 4.1
+  },
+  {
+   "text": {
+    "hi": "और चार! एक, दो, तीन, चार! वाह!",
+    "en": "And four! One, two, three, four! Wow!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "camel",
+     "x": 0.64,
+     "y": 0.97,
+     "s": 1.45,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sugarcane",
+     "x": 0.13,
+     "y": 0.97,
+     "s": 1.35,
+     "n": [
+      4,
+      4
+     ]
+    },
+    {
+     "what": "canerow",
+     "x": 0.42,
+     "y": 0.47,
+     "s": 1.6,
+     "n": [
+      4,
+      4
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      4,
+      4
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "sparkles",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.2,
+     "at": 0.5
+    }
+   ],
+   "minSec": 4.6
+  },
+  {
+   "text": {
+    "hi": "लंबू ने नदी में टिंकू सियार को, पानी में क्यों गिराया? पूरी कहानी नानी के साथ देखो!",
+    "en": "Why did Lambu drop Tinku the jackal in the river? Watch the full story with Nani!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.3,
+     "y": 0.97,
+     "s": 1.3,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.72,
+     "y": 0.9,
+     "s": 1.3,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [],
+   "minSec": 5
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/short39-lambu-canes/hi/short39-lambu-canes-hi.mp4",
+   "thumb": "kids/episodes/short39-lambu-canes/hi/thumb.png",
+   "sheet": "kids/episodes/short39-lambu-canes/hi/sheet.jpg",
+   "seconds": 32,
+   "status": "uploaded",
+   "url": "https://youtube.com/shorts/Th5naEnzdH0",
+   "visibility": "public"
+  }
+ }
+}

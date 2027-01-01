@@ -1,0 +1,31 @@
+{
+  "name": "hare-frogs",
+  "title": {"hi": "डरपोक खरगोश और मेंढक", "en": "The Timid Hare and the Frogs"},
+  "emoji": "🐰",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Hares and the Frogs (Aesop's Fables, public domain). Gentle version: the hare simply goes for a walk, and the frogs teach him to be brave.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, पुच्चू खरगोश की कहानी, जो हर चीज़ से डरता था।", "en": "Namaste, children! Today Nani will tell the story of Puchchu the hare, who was afraid of everything."},
+  "scenes": [
+    {"hi": "जंगल में, पुच्चू खरगोश रहता था। वह बहुत छोटा, और बहुत डरपोक था।", "en": "In the forest lived Puchchu the hare. He was very small and very timid.", "bg": "forest", "a": [["hare", "idle"]]},
+    {"hi": "एक पत्ता गिरा, सर्र! पुच्चू डर गया: बाप रे! भागो!", "en": "A leaf fell, swish! Puchchu got scared: Oh my! Run!", "bg": "forest", "a": [["hare", "scared"]], "zoom": true},
+    {"hi": "हवा चली, सूँ सूँ! पुच्चू फिर डर गया: भागो भागो!", "en": "The wind blew, whoo whoo! Puchchu got scared again: Run, run!", "bg": "forest", "a": [["pawan", "blow"], ["hare", "scared"]], "say": 1},
+    {"hi": "एक कौआ बोला: काँव! पुच्चू उछल पड़ा: अरे बाबा! भागो!", "en": "A crow called: Caw! Puchchu jumped: Oh dear! Run!", "bg": "forest", "a": [["crow", "happy"], ["hare", "run"]], "say": 1},
+    {"hi": "पुच्चू उदास होकर बैठ गया: मैं तो हर चीज़ से डरता हूँ।", "en": "Puchchu sat down sadly: I am afraid of everything.", "bg": "forest", "a": [["hare", "sad"]], "zoom": true},
+    {"hi": "पुच्चू बोला: चलो, थोड़ा घूम कर आता हूँ। शायद मन अच्छा हो जाए।", "en": "Puchchu said: Let me go for a little walk. Maybe I will feel better.", "bg": "forest", "a": [["hare", "walk"]]},
+    {"hi": "वह फुदकता फुदकता, तालाब के पास पहुँचा। फुदक, फुदक!", "en": "Hopping along, he reached a pond. Hop, hop!", "bg": "pond", "a": [["hare", "hop"]]},
+    {"hi": "तालाब के किनारे, बहुत सारे मेंढक बैठे थे। टर्र टर्र!", "en": "Many frogs were sitting at the edge of the pond. Croak croak!", "bg": "pond", "a": [["frog", "croak"]]},
+    {"hi": "पुच्चू को देखते ही, मेंढक डर कर, पानी में कूद गए। छप! छपाक!", "en": "As soon as they saw Puchchu, the frogs got scared and jumped into the water. Splash! Splosh!", "bg": "pond", "a": [["hare", "idle"], ["frog", "idle"]], "p": ["splash"]},
+    {"hi": "पुच्चू हैरान हो गया: अरे! ये मेंढक तो, मुझसे डर गए!", "en": "Puchchu was amazed: Oh! These frogs got scared of me!", "bg": "pond", "a": [["hare", "think"]], "zoom": true},
+    {"hi": "एक नन्हा मेंढक बाहर झाँका: तुम कौन हो? क्या तुम हमें डराओगे?", "en": "A little frog peeked out: Who are you? Will you scare us?", "bg": "pond", "a": [["frog", "idle"], ["hare", "idle"]]},
+    {"hi": "पुच्चू हँसा: नहीं नहीं! मैं तो खुद, बहुत डरता हूँ!", "en": "Puchchu laughed: No, no! I get very scared myself!", "bg": "pond", "a": [["hare", "laugh"], ["frog", "idle"]]},
+    {"hi": "मेंढक बोला: डर तो सबको लगता है। पर हम, हिम्मत रखते हैं! टर्र!", "en": "The frog said: Everyone feels afraid. But we stay brave! Croak!", "bg": "pond", "a": [["frog", "croak"], ["hare", "idle"]]},
+    {"hi": "पुच्चू ने सीना तान कर कहा: तो आज से, मैं भी हिम्मत रखूँगा!", "en": "Puchchu stood tall and said: Then from today, I will be brave too!", "bg": "pond", "a": [["hare", "happy"], ["frog", "happy"]]},
+    {"hi": "अब पत्ता गिरे, या हवा चले, पुच्चू मुस्कुराता है: मैं बहादुर हूँ! फुदक फुदक!", "en": "Now when a leaf falls or the wind blows, Puchchu smiles: I am brave! Hop hop!", "bg": "forest", "a": [["hare", "hop"], ["pawan", "laugh"]]}
+  ],
+  "moral": {"hi": "डर सबको लगता है। हिम्मत रखो, तुम बहादुर हो!", "en": "Everyone feels afraid. Be brave, you are strong!"},
+  "card": {"hi": "हिम्मत रखो!", "en": "Be brave!"},
+  "describe": "पुच्चू खरगोश हर चीज़ से डरता है, एक पत्ते से भी! फिर तालाब के मेंढक उसे हिम्मत सिखाते हैं। देखो नानी की कहानी में।",
+  "tags": ["खरगोश की कहानी", "hare and frogs story hindi", "aesop fables hindi", "courage story for kids", "kharagosh ki kahani"],
+  "thumb": 13,
+  "short": {"host": "hare", "name": {"hi": "पुच्चू खरगोश", "en": "Puchchu the hare"}, "bg": "forest", "count": "cloudrow", "upto": 4, "sound": "फुदक फुदक!", "end": {"hi": "पुच्चू बहादुर कैसे बना? पूरी कहानी नानी के साथ देखो!", "en": "How did Puchchu become brave? Watch the full story with Nani!"}}
+}

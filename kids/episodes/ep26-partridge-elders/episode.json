@@ -1,0 +1,883 @@
+{
+  "slug": "ep26-partridge-elders",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Partridge, the Monkey and the Elephant",
+    "hi": "तीतर, बंदर और हाथी"
+  },
+  "thumbTitle": {
+    "en": "Who is the Oldest?",
+    "hi": "सबसे बड़ा कौन?"
+  },
+  "source": "Retold in our own words from the public-domain Tittira Jataka (Cowell 1895-1907), no. 37. Softened: the friends only squabble over who eats the fruit first; they end by sharing.",
+  "musicSeed": 261,
+  "thumbScene": "partridge",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी तीन दोस्तों की कहानी। टीटू तीतर, चीकू बंदर और भोलू हाथी!",
+        "en": "Namaste, children! Today Nani will tell a story of three friends: Titu the partridge, Chiku the monkey and Bholu the elephant!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में एक बहुत बड़ा बरगद का पेड़ था। उसके नीचे तीनों दोस्त रहते थे।",
+        "en": "In a forest there was a very big banyan tree. The three friends lived under it."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "idle"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "idle",
+          "kind": "titar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर तीनों हर दिन झगड़ते थे। मैं पहले! नहीं, मैं पहले!",
+        "en": "But every day the three of them quarrelled. Me first! No, me first!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "think"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "angry",
+          "kind": "titar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "scared",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "squabble",
+          "x": 0.5,
+          "y": 0.45,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू बोला, मैं सबसे बड़ा हूँ। मीठे फल पहले मैं खाऊँगा!",
+        "en": "Bholu said, I am the biggest. I will eat the sweet fruit first!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "trumpet",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.78,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "mango",
+          "x": 0.66,
+          "y": 0.79,
+          "s": 1.8
+        },
+        {
+          "what": "mango",
+          "x": 0.62,
+          "y": 0.79,
+          "s": 1.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीकू कूदा, नहीं! मैं सबसे तेज़ हूँ। फल पहले मैं खाऊँगा!",
+        "en": "Chiku jumped, No! I am the fastest. I will eat the fruit first!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.25,
+          "y": 0.93,
+          "s": 1.25,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "jump",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "mango",
+          "x": 0.42,
+          "y": 0.79,
+          "s": 1.8
+        },
+        {
+          "what": "mango",
+          "x": 0.47,
+          "y": 0.79,
+          "s": 1.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टीटू बोली, रुको, रुको! झगड़ा अच्छा नहीं। जो हम में सबसे बूढ़ा है, हम उसकी बात मानेंगे।",
+        "en": "Titu said, Stop, stop! Quarrelling is not good. We will listen to whoever is the oldest among us."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "think",
+          "kind": "titar",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "bulb",
+          "x": 0.62,
+          "y": 0.42,
+          "s": 0.8,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर सबसे बूढ़ा कौन है? तीनों सोचने लगे। हम्म!",
+        "en": "But who is the oldest? The three began to think. Hmm!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "think"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "think",
+          "kind": "titar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू बोला, जब मैं छोटा सा बच्चा था, यह बरगद बस एक छोटी झाड़ी था।",
+        "en": "Bholu said, When I was a tiny baby, this banyan was just a little bush."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.38,
+          "y": 0.93,
+          "s": 0.95,
+          "action": "walk"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.62,
+          "y": 0.93,
+          "s": 1,
+          "kind": "bush"
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मैं उसके ऊपर से चलता, तो पत्ते मेरे पेट को छूते थे। गुदगुदी!",
+        "en": "When I walked over it, the leaves touched my tummy. Tickle tickle!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.5,
+          "y": 0.93,
+          "s": 0.95,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 0.9,
+          "kind": "bush",
+          "top": true
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीकू बोला, जब मैं छोटा था, यह पेड़ एक नन्हा पौधा था।",
+        "en": "Chiku said, When I was little, this tree was a tiny plant."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "sit"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.6,
+          "y": 0.92,
+          "s": 1.7,
+          "kind": "small"
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मैं ज़मीन पर बैठकर, इसकी सबसे ऊपर वाली पत्तियाँ खा लेता था। चप चप!",
+        "en": "Sitting on the ground, I could eat its very top leaves. Munch munch!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.4,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.56,
+          "y": 0.92,
+          "s": 1.6,
+          "kind": "small"
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब टीटू मुस्कुराई। उसने कहा, अब मेरी बात सुनो।",
+        "en": "Now Titu smiled. She said, Now listen to me."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "idle"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बहुत पहले, मैंने दूर एक बरगद का फल खाया। उसका एक बीज, यहाँ ज़मीन पर गिरा।",
+        "en": "Long ago, far away, I ate a banyan fruit. One of its seeds fell here on the ground."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.3,
+          "y": 0.5,
+          "s": 1.5,
+          "action": "fly",
+          "kind": "titar",
+          "to": {
+            "x": 0.75,
+            "y": 0.35
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "seed",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.4,
+          "fallFrom": 0.45,
+          "at": 0.55
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उसी छोटे से बीज से, यह बड़ा बरगद उगा है! वाह!",
+        "en": "From that tiny seed, this big banyan grew! Wow!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.25,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar"
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "sparkles",
+          "x": 0.5,
+          "y": 0.35,
+          "s": 1.2,
+          "at": 0.4
+        },
+        {
+          "what": "seed",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू और चीकू बोले, अरे! तो टीटू, तुम हम सबसे बड़ी हो!",
+        "en": "Bholu and Chiku said, Oh! So Titu, you are the oldest of us all!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू ने सूँड़ उठाई, चीकू ने हाथ जोड़े। नमस्ते, टीटू दादी!",
+        "en": "Bholu raised his trunk, Chiku folded his hands. Namaste, Granny Titu!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "trumpet"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "hearts",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 1.2,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उस दिन से वे झगड़ते नहीं थे। टीटू दादी की बात सब प्यार से सुनते थे।",
+        "en": "From that day they did not quarrel. Everyone listened to Granny Titu with love."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "idle"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "idle",
+          "kind": "titar",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "sit",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और मीठे फल? सबने मिलकर बाँटकर खाए! कितना मज़ा!",
+        "en": "And the sweet fruit? They all shared and ate together! What fun!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "happy"
+        },
+        {
+          "who": "quail",
+          "x": 0.52,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "peck",
+          "kind": "titar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        },
+        {
+          "what": "mango",
+          "x": 0.64,
+          "y": 0.79,
+          "s": 1.8
+        },
+        {
+          "what": "mango",
+          "x": 0.69,
+          "y": 0.79,
+          "s": 1.8
+        },
+        {
+          "what": "mango",
+          "x": 0.38,
+          "y": 0.79,
+          "s": 1.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? बड़ों का आदर करो, और उनकी बात प्यार से सुनो!",
+        "en": "So children, what did we learn? Respect your elders, and listen to them with love!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "kind": "titar",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "बड़ों का आदर करो!",
+        "en": "Respect your elders!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज दादा दादी को प्यार से नमस्ते करना।",
+        "en": "Bye-bye, children! Say a loving namaste to your grandparents today."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.55,
+          "y": 0.95,
+          "s": 0.8,
+          "action": "happy"
+        },
+        {
+          "who": "quail",
+          "x": 0.84,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "happy",
+          "kind": "titar",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep26-partridge-elders/hi/ep26-partridge-elders-hi.mp4",
+      "thumb": "kids/episodes/ep26-partridge-elders/hi/thumb.png",
+      "sheet": "kids/episodes/ep26-partridge-elders/hi/sheet.jpg",
+      "seconds": 110,
+      "status": "uploaded",
+      "url": "https://youtu.be/QmYqOo39Nbc",
+      "visibility": "public"
+    }
+  }
+}

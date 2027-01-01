@@ -1,0 +1,32 @@
+{
+  "name": "lion-cave",
+  "title": {"hi": "बोलने वाली गुफा", "en": "The Talking Cave"},
+  "emoji": "🦁",
+  "type": "पंचतंत्र",
+  "source": "Retold in our own words from the Panchatantra tale of the lion and the talking cave (The Panchatantra, tr. Arthur W. Ryder, 1925; public domain). Gentle version: nobody is hurt, the lion just goes away grumbling.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चिंटू सियार और बोलने वाली गुफा की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Chintu the jackal and the talking cave."},
+  "scenes": [
+    {"hi": "जंगल में गुर्रू शेर रहता था। एक दिन उसे बहुत भूख लगी।", "en": "Gurru the lion lived in the forest. One day he was very hungry.", "bg": "forest", "a": [["lion", "walk"]]},
+    {"hi": "गुर्रू ने दिन भर ढूँढा, पर कुछ नहीं मिला। ऊँह, बहुत थक गया!", "en": "Gurru searched all day but found nothing. Ugh, he was so tired!", "bg": "forest", "mood": "hot", "a": [["lion", "yawn"]]},
+    {"hi": "तभी उसे एक बड़ी गुफा दिखी। गुर्रू ने सोचा: यह किसकी गुफा है?", "en": "Just then he saw a big cave. Gurru thought: Whose cave is this?", "bg": "forest", "a": [["lion", "look"]], "p": ["rock"]},
+    {"hi": "अहा! मैं अंदर छिप जाता हूँ। गुफा वाला आएगा, तो पकड़ लूँगा!", "en": "Aha! I will hide inside. When the owner of the cave comes, I will catch him!", "bg": "forest", "a": [["lion", "look"]], "p": ["bulb"], "zoom": true},
+    {"hi": "शाम को चिंटू सियार, गाना गाते गाते, अपनी गुफा लौटा। ला ला ला!", "en": "In the evening Chintu the jackal came back to his cave, singing. La la la!", "bg": "forest", "mood": "evening", "a": [["jackal", "walk"]], "p": ["rock"]},
+    {"hi": "चिंटू रुक गया। अरे! यहाँ ये बड़े बड़े पंजों के निशान कैसे?", "en": "Chintu stopped. Oh! What are these big, big paw prints here?", "bg": "forest", "mood": "evening", "a": [["jackal", "think"]], "p": ["rock"], "zoom": true},
+    {"hi": "निशान अंदर जाते हैं, पर बाहर नहीं आते। ज़रूर अंदर कोई है!", "en": "The prints go in, but they don't come out. Someone must be inside!", "bg": "forest", "mood": "evening", "a": [["jackal", "think"]], "p": [["thinkbubble", "q"]]},
+    {"hi": "चिंटू ने एक तरकीब सोची। उसने ज़ोर से पुकारा: नमस्ते गुफा!", "en": "Chintu thought of a trick. He called out loudly: Hello, cave!", "bg": "forest", "mood": "evening", "a": [["jackal", "howl"]], "p": ["rock"]},
+    {"hi": "गुफा चुप रही। चिंटू फिर बोला: रोज़ तो तुम जवाब देती हो, गुफा! आज चुप क्यों?", "en": "The cave stayed quiet. Chintu said again: Every day you answer me, cave! Why so quiet today?", "bg": "forest", "mood": "evening", "a": [["jackal", "howl"]], "p": ["rock"]},
+    {"hi": "अंदर गुर्रू ने सोचा: अरे, गुफा तो रोज़ बोलती है! मुझे जवाब देना चाहिए।", "en": "Inside, Gurru thought: Oh, the cave talks every day! I should answer.", "bg": "forest", "mood": "evening", "a": [["lion", "look"]], "p": ["rock"]},
+    {"hi": "गुर्रू ज़ोर से बोला: नमस्ते चिंटू! अंदर आ जाओ! गुर्र!", "en": "Gurru said loudly: Hello, Chintu! Come on in! Grrr!", "bg": "forest", "mood": "evening", "a": [["lion", "roar"]], "p": ["rock"], "zoom": true},
+    {"hi": "चिंटू हँसा: हा हा! गुफाएँ कभी नहीं बोलतीं! मैं समझ गया, अंदर शेर है!", "en": "Chintu laughed: Ha ha! Caves never talk! Now I know, there's a lion inside!", "bg": "forest", "mood": "evening", "a": [["jackal", "laugh"], ["lion", "look"]], "p": ["rock"]},
+    {"hi": "और चिंटू, सर्र से दूर भाग गया। सोच समझकर ही, अंदर जाना चाहिए!", "en": "And Chintu ran far away, whoosh! You should think before you walk in!", "bg": "forest", "mood": "evening", "a": [["jackal", "run"]]},
+    {"hi": "गुर्रू बाहर आया, बड़बड़ाता हुआ: ऊँह! चतुर सियार ने मुझे बुद्धू बना दिया!", "en": "Gurru came out, grumbling: Hmph! That clever jackal fooled me!", "bg": "forest", "mood": "night", "a": [["lion", "sad"]], "p": ["rock"]},
+    {"hi": "गुर्रू दूसरे जंगल चला गया। और चिंटू, अपनी गुफा में आराम से सोया।", "en": "Gurru went off to another forest. And Chintu slept peacefully in his cave.", "bg": "forest", "mood": "night", "a": [["lion", "walk"], ["jackal", "happy"]], "say": 1}
+  ],
+  "moral": {"hi": "कहीं भी जाने से पहले, ध्यान से देखो और सोचो।", "en": "Before you go anywhere, look carefully and think."},
+  "card": {"hi": "सोचो, फिर अंदर जाओ!", "en": "Think before you walk in!"},
+  "describe": "गुर्रू शेर चिंटू सियार की गुफा में छिप जाता है। पर चतुर चिंटू गुफा से बात करके सच जान लेता है! देखो नानी की कहानी में।",
+  "tags": ["बोलने वाली गुफा", "talking cave story hindi", "panchatantra stories hindi", "sher aur siyar", "lion and jackal story"],
+  "thumb": 11,
+  "short": {"host": "jackal", "name": {"hi": "चिंटू सियार", "en": "Chintu the jackal"}, "bg": "forest", "count": "pebbles", "upto": 4,
+            "sound": "हू हू!", "end": {"hi": "चिंटू ने गुफा से क्या कहा? पूरी कहानी नानी के साथ देखो!", "en": "What did Chintu say to the cave? Watch the full story with Nani!"}}
+}

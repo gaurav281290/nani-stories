@@ -1,0 +1,225 @@
+{
+  "slug": "short09-gajraj-mice",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count the mice with Gajraj!",
+    "hi": "गजराज के साथ चूहे गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count the mice!",
+    "hi": "चूहे गिनो!"
+  },
+  "source": "Original counting short based on our retelling of the public-domain Panchatantra tale 'The Mice That Set Elephants Free' (Ryder 1925).",
+  "musicSeed": 93,
+  "thumbScene": "elephantmice",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ गजराज हाथी। आज चूहे मेरी सवारी करेंगे!",
+        "en": "Namaste! I am Gajraj the elephant. Today the mice will ride on me!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.41,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "idle",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 4.5,
+      "cam": {
+        "zoom": [
+          1.06,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "चलो, मेरे साथ गिनो, कितने चूहे चढ़ते हैं!",
+        "en": "Come on, count with me, how many mice climb up!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.41,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "happy",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "एक, टप! दो, टप! तीन, टप! चार, टप! पाँच, टप!",
+        "en": "One, hop! Two, hop! Three, hop! Four, hop! Five, hop!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.41,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "idle",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mouserow",
+          "x": 0.335,
+          "y": 0.547,
+          "s": 0.9,
+          "n": [
+            0,
+            5
+          ],
+          "top": true
+        }
+      ],
+      "minSec": 11,
+      "count": true,
+      "drops": {
+        "n": 5,
+        "from": {
+          "x": -0.08,
+          "y": 0.8
+        },
+        "to": {
+          "x": 0.335,
+          "y": 0.53
+        },
+        "fruit": "mouse"
+      }
+    },
+    {
+      "text": {
+        "hi": "कितने चूहे चढ़े? पाँच! शाबाश!",
+        "en": "How many mice climbed up? Five! Well done!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.41,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "idle",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mouserow",
+          "x": 0.335,
+          "y": 0.547,
+          "s": 0.9,
+          "n": [
+            5,
+            5
+          ],
+          "top": true
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.5,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "एक दिन मैं जाल में फँस गया! मुझे किसने बचाया?",
+        "en": "One day I got stuck in a net! Who saved me?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.45,
+          "y": 0.86,
+          "s": 1.35,
+          "action": "scared",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.868,
+          "s": 1.36,
+          "top": true
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "हाथी और चूहे की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the elephants and the mice with Nani!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.48,
+          "y": 0.8,
+          "s": 1.6,
+          "action": "happy",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.34,
+          "y": 0.93,
+          "s": 2.1,
+          "action": "wave",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short09-gajraj-mice/hi/short09-gajraj-mice-hi.mp4",
+      "thumb": "kids/episodes/short09-gajraj-mice/hi/thumb.png",
+      "sheet": "kids/episodes/short09-gajraj-mice/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/ZiBSf-Bb0QQ",
+      "visibility": "public"
+    }
+  }
+}

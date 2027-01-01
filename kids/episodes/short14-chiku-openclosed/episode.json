@@ -1,0 +1,219 @@
+{
+  "slug": "short14-chiku-openclosed",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Open or closed?",
+    "hi": "खुला या बंद?"
+  },
+  "thumbTitle": {
+    "en": "Open or closed?",
+    "hi": "खुला या बंद?"
+  },
+  "source": "Original open/closed game Short based on our retelling of the public-domain Panchatantra tale of the monkey and the wedge (Ryder 1925).",
+  "musicSeed": 143,
+  "thumbScene": "openclosed",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ चीकू बंदर। चलो खेलें, खुला या बंद!",
+        "en": "Namaste! I am Chiku the monkey. Let's play open or closed!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.48,
+          "y": 0.84,
+          "s": 2.5,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह देखो, एक डिब्बा। खुला या बंद? बंद!",
+        "en": "Look, a box. Open or closed? Closed!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 1.75,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "mangobox",
+          "x": 0.68,
+          "y": 0.84,
+          "s": 1.6,
+          "kind": "closed"
+        },
+        {
+          "what": "lock",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "closed",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "अरे वाह, डिब्बे में आम हैं! खुला या बंद? खुला!",
+        "en": "Oh wow, there are mangoes in the box! Open or closed? Open!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 1.75,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "mangobox",
+          "x": 0.68,
+          "y": 0.84,
+          "s": 1.6,
+          "kind": "open"
+        },
+        {
+          "what": "lock",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "open",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह देखो, एक छाता। खुला या बंद? बंद!",
+        "en": "Look, an umbrella. Open or closed? Closed!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 1.75,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "umbrella",
+          "x": 0.7,
+          "y": 0.84,
+          "s": 1.6,
+          "kind": "closed"
+        },
+        {
+          "what": "lock",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "closed",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "अब छाता देखो। खुला या बंद? खुला!",
+        "en": "Now look at the umbrella. Open or closed? Open!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 1.75,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "umbrella",
+          "x": 0.68,
+          "y": 0.84,
+          "s": 1.45,
+          "kind": "open"
+        },
+        {
+          "what": "lock",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "open",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "बंदर और कील की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the monkey and the wedge with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.9,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.87,
+          "s": 1.35,
+          "action": "happy"
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short14-chiku-openclosed/hi/short14-chiku-openclosed-hi.mp4",
+      "thumb": "kids/episodes/short14-chiku-openclosed/hi/thumb.png",
+      "sheet": "kids/episodes/short14-chiku-openclosed/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/dB7O3KeDSL0",
+      "visibility": "public"
+    }
+  }
+}

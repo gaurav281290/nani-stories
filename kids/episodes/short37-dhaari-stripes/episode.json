@@ -1,0 +1,260 @@
+{
+ "slug": "short37-dhaari-stripes",
+ "format": "short",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Count the tiger's stripes!",
+  "hi": "बाघ की धारियाँ गिनो!"
+ },
+ "thumbTitle": {
+  "en": "Count with Dhaari!",
+  "hi": "धारी के साथ गिनो!"
+ },
+ "source": "Original counting Short based on our retelling of the Indian folk tale The Tiger, the Brahman, and the Jackal (Jacobs 1892, public domain).",
+ "musicSeed": 373,
+ "thumbScene": "stripecount",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते! मैं हूँ धारी बाघ। पर अरे! मेरी धारियाँ कहाँ गईं? चलो, गिनकर वापस लगाएँ!",
+    "en": "Namaste! I am Dhaari the tiger. But oh! Where did my stripes go? Let's count them back on!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "surprised",
+     "n": 0,
+     "talk": true
+    }
+   ],
+   "props": [],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "छप! एक धारी! एक!",
+    "en": "Splash! One stripe! One!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 0,
+     "talk": true,
+     "vanishAt": 0.35
+    },
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 1,
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      1,
+      1
+     ],
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "छप! दो धारियाँ! एक, दो!",
+    "en": "Splash! Two stripes! One, two!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 1,
+     "talk": true,
+     "vanishAt": 0.35
+    },
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 2,
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      2,
+      2
+     ],
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "छप! तीन धारियाँ! एक, दो, तीन!",
+    "en": "Splash! Three stripes! One, two, three!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 2,
+     "talk": true,
+     "vanishAt": 0.35
+    },
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 3,
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      3,
+      3
+     ],
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "और चार! वाह, चार धारियाँ! दहाड़!",
+    "en": "And four! Wow, four stripes! Roar!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "happy",
+     "n": 3,
+     "talk": true,
+     "vanishAt": 0.35
+    },
+    {
+     "who": "tiger",
+     "x": 0.4,
+     "y": 0.82,
+     "s": 1.7,
+     "action": "roar",
+     "n": 4,
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      4,
+      4
+     ],
+     "at": 0.35
+    },
+    {
+     "what": "sparkles",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.2,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धारी बाघ पिंजरे में कैसे पहुँचा? पूरी कहानी नानी के साथ देखो!",
+    "en": "How did Dhaari the tiger end up in a cage? Watch the full story with Nani!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.3,
+     "y": 0.97,
+     "s": 1.3,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.7,
+     "y": 0.9,
+     "s": 0.75,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [],
+   "minSec": 5
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/short37-dhaari-stripes/hi/short37-dhaari-stripes-hi.mp4",
+   "thumb": "kids/episodes/short37-dhaari-stripes/hi/thumb.png",
+   "sheet": "kids/episodes/short37-dhaari-stripes/hi/sheet.jpg",
+   "seconds": 27,
+   "status": "uploaded",
+   "url": "https://youtube.com/shorts/KJh9_LBfxG8",
+   "visibility": "public"
+  }
+ }
+}

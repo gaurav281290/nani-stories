@@ -1,0 +1,32 @@
+{
+  "name": "elephant-game",
+  "title": {"hi": "हाथी और आँख-मिचौली", "en": "The Elephant and the Blindfold Game"},
+  "emoji": "🐘",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the old Indian parable of the blind men and the elephant (Udana 6.4, Pali Canon; public domain). Gentle version: children play a blindfold game and find the whole truth together.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गोलू हाथी और आँख-मिचौली के खेल की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Golu the elephant and a blindfold game."},
+  "scenes": [
+    {"hi": "एक दिन सोनू, गुड़िया, टिक्कू और दीनू, बगीचे में खेल रहे थे।", "en": "One day Sonu, Gudiya, Tikku and Deenu were playing in the garden.", "bg": "garden", "a": [["sonu", "happy"], ["gudiya", "happy"], ["tikku", "laugh"]]},
+    {"hi": "दीनू बोला: चलो, आँख-मिचौली खेलें! सब आँखों पर पट्टी बाँधो!", "en": "Deenu said: Let's play a blindfold game! Everyone, tie a cloth over your eyes!", "bg": "garden", "a": [["deenu", "point"], ["tikku", "happy"]], "zoom": true},
+    {"hi": "तभी धम धम धम! गोलू हाथी, धीरे धीरे बगीचे में आया।", "en": "Just then, thump, thump, thump! Golu the elephant slowly came into the garden.", "bg": "garden", "a": [["elephant", "walk"]]},
+    {"hi": "गोलू हाथी हँसा: बच्चों, पट्टी मत खोलना! छूकर बताओ, मैं कौन हूँ?", "en": "Golu the elephant laughed: Children, don't open your eyes! Touch me and tell me who I am!", "bg": "garden", "a": [["elephant", "happy"], ["deenu", "laugh"]]},
+    {"hi": "सोनू ने गोलू की सूँड छुई। लंबी और मुड़ी हुई! यह तो साँप है!", "en": "Sonu touched Golu's trunk. Long and curly! This is a snake!", "bg": "garden", "a": [["sonu", "reach"], ["elephant", "swing"]], "zoom": true},
+    {"hi": "गुड़िया ने गोलू का कान छुआ। फर फर! यह तो बड़ा पंखा है!", "en": "Gudiya touched Golu's ear. Flap, flap! This is a big fan!", "bg": "garden", "a": [["gudiya", "surprised"], ["elephant", "happy"]]},
+    {"hi": "दीनू ने गोलू का पैर छुआ। मोटा और गोल! यह तो पेड़ का तना है!", "en": "Deenu touched Golu's leg. Thick and round! This is a tree trunk!", "bg": "garden", "a": [["deenu", "think"], ["elephant", "idle"]]},
+    {"hi": "टिक्कू ने गोलू की पूँछ पकड़ी। पतली पतली! यह तो रस्सी है!", "en": "Tikku held Golu's tail. Thin, thin! This is a rope!", "bg": "garden", "a": [["tikku", "surprised"], ["elephant", "idle"]]},
+    {"hi": "साँप! पंखा! पेड़! रस्सी! सब ज़ोर ज़ोर से बोलने लगे।", "en": "Snake! Fan! Tree! Rope! Everyone started shouting loudly.", "bg": "garden", "a": [["sonu", "think"], ["gudiya", "point"]], "p": ["squabble"]},
+    {"hi": "गोलू ने सूँड उठाई: पों पों! रुको बच्चों, झगड़ो मत!", "en": "Golu raised his trunk: Toot, toot! Stop, children, don't quarrel!", "bg": "garden", "a": [["elephant", "trumpet"]], "zoom": true},
+    {"hi": "एक एक करके बोलो, और सबकी बात ध्यान से सुनो।", "en": "Speak one at a time, and listen carefully to everyone.", "bg": "garden", "a": [["sonu", "idle"], ["elephant", "happy"], ["gudiya", "idle"]], "say": 1},
+    {"hi": "सोनू ने सोचा: साँप जैसी सूँड, पंखे जैसे कान...", "en": "Sonu thought: A trunk like a snake, ears like a fan...", "bg": "garden", "a": [["sonu", "think"]], "p": [["thinkbubble", "q"]]},
+    {"hi": "दीनू बोला: पेड़ जैसे पैर, रस्सी जैसी पूँछ... अरे! यह तो हाथी है!", "en": "Deenu said: Legs like trees, a tail like a rope... Oh! It's an elephant!", "bg": "garden", "a": [["deenu", "surprised"], ["gudiya", "surprised"]]},
+    {"hi": "सबने पट्टी खोली। वाह! सामने गोलू हाथी, खड़ा मुस्कुरा रहा था!", "en": "Everyone took off their blindfolds. Wow! There stood Golu the elephant, smiling!", "bg": "garden", "a": [["sonu", "happy"], ["elephant", "happy"], ["gudiya", "happy"]], "say": 1},
+    {"hi": "सबने मिलकर, पूरा सच ढूँढ लिया! गोलू ने सूँड झुलाई। झूम झूम!", "en": "Together they found the whole truth! Golu swung his trunk. Swish, swish!", "bg": "garden", "a": [["tikku", "laugh"], ["elephant", "swing"], ["deenu", "laugh"]], "say": 1}
+  ],
+  "moral": {"hi": "सबकी बात सुनो, तभी पूरा सच दिखता है।", "en": "Listen to each other, and you will see the whole truth."},
+  "card": {"hi": "मिलकर सुनो, पूरा सच जानो!", "en": "Listen together, see the whole truth!"},
+  "describe": "चार दोस्त आँखों पर पट्टी बाँधकर गोलू हाथी को छूते हैं, और सब अलग अलग बात कहते हैं! फिर वे सच कैसे जानते हैं? देखो नानी की कहानी में।",
+  "tags": ["हाथी और अंधे", "blind men and the elephant hindi", "haathi ki kahani", "elephant story for kids", "moral stories hindi"],
+  "thumb": 13,
+  "short": {"host": "elephant", "name": {"hi": "गोलू हाथी", "en": "Golu the elephant"}, "bg": "garden", "count": "canerow", "upto": 4,
+            "sound": "पों पों!", "end": {"hi": "बच्चों ने गोलू को क्या क्या समझा? पूरी कहानी नानी के साथ देखो!", "en": "What did the children think Golu was? Watch the full story with Nani!"}}
+}

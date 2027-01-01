@@ -1,0 +1,1163 @@
+{
+  "slug": "ep06-doves-net",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Doves and the Hunter's Net",
+    "hi": "कबूतर और जाल"
+  },
+  "thumbTitle": {
+    "en": "The Doves and the Net",
+    "hi": "कबूतर और जाल"
+  },
+  "source": "Retold in our own words from the public-domain Hitopadesa (Edwin Arnold, 1861), 'The Doves, the Crow and the Mouse' (Chitragriva and Hiranyaka); also in the Panchatantra (Ryder 1925). Softened: the hunter is comic and no bird is hurt.",
+  "musicSeed": 61,
+  "thumbScene": "doves",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste, children! Today Nani has a story about doves who did something amazing together!",
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी कबूतरों की कहानी, जिन्होंने मिलकर कमाल कर दिया!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "minSec": 5,
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Near a big tree lived many doves. Their king was Chitru the dove.",
+        "hi": "एक बड़े पेड़ के पास बहुत सारे कबूतर रहते थे। उनका राजा था चित्रू कबूतर।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.4,
+        "y": 0.7
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 2.12,
+          "action": "idle",
+          "talk": true,
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "peck"
+        },
+        {
+          "who": "dove",
+          "x": 0.64,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "idle"
+        },
+        {
+          "who": "dove",
+          "x": 0.78,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One day, all the doves flew off to find food. Coo coo, coo coo!",
+        "hi": "एक दिन सब कबूतर खाना ढूँढने उड़े। गुटर गूँ, गुटर गूँ!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "flock",
+          "x": -0.1,
+          "y": 0.32,
+          "s": 1.35,
+          "action": "free",
+          "to": {
+            "x": 0.6,
+            "y": 0.36
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Down on the ground, rice grains were scattered everywhere. Wow! So many grains!",
+        "hi": "नीचे ज़मीन पर चावल के दाने बिखरे थे। वाह! कितने सारे दाने!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.6,
+        "y": 0.8
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.25,
+          "y": 0.5,
+          "s": 1.53,
+          "action": "fly"
+        },
+        {
+          "who": "dove",
+          "x": 0.4,
+          "y": 0.42,
+          "s": 1.53,
+          "action": "fly",
+          "tint": "#e9ecef",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.8,
+          "kind": "spread"
+        },
+        {
+          "what": "grains",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.5
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But behind a bush, a hunter was hiding. He had spread his net there.",
+        "hi": "पर झाड़ी के पीछे एक शिकारी छुपा बैठा था। उसने वहाँ अपना जाल बिछाया था।"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.84,
+          "y": 0.93,
+          "s": 1.33,
+          "action": "sneak",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.42,
+          "y": 0.8,
+          "s": 1.8,
+          "kind": "spread"
+        },
+        {
+          "what": "grains",
+          "x": 0.42,
+          "y": 0.8,
+          "s": 1.5
+        },
+        {
+          "what": "bush",
+          "x": 0.84,
+          "y": 0.92,
+          "s": 1.35,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "King Chitru said, Wait! Where did all these grains come from? Something is wrong!",
+        "hi": "राजा चित्रू बोला, रुको! यहाँ इतने दाने कहाँ से आए? कुछ गड़बड़ है!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.15
+        ],
+        "x": 0.45,
+        "y": 0.7
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.35,
+          "y": 0.86,
+          "s": 2.21,
+          "action": "think",
+          "talk": true,
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.6,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "dove",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bulb",
+          "x": 0.47,
+          "y": 0.45,
+          "s": 0.8,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But the hungry doves didn't stop. They all landed and started eating, peck peck peck!",
+        "hi": "पर भूखे कबूतर नहीं रुके। सब नीचे उतरे और दाने खाने लगे, टुक टुक टुक!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.28,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "peck"
+        },
+        {
+          "who": "dove",
+          "x": 0.4,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "peck",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.52,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "peck"
+        },
+        {
+          "who": "dove",
+          "x": 0.64,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "peck"
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.46,
+          "y": 0.84,
+          "s": 1.88,
+          "kind": "spread"
+        },
+        {
+          "what": "grains",
+          "x": 0.46,
+          "y": 0.84,
+          "s": 1.5,
+          "n": [
+            40,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Suddenly, whoosh! The net closed and all the doves were caught!",
+        "hi": "अचानक, धप्प! जाल ऊपर उठा और सारे कबूतर उसमें फँस गए!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.75
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.37,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "scared",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "scared"
+        },
+        {
+          "who": "dove",
+          "x": 0.63,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The hunter came out of the bush. Wow! So many doves today!",
+        "hi": "शिकारी झाड़ी से निकला। वाह! आज तो बहुत सारे कबूतर मिले!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.21,
+          "y": 0.86,
+          "s": 1.53,
+          "action": "scared",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.34,
+          "y": 0.86,
+          "s": 1.53,
+          "action": "scared"
+        },
+        {
+          "who": "dove",
+          "x": 0.47,
+          "y": 0.86,
+          "s": 1.53,
+          "action": "scared"
+        },
+        {
+          "who": "hunter",
+          "x": 0.92,
+          "y": 0.93,
+          "s": 1.33,
+          "action": "happy",
+          "flip": true,
+          "talk": true,
+          "to": {
+            "x": 0.76,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.34,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.9,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The little doves cried, Help! Help! But King Chitru said, Don't panic!",
+        "hi": "छोटे कबूतर रोने लगे, बचाओ! बचाओ! पर राजा चित्रू बोला, घबराओ मत!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.15
+        ],
+        "x": 0.45,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.37,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "talk",
+          "talk": true,
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "scared"
+        },
+        {
+          "who": "dove",
+          "x": 0.63,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "If we all pull together, we can fly away with the net! One, two, three, fly!",
+        "hi": "अगर हम सब एक साथ ज़ोर लगाएँ, तो जाल लेकर उड़ सकते हैं! एक, दो, तीन, उड़ो!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "minSec": 5,
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.37,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true,
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy"
+        },
+        {
+          "who": "dove",
+          "x": 0.63,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        },
+        {
+          "what": "bulb",
+          "x": 0.38,
+          "y": 0.45,
+          "s": 0.8,
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "All the doves flapped their wings together, flap flap! And up they flew, net and all!",
+        "hi": "सब कबूतरों ने एक साथ पंख फड़फड़ाए, फर्र फर्र! और जाल समेत आसमान में उड़ गए!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "minSec": 5,
+      "actors": [
+        {
+          "who": "flock",
+          "x": 0.5,
+          "y": 0.62,
+          "s": 1.1,
+          "action": "carry",
+          "to": {
+            "x": 0.45,
+            "y": 0.12
+          }
+        },
+        {
+          "who": "hunter",
+          "x": 0.85,
+          "y": 0.93,
+          "s": 1.26,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "शिकारी पीछे-पीछे भागा। अरे! मेरा जाल! पर कबूतर बहुत ऊँचे उड़ गए।",
+        "en": "The hunter ran after them. Hey! My net! But the doves flew far too high."
+      },
+      "bg": "field",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "flock",
+          "x": 0.45,
+          "y": 0.14,
+          "s": 0.78,
+          "action": "carry",
+          "to": {
+            "x": -0.4,
+            "y": 0.1
+          }
+        },
+        {
+          "who": "hunter",
+          "x": 0.95,
+          "y": 0.93,
+          "s": 1.26,
+          "action": "run",
+          "flip": true,
+          "talk": true,
+          "to": {
+            "x": 0.35,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Up in the sky, Chitru said, Let's go to my friend Hiru the mouse. He will help us.",
+        "hi": "आसमान में चित्रू बोला, चलो, मेरे दोस्त हीरू चूहे के पास चलें। वह हमारी मदद करेगा।"
+      },
+      "bg": "sky",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "flock",
+          "x": 0.5,
+          "y": 0.32,
+          "s": 1.17,
+          "action": "carry"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "They landed under a tree, where Hiru the mouse lived in a little hole.",
+        "hi": "वे एक पेड़ के नीचे उतरे, जहाँ बिल में हीरू चूहा रहता था।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.49,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "sad"
+        },
+        {
+          "who": "dove",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.85,
+          "y": 0.9,
+          "s": 0.9
+        },
+        {
+          "what": "burrow",
+          "x": 0.82,
+          "y": 0.92,
+          "s": 1.28
+        },
+        {
+          "what": "net",
+          "x": 0.49,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chitru called, Hiru! Hiru! Come out! We need your help!",
+        "hi": "चित्रू ने पुकारा, हीरू! हीरू! बाहर आओ! हमें तुम्हारी मदद चाहिए!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "talk",
+          "talk": true,
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.49,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "sad"
+        },
+        {
+          "who": "dove",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle"
+        },
+        {
+          "who": "mouse",
+          "x": 0.84,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "walk",
+          "flip": true,
+          "appearAt": 0.55,
+          "to": {
+            "x": 0.8,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.85,
+          "y": 0.9,
+          "s": 0.9
+        },
+        {
+          "what": "burrow",
+          "x": 0.82,
+          "y": 0.92,
+          "s": 1.28
+        },
+        {
+          "what": "net",
+          "x": 0.49,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Hiru said, Oh friend, you're in a net! Don't worry, I'll cut it right away!",
+        "hi": "हीरू बोला, अरे दोस्त, तुम जाल में! चिंता मत करो, मैं अभी काटता हूँ!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.62,
+        "y": 0.75
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "sad",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.49,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle"
+        },
+        {
+          "who": "dove",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "sad"
+        },
+        {
+          "who": "mouse",
+          "x": 0.84,
+          "y": 0.88,
+          "s": 2.08,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.9,
+          "y": 0.92,
+          "s": 1.08
+        },
+        {
+          "what": "net",
+          "x": 0.49,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "King Chitru said, First free my friends, and then me.",
+        "hi": "राजा चित्रू बोला, पहले मेरे साथियों का जाल काटो, फिर मेरा।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.18
+        ],
+        "x": 0.55,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "talk",
+          "talk": true,
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.49,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle"
+        },
+        {
+          "who": "mouse",
+          "x": 0.76,
+          "y": 0.88,
+          "s": 1.92,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.49,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Hiru cut the net with his tiny teeth, nibble nibble nibble!",
+        "hi": "हीरू ने अपने छोटे-छोटे दाँतों से जाल काटा, कुट कुट कुट!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 6,
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.49,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle"
+        },
+        {
+          "who": "dove",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle"
+        },
+        {
+          "who": "mouse",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.76,
+          "action": "nibble",
+          "flip": true,
+          "vanishAt": 0.82
+        },
+        {
+          "who": "mouse",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.76,
+          "action": "happy",
+          "flip": true,
+          "appearAt": 0.82
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.49,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "at": 0.8,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The net is cut! All the doves are free! Everyone said, Thank you, Hiru!",
+        "hi": "जाल कट गया! सारे कबूतर आज़ाद! सबने कहा, धन्यवाद, हीरू!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "happy",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "dove",
+          "x": 0.42,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.54,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "happy"
+        },
+        {
+          "who": "mouse",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 1.92,
+          "action": "wave",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.45,
+          "y": 0.8,
+          "s": 1.5,
+          "kind": "torn"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "So children, what did we learn? When we stick together, every problem gets easy! Unity is strength.",
+        "hi": "तो बच्चों, हमने क्या सीखा? मिलकर रहो, तो हर मुश्किल आसान! एकता में बल है।"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "card": {
+        "en": "Unity is strength!",
+        "hi": "एकता में बल है!"
+      },
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.08,
+          "action": "happy",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.82,
+          "y": 0.88,
+          "s": 1.09,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bye-bye, children! See you again in Nani's stories.",
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.08,
+          "action": "happy",
+          "tint": "#e9ecef",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.82,
+          "y": 0.88,
+          "s": 1.09,
+          "action": "wave",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.97,
+          "s": 0.5
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep06-doves-net/hi/ep06-doves-net-hi.mp4",
+      "thumb": "kids/episodes/ep06-doves-net/hi/thumb.png",
+      "sheet": "kids/episodes/ep06-doves-net/hi/sheet.jpg",
+      "seconds": 135,
+      "status": "uploaded",
+      "url": "https://youtu.be/WU6UkaNioF4",
+      "visibility": "public"
+    }
+  }
+}

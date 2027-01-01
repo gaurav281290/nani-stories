@@ -1,0 +1,192 @@
+{
+  "slug": "short16-sheru-sleepawake",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Asleep or awake?",
+    "hi": "सोया या जागा?"
+  },
+  "thumbTitle": {
+    "en": "Asleep or awake?",
+    "hi": "सोया या जागा?"
+  },
+  "source": "Original asleep/awake game Short based on our retelling of the public-domain Panchatantra tale of the lion-makers (Ryder 1925).",
+  "musicSeed": 163,
+  "thumbScene": "sleepawake",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ शेरू शेर। चलो खेलें, सोया या जागा!",
+        "en": "Namaste! I am Sheru the lion. Let's play asleep or awake!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.42,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "शेरू की आँखें बंद हैं। सोया या जागा? सोया!",
+        "en": "Sheru's eyes are closed. Asleep or awake? Asleep!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.42,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "sleepbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "sleep",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "शेरू ज़ोर से दहाड़ा! सोया या जागा? जागा!",
+        "en": "Sheru roared loudly! Asleep or awake? Awake!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.42,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "roar"
+        }
+      ],
+      "props": [
+        {
+          "what": "sleepbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "awake",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ढेंचू गधा खर्राटे ले रहा है। सोया या जागा? सोया!",
+        "en": "Dhenchu the donkey is snoring. Asleep or awake? Asleep!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "donkey",
+          "x": 0.45,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "sleepbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "sleep",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ढेंचू गाना गा रहा है। सोया या जागा? जागा!",
+        "en": "Dhenchu is singing a song. Asleep or awake? Awake!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "donkey",
+          "x": 0.45,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "sing"
+        }
+      ],
+      "props": [
+        {
+          "what": "sleepbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "awake",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "शेर और चार दोस्तों की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the lion and the four friends with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "lion",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 0.72,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short16-sheru-sleepawake/hi/short16-sheru-sleepawake-hi.mp4",
+      "thumb": "kids/episodes/short16-sheru-sleepawake/hi/thumb.png",
+      "sheet": "kids/episodes/short16-sheru-sleepawake/hi/sheet.jpg",
+      "seconds": 32,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/f3sPitD4IA4",
+      "visibility": "public"
+    }
+  }
+}

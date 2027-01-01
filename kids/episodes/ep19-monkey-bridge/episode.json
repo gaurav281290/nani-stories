@@ -1,0 +1,1019 @@
+{
+  "slug": "ep19-monkey-bridge",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Monkey King's Bridge",
+    "hi": "बंदरों का पुल"
+  },
+  "thumbTitle": {
+    "en": "The Monkey King's Bridge",
+    "hi": "बंदरों का पुल"
+  },
+  "source": "Retold in our own words from the public-domain Jataka (Cowell 1895-1907), Mahakapi Jataka, the Great Monkey King. Softened: nobody is hurt; Mangu only gets tired, the king helps him down and protects the monkeys.",
+  "musicSeed": 191,
+  "thumbScene": "monkeybridge",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी बंदरों के राजा की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of the king of the monkeys!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक नदी के किनारे आम का बड़ा सा पेड़ था। उस पर बहुत सारे बंदर रहते थे।",
+        "en": "On the bank of a river stood a big mango tree. Lots of monkeys lived in it."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.07,
+          "y": 0.5,
+          "s": 0.6,
+          "action": "happy"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "sit"
+        },
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.55,
+          "s": 0.6,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.24,
+          "y": 0.97,
+          "s": 0.8,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उनका राजा था मंगू बंदर। वह सबका ध्यान रखता था।",
+        "en": "Their king was Mangu the monkey. He took care of everyone."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.5,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "happy",
+          "crown": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.93,
+          "s": 0.75,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.17,
+          "y": 0.9,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पेड़ पर मीठे मीठे आम लगते थे। बंदर खुशी से खाते, चप चप!",
+        "en": "Sweet, sweet mangoes grew on the tree. The monkeys ate them happily, munch munch!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.07,
+          "y": 0.5,
+          "s": 0.6,
+          "action": "happy"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "sit"
+        },
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.55,
+          "s": 0.6,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.24,
+          "y": 0.97,
+          "s": 0.8,
+          "action": "laugh",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगू बोला, ध्यान रखना! एक भी आम नदी में मत गिराना।",
+        "en": "Mangu said, Be careful! Do not drop even one mango into the river."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.5,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "point",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.78,
+          "y": 0.93,
+          "s": 0.8,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.17,
+          "y": 0.9,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर एक आम पत्तों में छुपा था। एक दिन, छपाक! वह नदी में गिर गया।",
+        "en": "But one mango was hiding in the leaves. One day, splash! It fell into the river."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "mango",
+          "x": 0.42,
+          "y": 0.72,
+          "s": 1.5,
+          "fallFrom": 0.3,
+          "at": 0.55
+        },
+        {
+          "what": "splash",
+          "x": 0.42,
+          "y": 0.74,
+          "s": 1.1,
+          "at": 0.7
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "आम बहते बहते राजा जी के पास पहुँचा। राजा जी नदी में नहा रहे थे।",
+        "en": "The mango floated all the way to the king. The king was bathing in the river."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.5,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "mango",
+          "x": 0.9,
+          "y": 0.78,
+          "s": 1.5,
+          "kind": "float"
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा जी ने आम चखा। वाह! इतना मीठा आम! यह कहाँ से आया?",
+        "en": "The king tasted the mango. Wow! Such a sweet mango! Where did it come from?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.4,
+          "y": 0.95,
+          "s": 1.7,
+          "action": "surprised",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mango",
+          "x": 0.58,
+          "y": 0.55,
+          "s": 1.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा जी सिपाहियों के साथ आम का पेड़ ढूँढने चल पड़े।",
+        "en": "The king set off with his guards to find the mango tree."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.1,
+          "y": 0.95,
+          "s": 1.35,
+          "action": "walk",
+          "to": {
+            "x": 0.5,
+            "y": 0.95
+          }
+        },
+        {
+          "who": "guard",
+          "x": -0.05,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "walk",
+          "to": {
+            "x": 0.3,
+            "y": 0.95
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.85,
+          "y": 0.8,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शाम को वे पेड़ के पास पहुँचे। सिपाही बोले, अरे! इतने सारे बंदर!",
+        "en": "In the evening they reached the tree. The guards said, Oh! So many monkeys!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.07,
+          "y": 0.5,
+          "s": 0.6,
+          "action": "happy"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "sit"
+        },
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.55,
+          "s": 0.6,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "guard",
+          "x": 0.5,
+          "y": 0.97,
+          "s": 1.25,
+          "action": "point",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "guard2",
+          "x": 0.7,
+          "y": 0.98,
+          "s": 1.25,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बंदर डर गए। चीं चीं! अब हम कहाँ जाएँ?",
+        "en": "The monkeys got scared. Squeak squeak! Where do we go now?"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.07,
+          "y": 0.5,
+          "s": 0.6,
+          "action": "scared"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "scared",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.55,
+          "s": 0.6,
+          "action": "scared",
+          "flip": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.52,
+          "y": 0.94,
+          "s": 1.4,
+          "action": "think",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगू ने सोचा। नदी के उस पार एक और पेड़ है। वहाँ हम सुरक्षित रहेंगे!",
+        "en": "Mangu thought. There is another tree across the river. We will be safe there!"
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.25,
+          "y": 0.62,
+          "s": 1.3,
+          "action": "think",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "farbank",
+          "x": 0.74,
+          "y": 0.58,
+          "s": 1
+        },
+        {
+          "what": "mangotree",
+          "x": 0.92,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "thinkbubble",
+          "x": 0.5,
+          "y": 0.3,
+          "s": 0.9,
+          "kind": "lake"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगू ने एक लंबी बेल पकड़ी, और हूप! छलाँग लगाकर नदी पार कर गया।",
+        "en": "Mangu grabbed a long vine, and whoop! He leapt right across the river."
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.24,
+          "y": 0.55,
+          "s": 0.9,
+          "action": "idle",
+          "crown": true,
+          "jumpTo": {
+            "x": 0.86,
+            "y": 0.6
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "farbank",
+          "x": 0.74,
+          "y": 0.58,
+          "s": 1
+        },
+        {
+          "what": "mangotree",
+          "x": 0.92,
+          "y": 0.86,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उसने बेल पेड़ से बाँधी, और खुद पुल बन गया!",
+        "en": "He tied the vine to the tree, and made himself into a bridge!"
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.07,
+          "y": 0.5,
+          "s": 0.6,
+          "action": "scared"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "surprised"
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "farbank",
+          "x": 0.74,
+          "y": 0.58,
+          "s": 1
+        },
+        {
+          "what": "mangotree",
+          "x": 0.92,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "monkeybridge",
+          "x": 0.274,
+          "y": 0.56,
+          "s": 1,
+          "n": [
+            0,
+            980
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगू बोला, आओ बच्चों, मेरी पीठ पर चलकर उस पार जाओ!",
+        "en": "Mangu said, Come, children, walk across on my back to the other side!"
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "farbank",
+          "x": 0.74,
+          "y": 0.58,
+          "s": 1
+        },
+        {
+          "what": "mangotree",
+          "x": 0.92,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "monkeybridge",
+          "x": 0.274,
+          "y": 0.56,
+          "s": 1,
+          "n": [
+            3,
+            980
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक, दो, तीन... सारे बंदर पार हो गए! पर मंगू बहुत थक गया।",
+        "en": "One, two, three... all the monkeys got across! But Mangu was very tired."
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "farbank",
+          "x": 0.74,
+          "y": 0.58,
+          "s": 1
+        },
+        {
+          "what": "mangotree",
+          "x": 0.92,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "monkeybridge",
+          "x": 0.274,
+          "y": 0.56,
+          "s": 1,
+          "n": [
+            5,
+            980
+          ],
+          "kind": "tired"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा जी ने सब देखा। उन्होंने मंगू को प्यार से नीचे उतारा।",
+        "en": "The king saw everything. He gently helped Mangu down."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.4,
+          "y": 0.92,
+          "s": 1.3,
+          "action": "sit",
+          "crown": true
+        },
+        {
+          "who": "raja",
+          "x": 0.68,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "sorry",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "राजा जी ने पूछा, तुमने सबके लिए इतना क्यों किया?",
+        "en": "The king asked, Why did you do so much for everyone?"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.34,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "sit",
+          "crown": true
+        },
+        {
+          "who": "raja",
+          "x": 0.7,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "think",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "मंगू बोला, सच्चा राजा वही है, जो सबका ध्यान रखे।",
+        "en": "Mangu said, A true king is one who takes care of everyone."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.34,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "happy",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "raja",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.5,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "राजा जी मुस्कुराए। अब कोई इन बंदरों को नहीं सताएगा! सबने मिलकर आम खाए।",
+        "en": "The king smiled. From now on nobody will bother these monkeys! Everyone ate mangoes together."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.07,
+          "y": 0.5,
+          "s": 0.6,
+          "action": "happy"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.42,
+          "s": 0.6,
+          "action": "sit"
+        },
+        {
+          "who": "monkey",
+          "x": 0.26,
+          "y": 0.55,
+          "s": 0.6,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.45,
+          "y": 0.64,
+          "s": 1.1,
+          "action": "happy",
+          "crown": true
+        },
+        {
+          "who": "raja",
+          "x": 0.72,
+          "y": 0.97,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mangotree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "mango",
+          "x": 0.58,
+          "y": 0.52,
+          "s": 1.2
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? अच्छा नेता सबका ध्यान रखता है।",
+        "en": "So children, what did we learn? A good leader takes care of everyone."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.1,
+          "action": "happy",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "अच्छा नेता सबका ध्यान रखता है!",
+        "en": "A good leader takes care of everyone!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.1,
+          "action": "wave",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep19-monkey-bridge/hi/ep19-monkey-bridge-hi.mp4",
+      "thumb": "kids/episodes/ep19-monkey-bridge/hi/thumb.png",
+      "sheet": "kids/episodes/ep19-monkey-bridge/hi/sheet.jpg",
+      "seconds": 117,
+      "status": "uploaded",
+      "url": "https://youtu.be/_KeIvCrrahQ",
+      "visibility": "public"
+    }
+  }
+}

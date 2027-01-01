@@ -1,0 +1,883 @@
+{
+ "slug": "ep38-lambikin",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Lambikin: The Little Lamb and the Drum",
+  "hi": "छोटू मेमना और ढोलक"
+ },
+ "thumbTitle": {
+  "en": "The Lamb and the Drum",
+  "hi": "मेमना और ढोलक"
+ },
+ "source": "Retold in our own words from the Indian folk tale 'Lambikin' (Joseph Jacobs, Indian Fairy Tales, 1892; public domain). Softened for small children: the drum is an ordinary dholak from Granny, nobody is hurt, and the jackal simply gives up and goes home; the vulture is replaced by a wolf.",
+ "musicSeed": 381,
+ "thumbScene": "lambdrum",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, छोटू मेमने और उसकी जादुई ढोलक की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of Chhotu the little lamb and his magic drum."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "एक गाँव में रहता था, छोटू मेमना। छोटा सा, प्यारा सा। में में!",
+    "en": "In a village lived Chhotu, a little lamb. Small and sweet. Baa, baa!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "idle"
+    },
+    {
+     "who": "sheep",
+     "x": 0.56,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.06,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "एक दिन छोटू बोला: माँ, मैं दादी के घर जाऊँगा! दादी मुझे लड्डू खिलाएँगी।",
+    "en": "One day Chhotu said: Mother, I will go to Granny's house! Granny will give me sweets."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "idle"
+    },
+    {
+     "who": "sheep",
+     "x": 0.56,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.06,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "छोटू जंगल के रास्ते चल पड़ा। टप टप टप! तभी झाड़ी से निकला, एक सियार।",
+    "en": "Chhotu set off along the forest path. Trip, trap, trip! Then a jackal came out of a bush."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.2,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "walk",
+     "kind": "lamb",
+     "to": {
+      "x": 0.42,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "jackal",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "walk",
+     "flip": true,
+     "to": {
+      "x": 0.72,
+      "y": 0.95
+     },
+     "appearAt": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "bush",
+     "x": 0.9,
+     "y": 0.95,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "सियार बोला: रुको, मेमने! मुझे भूख लगी है। मैं तुम्हें खा जाऊँगा!",
+    "en": "The jackal said: Stop, little lamb! I am hungry. I will eat you up!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "scared",
+     "kind": "lamb"
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "angry",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "bush",
+     "x": 0.9,
+     "y": 0.95,
+     "s": 1
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "x": 0.5,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "छोटू बोला: अभी नहीं! मैं दादी के घर जा रहा हूँ। वहाँ खाकर मोटा हो जाऊँगा। लौटते समय खा लेना!",
+    "en": "Chhotu said: Not now! I am going to Granny's house. I will eat there and get fat. Eat me on my way back!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "idle",
+     "kind": "lamb",
+     "talk": true
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "think",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "bush",
+     "x": 0.9,
+     "y": 0.95,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "सियार ने सोचा: मोटा मेमना, और भी अच्छा! ठीक है, जाओ!",
+    "en": "The jackal thought: A fat lamb is even better! All right, go!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "walk",
+     "kind": "lamb",
+     "to": {
+      "x": 0.95,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "jackal",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "happy",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "आगे मिला एक भेड़िया। ऊऊ! रुको, मैं तुम्हें खा जाऊँगा! छोटू ने फिर वही कहा: लौटते समय खा लेना!",
+    "en": "Next he met a wolf. Owooo! Stop, I will eat you! Chhotu said the same again: Eat me on my way back!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.34,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "idle",
+     "kind": "lamb",
+     "talk": true
+    },
+    {
+     "who": "wolf",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "howl",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.94,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "फिर मिला धारी बाघ। दहाड़! छोटू बोला: बाघ जी, लौटते समय! अभी मैं बहुत छोटा हूँ।",
+    "en": "Then he met Dhaari the tiger. Roar! Chhotu said: Tiger ji, on my way back! Right now I am very small."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.32,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "idle",
+     "kind": "lamb",
+     "talk": true
+    },
+    {
+     "who": "tiger",
+     "x": 0.7,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "roar",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "आखिर छोटू पहुँचा दादी के घर। दादी ने उसे गले लगाया: आओ, मेरे छोटू!",
+    "en": "At last Chhotu reached Granny's house. Granny hugged him: Come, my little Chhotu!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "happy",
+     "kind": "granny",
+     "talk": true
+    },
+    {
+     "who": "sheep",
+     "x": 0.62,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "happy",
+     "kind": "lamb",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "छोटू ने खूब खाया। लड्डू, खीर, और हरी हरी घास। अब वह गोल मटोल हो गया! वाह!",
+    "en": "Chhotu ate lots. Sweets, rice pudding and fresh green grass. Now he was round and chubby! Wow!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "idle",
+     "kind": "granny"
+    },
+    {
+     "who": "sheep",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 2.19,
+     "action": "eat",
+     "kind": "lamb",
+     "vanishAt": 0.5
+    },
+    {
+     "who": "sheep",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 2.8,
+     "action": "happy",
+     "kind": "lamb",
+     "appearAt": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "grass",
+     "x": 0.72,
+     "y": 0.96,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "फिर छोटू बोला: दादी, मुझे घर जाना है। पर रास्ते में सियार, भेड़िया और बाघ बैठे हैं!",
+    "en": "Then Chhotu said: Granny, I want to go home. But the jackal, the wolf and the tiger are waiting on the way!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "think",
+     "kind": "granny"
+    },
+    {
+     "who": "sheep",
+     "x": 0.62,
+     "y": 0.95,
+     "s": 2.8,
+     "action": "scared",
+     "kind": "lamb",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "दादी बोलीं: डरो मत! मेरे पास एक तरकीब है। यह देखो, एक बड़ी सी ढोलक!",
+    "en": "Granny said: Don't be afraid! I have a plan. Look, a big drum!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.28,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "happy",
+     "kind": "granny",
+     "talk": true
+    },
+    {
+     "who": "dholak",
+     "x": 0.56,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "idle",
+     "kind": "closed"
+    },
+    {
+     "who": "sheep",
+     "x": 0.84,
+     "y": 0.95,
+     "s": 2.8,
+     "action": "idle",
+     "kind": "lamb",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "छोटू ढोलक के अंदर बैठ गया। दादी बोलीं: अब लुढ़कते जाओ, ढम ढम ढम!",
+    "en": "Chhotu sat inside the drum. Granny said: Now keep rolling, dum, dum, dum!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.24,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "happy",
+     "kind": "granny",
+     "talk": true
+    },
+    {
+     "who": "dholak",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "bump",
+     "kind": "lamb",
+     "to": {
+      "x": 0.8,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "ढोलक लुढ़की बाघ के पास। बाघ बोला: ढोलक, ढोलक, तुमने मेमना देखा?",
+    "en": "The drum rolled up to the tiger. The tiger asked: Drum, drum, have you seen a lamb?"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "dholak",
+     "x": 0.15,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "roll",
+     "kind": "lamb",
+     "to": {
+      "x": 0.36,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "tiger",
+     "x": 0.74,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "think",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "ढोलक में से आवाज़ आई: कौन सा मेमना? कैसा मेमना? चल ढोलक, ढम ढम ढम!",
+    "en": "A voice came from the drum: Which lamb? What lamb? Roll on, drum, dum, dum, dum!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "dholak",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "roll",
+     "kind": "lamb",
+     "talk": true,
+     "to": {
+      "x": 0.62,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "tiger",
+     "x": 0.84,
+     "y": 0.95,
+     "s": 1.2,
+     "action": "surprised",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "भेड़िये ने भी पूछा। फिर वही जवाब: चल ढोलक, ढम ढम ढम! भेड़िया सिर खुजाता रह गया।",
+    "en": "The wolf asked too. The same answer: Roll on, drum, dum, dum, dum! The wolf just scratched his head."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "dholak",
+     "x": 0.15,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "roll",
+     "kind": "lamb",
+     "talk": true,
+     "to": {
+      "x": 0.5,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "wolf",
+     "x": 0.8,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "think",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "पर सियार चतुर था। अरे! यह आवाज़ तो छोटू की है! रुको!",
+    "en": "But the jackal was clever. Hey! That voice is Chhotu's! Stop!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "dholak",
+     "x": 0.42,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "roll",
+     "kind": "lamb"
+    },
+    {
+     "who": "jackal",
+     "x": 0.8,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "angry",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [],
+   "cam": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "x": 0.6,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "छोटू ने ढोलक और तेज़ लुढ़काई। ढम ढम ढम! सियार पीछे रह गया, हाँफता हुआ।",
+    "en": "Chhotu rolled the drum even faster. Dum, dum, dum! The jackal was left far behind, puffing."
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "dholak",
+     "x": 0.24,
+     "y": 0.95,
+     "s": 1.36,
+     "action": "roll",
+     "kind": "lamb",
+     "to": {
+      "x": 0.95,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "jackal",
+     "x": 0.08,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "run",
+     "to": {
+      "x": 0.3,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "छोटू सही सलामत घर पहुँच गया। माँ ने उसे गले लगाया। सियार उदास होकर, जंगल लौट गया।",
+    "en": "Chhotu reached home safe and sound. Mother hugged him. The jackal went sadly back to the forest."
+   },
+   "bg": "village",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.92,
+     "action": "happy"
+    },
+    {
+     "who": "sheep",
+     "x": 0.58,
+     "y": 0.95,
+     "s": 2.8,
+     "action": "happy",
+     "kind": "lamb",
+     "flip": true
+    },
+    {
+     "who": "dholak",
+     "x": 0.78,
+     "y": 0.95,
+     "s": 1.12,
+     "action": "idle",
+     "kind": "closed"
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.94,
+     "y": 0.72,
+     "s": 0.9
+    },
+    {
+     "what": "tree",
+     "x": 0.06,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? मुसीबत में घबराओ मत। ठंडे दिमाग से सोचो, और चतुराई से बच निकलो।",
+    "en": "So children, what did we learn? Don't panic when there is trouble. Think calmly, and be clever to stay safe."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "sheep",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1.93,
+     "action": "happy",
+     "kind": "lamb",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "डरो मत, सोचो!",
+    "en": "Don't panic, think!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "sheep",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1.93,
+     "action": "happy",
+     "kind": "lamb",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep38-lambikin/hi/ep38-lambikin-hi.mp4",
+   "thumb": "kids/episodes/ep38-lambikin/hi/thumb.png",
+   "sheet": "kids/episodes/ep38-lambikin/hi/sheet.jpg",
+   "seconds": 148,
+   "status": "uploaded",
+   "url": "https://youtu.be/z2SeDgOcFIw",
+   "visibility": "public"
+  }
+ }
+}

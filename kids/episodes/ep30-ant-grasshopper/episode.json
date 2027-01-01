@@ -1,0 +1,834 @@
+{
+  "slug": "ep30-ant-grasshopper",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Ant and the Grasshopper",
+    "hi": "चींटी और टिड्डा"
+  },
+  "thumbTitle": {
+    "en": "Work or play?",
+    "hi": "काम या खेल?"
+  },
+  "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Ant and the Grasshopper (e.g. Townsend 1867 translation). Softened: the ant shares her food and the grasshopper promises to work next summer.",
+  "musicSeed": 301,
+  "thumbScene": "antgrasshopper",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक मेहनती चींटी और एक गाने वाले टिड्डे की कहानी।",
+        "en": "Namaste, children! Today Nani will tell a story of a hard-working ant and a singing grasshopper."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "गर्मी के दिन थे। एक खेत में चिंकी चींटी रहती थी।",
+        "en": "It was summer. In a field lived Chinki the ant."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.75,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.9,
+          "y": 0.9,
+          "s": 0.8
+        },
+        {
+          "what": "anthill",
+          "x": 0.1,
+          "y": 0.9,
+          "s": 0.65
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी दिन भर काम करती थी। एक एक दाना उठाकर, अपने घर ले जाती। टुक, टुक, टुक!",
+        "en": "Chinki worked all day. She picked up one grain at a time and took it home. Tuk, tuk, tuk!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.62,
+          "action": "walk",
+          "talk": true,
+          "hold": "grain",
+          "to": {
+            "x": 0.28,
+            "y": 0.9
+          },
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.9,
+          "y": 0.9,
+          "s": 0.8
+        },
+        {
+          "what": "anthill",
+          "x": 0.1,
+          "y": 0.9,
+          "s": 0.65
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पास में टिड्डू टिड्डा रहता था। वह दिन भर गाता और नाचता। ला ला ला!",
+        "en": "Nearby lived Tiddu the grasshopper. He sang and danced all day. La la la!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "grasshopper",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.53,
+          "action": "dance",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.9,
+          "y": 0.9,
+          "s": 0.8
+        },
+        {
+          "what": "flower",
+          "x": 0.08,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू बोला, अरे चिंकी! इतनी धूप में काम क्यों? आओ, मेरे साथ गाओ!",
+        "en": "Tiddu said, Hey Chinki! Why work in this sunshine? Come, sing with me!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle",
+          "hold": "grain"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.53,
+          "action": "sing",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.92,
+          "y": 0.9,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी बोली, टिड्डू, ठंड आने वाली है। तब खेत में खाना नहीं मिलेगा।",
+        "en": "Chinki said, Tiddu, winter is coming. Then there will be no food in the field."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.62,
+          "action": "point",
+          "talk": true
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.53,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.92,
+          "y": 0.9,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "इसलिए मैं अभी से दाने जमा कर रही हूँ। तुम भी कुछ दाने जमा कर लो!",
+        "en": "So I am saving grains now. You should save some grains too!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.62,
+          "action": "give",
+          "talk": true
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.53,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.92,
+          "y": 0.9,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू हँसा, हा हा हा! ठंड तो बहुत दूर है। अभी तो मस्ती का समय है!",
+        "en": "Tiddu laughed, Ha ha ha! Winter is far away. Now is the time for fun!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sad"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.66,
+          "y": 0.9,
+          "s": 1.65,
+          "action": "laugh",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.92,
+          "y": 0.9,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू गाता रहा, और चिंकी काम करती रही। टुक, टुक, टुक!",
+        "en": "Tiddu kept singing, and Chinki kept working. Tuk, tuk, tuk!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "grasshopper",
+          "x": 0.62,
+          "y": 0.9,
+          "s": 1.36,
+          "action": "sing",
+          "flip": true
+        },
+        {
+          "who": "ant",
+          "x": 0.92,
+          "y": 0.92,
+          "s": 1.25,
+          "action": "walk",
+          "talk": true,
+          "hold": "grain",
+          "to": {
+            "x": 0.3,
+            "y": 0.92
+          },
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "anthill",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 0.65
+        },
+        {
+          "what": "flower",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "धीरे धीरे, चिंकी का घर दानों से भर गया। वाह!",
+        "en": "Slowly, slowly, Chinki's home filled up with grains. Wow!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.62,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "anthill",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 0.7
+        },
+        {
+          "what": "grainpile",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.1,
+          "n": [
+            6,
+            15
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "sparkles",
+          "x": 0.36,
+          "y": 0.5,
+          "s": 1,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर सर्दी आ गई। बहुत ठंडी हवा चलने लगी।",
+        "en": "Then winter came. A very cold wind began to blow."
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.1,
+          "kind": "bare"
+        },
+        {
+          "what": "anthill",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 0.65,
+          "kind": "closed",
+          "dry": true
+        },
+        {
+          "what": "coldwind",
+          "x": 0.55,
+          "y": 0.4,
+          "s": 1.4
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "खेत में कोई दाना नहीं बचा। टिड्डू को बहुत भूख लगी।",
+        "en": "Not a single grain was left in the field. Tiddu was very hungry."
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [
+        {
+          "who": "grasshopper",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.59,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 0.8,
+          "kind": "bare"
+        },
+        {
+          "what": "wheat",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 0.7,
+          "kind": "bare"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू काँपने लगा। उफ़! बहुत ठंड है, और खाना भी नहीं है।",
+        "en": "Tiddu began to shiver. Oof! It is so cold, and there is no food."
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [
+        {
+          "who": "grasshopper",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.59,
+          "action": "cold",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wheat",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 0.8,
+          "kind": "bare"
+        },
+        {
+          "what": "coldwind",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू चिंकी के घर गया, और दरवाज़ा खटखटाया। ठक, ठक!",
+        "en": "Tiddu went to Chinki's home and knocked on the door. Knock, knock!"
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [
+        {
+          "who": "grasshopper",
+          "x": 0.64,
+          "y": 0.9,
+          "s": 1.42,
+          "action": "knock",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "anthill",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 0.75,
+          "kind": "closed",
+          "dry": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी ने दरवाज़ा खोला। अरे टिड्डू! तुम तो काँप रहे हो!",
+        "en": "Chinki opened the door. Oh, Tiddu! You are shivering!"
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.44,
+          "action": "think",
+          "talk": true
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.47,
+          "action": "cold",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "anthill",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 0.7,
+          "dry": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू धीरे से बोला, माफ़ करना चिंकी। मैंने कोई दाना जमा नहीं किया।",
+        "en": "Tiddu said softly, Sorry, Chinki. I did not save any grains."
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.44,
+          "action": "idle"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.47,
+          "action": "bow",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "anthill",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 0.7,
+          "dry": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी मुस्कुराई। कोई बात नहीं! आओ अंदर। मेरे पास बहुत दाने हैं।",
+        "en": "Chinki smiled. That's all right! Come inside. I have lots of grains."
+      },
+      "bg": "field",
+      "mood": "cold",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.44,
+          "action": "give",
+          "talk": true
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.47,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "anthill",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 0.7,
+          "dry": true
+        },
+        {
+          "what": "hearts",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 1.1,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दोनों ने साथ में खाना खाया। टिड्डू ने गाना सुनाया। सब खुश हो गए!",
+        "en": "They ate together. Tiddu sang a song. Everyone was happy!"
+      },
+      "bg": "room",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.56,
+          "action": "happy"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.47,
+          "action": "sing",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1,
+          "n": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टिड्डू बोला, अगली गर्मी में, मैं भी काम करूँगा। और फिर गाना गाऊँगा!",
+        "en": "Tiddu said, Next summer, I will work too. And then I will sing!"
+      },
+      "bg": "room",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.56,
+          "action": "idle"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.53,
+          "action": "happy",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grainpile",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1,
+          "n": [
+            12,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? पहले काम, फिर आराम। और जो भूखा हो, उसके साथ बाँटो!",
+        "en": "So children, what did we learn? Work first, then play. And share with anyone who is hungry!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.66,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "happy"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.84,
+          "y": 0.95,
+          "s": 1.14,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1.2,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "पहले काम, फिर आराम!",
+        "en": "Work first, then play!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज अपने खिलौने खुद समेटना, फिर खेलना!",
+        "en": "Bye-bye, children! Today, tidy up your own toys, and then play!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.6,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "wave"
+        },
+        {
+          "who": "grasshopper",
+          "x": 0.82,
+          "y": 0.95,
+          "s": 1.14,
+          "action": "wave",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep30-ant-grasshopper/hi/ep30-ant-grasshopper-hi.mp4",
+      "thumb": "kids/episodes/ep30-ant-grasshopper/hi/thumb.png",
+      "sheet": "kids/episodes/ep30-ant-grasshopper/hi/sheet.jpg",
+      "seconds": 118,
+      "status": "uploaded",
+      "url": "https://youtu.be/jIB2R1wwLG8",
+      "visibility": "public"
+    }
+  }
+}

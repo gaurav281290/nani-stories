@@ -1,0 +1,868 @@
+{
+ "slug": "ep36-golden-eggs",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "The Goose with the Golden Eggs",
+  "hi": "सोने का अंडा"
+ },
+ "thumbTitle": {
+  "en": "The Golden Eggs",
+  "hi": "सोने का अंडा"
+ },
+ "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Goose that Laid the Golden Eggs (e.g. Townsend 1867 translation). Softened for small children: the goose is not harmed, she flies away; the farmer learns to work hard and they become friends again.",
+ "musicSeed": 361,
+ "thumbScene": "goldeggs",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, सोने के अंडे देने वाली, चाँदनी हंसिनी की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of Chandni, the goose who laid golden eggs."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "एक गाँव में, धनु किसान और उसकी पत्नी कमला रहते थे। उनके पास एक प्यारी हंसिनी थी, चाँदनी।",
+    "en": "In a village lived Dhanu the farmer and his wife Kamla. They had a lovely goose named Chandni."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.26,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "happy"
+    },
+    {
+     "who": "kamla",
+     "x": 0.46,
+     "y": 0.93,
+     "s": 1.3,
+     "action": "idle"
+    },
+    {
+     "who": "goose",
+     "x": 0.68,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "एक सुबह, चाँदनी ने एक अंडा दिया। पर यह अंडा, सोने का था! चम चम!",
+    "en": "One morning, Chandni laid an egg. But this egg was made of gold! Shine, shine!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "goose",
+     "x": 0.36,
+     "y": 0.9,
+     "s": 1.7,
+     "action": "happy"
+    },
+    {
+     "who": "farmer",
+     "x": 0.78,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "surprised",
+     "appearAt": 0.45
+    }
+   ],
+   "props": [
+    {
+     "what": "eggnest",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.35,
+     "n": [
+      0,
+      1
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.1
+    ],
+    "x": 0.5,
+    "y": 0.7
+   }
+  },
+  {
+   "text": {
+    "hi": "वाह! सोने का अंडा! धनु और कमला, खुशी से नाचने लगे।",
+    "en": "Wow! A golden egg! Dhanu and Kamla began to dance with joy."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.25,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "laugh",
+     "talk": true
+    },
+    {
+     "who": "kamla",
+     "x": 0.72,
+     "y": 0.93,
+     "s": 1.3,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "goldegg",
+     "x": 0.49,
+     "y": 0.86,
+     "s": 1.4
+    },
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "अगले दिन, फिर एक सोने का अंडा। टिंग! और उसके अगले दिन, फिर एक!",
+    "en": "The next day, another golden egg. Ting! And the day after that, one more!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "goose",
+     "x": 0.34,
+     "y": 0.9,
+     "s": 1.7,
+     "action": "happy"
+    },
+    {
+     "who": "farmer",
+     "x": 0.8,
+     "y": 0.95,
+     "s": 1.3,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "eggnest",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.35,
+     "n": [
+      1,
+      2
+     ],
+     "at": 0.35
+    },
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धनु रोज़ एक अंडा बेचता। घर में खाना आया, नए कपड़े आए।",
+    "en": "Every day Dhanu sold one egg. Food came home, and new clothes too."
+   },
+   "bg": "room",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.25,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "happy"
+    },
+    {
+     "who": "kamla",
+     "x": 0.82,
+     "y": 0.93,
+     "s": 1.3,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "foodtable",
+     "x": 0.55,
+     "y": 0.85,
+     "s": 1.2
+    },
+    {
+     "what": "coinbag",
+     "x": 0.38,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पर धीरे धीरे, धनु के मन में लालच आ गया।",
+    "en": "But slowly, greed crept into Dhanu's heart."
+   },
+   "bg": "room",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.34,
+     "y": 0.95,
+     "s": 1.5,
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "what": "eggbubble",
+     "x": 0.68,
+     "y": 0.34,
+     "s": 1.15,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धनु बोला, रोज़ बस एक अंडा? मुझे सारे अंडे, आज ही चाहिए!",
+    "en": "Dhanu said, just one egg a day? I want all the eggs, today!"
+   },
+   "bg": "room",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.34,
+     "y": 0.95,
+     "s": 1.5,
+     "action": "point",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "eggbubble",
+     "x": 0.68,
+     "y": 0.34,
+     "s": 1.15
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.4,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "कमला बोली, नहीं जी! सब्र रखो। चाँदनी रोज़ एक अंडा देती है, यही बहुत है।",
+    "en": "Kamla said, oh no! Be patient. Chandni gives us one egg every day, that is plenty."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "kamla",
+     "x": 0.3,
+     "y": 0.93,
+     "s": 1.35,
+     "action": "stop",
+     "talk": true
+    },
+    {
+     "who": "farmer",
+     "x": 0.62,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "think"
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पर धनु ने बात नहीं मानी। वह चाँदनी से बोला, चलो, अभी सारे अंडे दो!",
+    "en": "But Dhanu did not listen. He said to Chandni, come on, give me all the eggs right now!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.4,
+     "action": "point",
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.66,
+     "y": 0.9,
+     "s": 1.7,
+     "action": "worried",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "eggnest",
+     "x": 0.86,
+     "y": 0.8,
+     "s": 1.35,
+     "n": [
+      0,
+      0
+     ]
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धनु भागा, चाँदनी के पीछे। रुको चाँदनी, रुको!",
+    "en": "Dhanu ran after Chandni. Stop, Chandni, stop!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.12,
+     "y": 0.95,
+     "s": 1.4,
+     "action": "run",
+     "to": {
+      "x": 0.42,
+      "y": 0.95
+     }
+    },
+    {
+     "who": "goose",
+     "x": 0.55,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "walk",
+     "to": {
+      "x": 0.8,
+      "y": 0.9
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "चाँदनी डर गई। उसने पंख फैलाए, और फर्र से उड़ गई!",
+    "en": "Chandni got scared. She spread her wings and, whoosh, she flew away!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.36,
+     "y": 0.95,
+     "s": 1.4,
+     "action": "surprised"
+    },
+    {
+     "who": "goose",
+     "x": 0.68,
+     "y": 0.88,
+     "s": 1.6,
+     "action": "fly",
+     "to": {
+      "x": 0.9,
+      "y": 0.3
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "चाँदनी दूर, बहुत दूर, नदी के पार चली गई।",
+    "en": "Chandni went far, far away, across the river."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "sad"
+    },
+    {
+     "who": "kamla",
+     "x": 0.52,
+     "y": 0.93,
+     "s": 1.3,
+     "action": "sad"
+    },
+    {
+     "who": "goose",
+     "x": 0.75,
+     "y": 0.3,
+     "s": 0.7,
+     "action": "fly",
+     "to": {
+      "x": 1.05,
+      "y": 0.15
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "अगली सुबह, घोंसला खाली था। ना चाँदनी, ना सोने का अंडा।",
+    "en": "The next morning, the nest was empty. No Chandni, and no golden egg."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.4,
+     "action": "sorry"
+    }
+   ],
+   "props": [
+    {
+     "what": "eggnest",
+     "x": 0.62,
+     "y": 0.8,
+     "s": 1.35,
+     "n": [
+      0,
+      0
+     ],
+     "kind": "empty"
+    },
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धनु रोने लगा। ऊँ, ऊँ! मैंने लालच किया, और सब खो दिया।",
+    "en": "Dhanu began to cry. Boo hoo! I was greedy, and I lost everything."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.45,
+     "y": 0.95,
+     "s": 1.5,
+     "action": "sorry",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "eggnest",
+     "x": 0.75,
+     "y": 0.8,
+     "s": 1.35,
+     "n": [
+      0,
+      0
+     ],
+     "kind": "empty"
+    },
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.1
+    ],
+    "x": 0.45,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "कमला बोली, कोई बात नहीं। चलो, अब हम मेहनत करेंगे।",
+    "en": "Kamla said, never mind. Come, now we will work hard."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "kamla",
+     "x": 0.3,
+     "y": 0.93,
+     "s": 1.35,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "farmer",
+     "x": 0.62,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "sorry"
+    }
+   ],
+   "props": [
+    {
+     "what": "hut",
+     "x": 0.86,
+     "y": 0.72,
+     "s": 1
+    },
+    {
+     "what": "tree",
+     "x": 0.07,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धनु और कमला ने, खेत में मेहनत से, गेहूँ उगाए। लहर लहर!",
+    "en": "Dhanu and Kamla worked hard in the field and grew wheat. Wave, wave!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.3,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "happy"
+    },
+    {
+     "who": "kamla",
+     "x": 0.7,
+     "y": 0.93,
+     "s": 1.3,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "wheat",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.2
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कभी कभी चाँदनी, मिलने आती। अब धनु उसे, प्यार से दाना खिलाता।",
+    "en": "Sometimes Chandni came to visit. Now Dhanu fed her grains with love."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "farmer",
+     "x": 0.28,
+     "y": 0.95,
+     "s": 1.35,
+     "action": "happy"
+    },
+    {
+     "who": "goose",
+     "x": 0.64,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "grains",
+     "x": 0.46,
+     "y": 0.86,
+     "s": 1
+    },
+    {
+     "what": "hearts",
+     "x": 0.48,
+     "y": 0.4,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? लालच बुरी बला है। सब्र रखो, और जो मिले, उसमें खुश रहो।",
+    "en": "So children, what did we learn? Greed is a bad thing. Be patient, and be happy with what you get."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.72,
+     "y": 0.9,
+     "s": 1.3,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "सब्र का फल मीठा!",
+    "en": "Patience, not greed!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.72,
+     "y": 0.9,
+     "s": 1.3,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep36-golden-eggs/hi/ep36-golden-eggs-hi.mp4",
+   "thumb": "kids/episodes/ep36-golden-eggs/hi/thumb.png",
+   "sheet": "kids/episodes/ep36-golden-eggs/hi/sheet.jpg",
+   "seconds": 116,
+   "status": "uploaded",
+   "url": "https://youtu.be/1ehMB0hQdJw",
+   "visibility": "public"
+  }
+ }
+}

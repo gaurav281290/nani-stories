@@ -1,0 +1,205 @@
+{
+  "slug": "short18-sona-fastslow",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Fast or slow?",
+    "hi": "तेज़ या धीरे?"
+  },
+  "thumbTitle": {
+    "en": "Fast or slow?",
+    "hi": "तेज़ या धीरे?"
+  },
+  "source": "Original fast/slow game Short based on our retelling of the public-domain Nigrodhamiga Jataka (Cowell 1895-1907).",
+  "musicSeed": 183,
+  "thumbScene": "fastslow",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ सोना हिरण। चलो खेलें, तेज़ या धीरे!",
+        "en": "Namaste! I am Sona the deer. Let's play fast or slow!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.46,
+          "y": 0.88,
+          "s": 2,
+          "action": "happy",
+          "kind": "king",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "हिरण जंगल में दौड़ता है। तेज़ या धीरे? तेज़!",
+        "en": "The deer runs in the forest. Fast or slow? Fast!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 1.7,
+          "action": "run",
+          "kind": "king",
+          "to": {
+            "x": 0.62,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "speedbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "fast",
+          "at": 0.84
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "कछुआ आराम से चलता है। तेज़ या धीरे? धीरे!",
+        "en": "The tortoise walks along gently. Fast or slow? Slow!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.36,
+          "y": 0.88,
+          "s": 2,
+          "action": "walk",
+          "to": {
+            "x": 0.56,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "speedbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "slow",
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "गोलू खरगोश भागता है। तेज़ या धीरे? तेज़!",
+        "en": "Golu the rabbit dashes off. Fast or slow? Fast!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 2,
+          "action": "hop",
+          "to": {
+            "x": 0.7,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "speedbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "fast",
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "छोटा घोंघा चलता है। तेज़ या धीरे? धीरे!",
+        "en": "The little snail goes along. Fast or slow? Slow!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "snail",
+          "x": 0.42,
+          "y": 0.86,
+          "s": 2.6
+        },
+        {
+          "what": "speedbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "slow",
+          "at": 0.59
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सोना हिरण की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of Sona the deer with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.74,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "kind": "king",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short18-sona-fastslow/hi/short18-sona-fastslow-hi.mp4",
+      "thumb": "kids/episodes/short18-sona-fastslow/hi/thumb.png",
+      "sheet": "kids/episodes/short18-sona-fastslow/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/D7I8u6410D0",
+      "visibility": "public"
+    }
+  }
+}

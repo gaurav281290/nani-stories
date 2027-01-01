@@ -1,0 +1,32 @@
+{
+  "name": "kind-elephant",
+  "title": {"hi": "दयालु हाथी", "en": "The Kind Elephant"},
+  "emoji": "🐘",
+  "type": "जातक कथा",
+  "source": "Retold in our own words from the Silavanaga Jataka (Jataka tales, public domain). Gentle version: the kind elephant helps a lost traveller find his way home, and the traveller remembers to say thank you.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गज्जू नाम के एक दयालु हाथी की कहानी।", "en": "Namaste, children! Today Nani will tell the story of a kind elephant named Gajju."},
+  "scenes": [
+    {"hi": "एक बड़े जंगल में, गज्जू नाम का एक हाथी रहता था। वह बहुत दयालु था।", "en": "In a big forest lived an elephant named Gajju. He was very kind.", "bg": "forest", "a": [["elephant", "happy"]]},
+    {"hi": "गज्जू सबकी मदद करता। बंदर को ऊँचे पेड़ से आम तोड़ कर देता। पूँ पूँ!", "en": "Gajju helped everyone. He picked mangoes from the tall tree for the monkey. Paoo paoo!", "bg": "forest", "a": [["elephant", "happy"], ["monkey", "happy"]], "p": ["mango"]},
+    {"hi": "एक दिन, एक मुसाफ़िर जंगल में आया। उसका नाम था सोहन।", "en": "One day a traveller came into the forest. His name was Sohan.", "bg": "forest", "mood": "evening", "a": [["musafir", "walk", "wrap"]]},
+    {"hi": "सोहन रास्ता भूल गया। इधर पेड़, उधर पेड़! मेरा घर किधर है?", "en": "Sohan lost his way. Trees here, trees there! Which way is my home?", "bg": "forest", "mood": "evening", "a": [["musafir", "sorry", "tight"]]},
+    {"hi": "शाम हो गई। सोहन थक गया, और उदास होकर बैठ गया।", "en": "Evening came. Sohan got tired, and sat down feeling sad.", "bg": "forest", "mood": "evening", "a": [["musafir", "sorry", "tight"]], "zoom": true},
+    {"hi": "तभी, धम धम करता, गज्जू आया।", "en": "Just then, thump thump, along came Gajju.", "bg": "forest", "mood": "evening", "a": [["elephant", "walk"], ["musafir", "sorry", "tight"]]},
+    {"hi": "सोहन पहले थोड़ा घबराया। पर गज्जू ने प्यार से सूँड़ हिलाई।", "en": "At first Sohan was a little nervous. But Gajju waved his trunk in a friendly way.", "bg": "forest", "mood": "evening", "a": [["musafir", "idle", "wrap"], ["elephant", "happy"]], "say": 1},
+    {"hi": "गज्जू बोला: डरो मत भाई! क्या तुम रास्ता भूल गए हो?", "en": "Gajju said: Don't be afraid, brother! Have you lost your way?", "bg": "forest", "mood": "evening", "a": [["elephant", "happy"], ["musafir", "idle", "wrap"]]},
+    {"hi": "सोहन बोला: हाँ! मुझे अपने गाँव जाना है, नदी के उस पार।", "en": "Sohan said: Yes! I have to go to my village, on the other side of the river.", "bg": "forest", "mood": "evening", "a": [["musafir", "sorry", "wrap"], ["elephant", "think"]]},
+    {"hi": "गज्जू बोला: आओ, मेरी पीठ पर बैठो! मैं तुम्हें घर पहुँचा दूँगा।", "en": "Gajju said: Come, sit on my back! I will take you home.", "bg": "forest", "mood": "evening", "a": [["elephant", "swing"], ["musafir", "happy", "wrap"]], "zoom": true},
+    {"hi": "गज्जू चला, धम, धम, धम! ऊपर चंदा मामा, रास्ता चमका रहे थे।", "en": "Gajju walked, thump, thump, thump! Up above, Uncle Moon lit up the path.", "bg": "forest", "mood": "night", "a": [["elephant", "walk"], ["musafir", "happy", "wrap"], ["chandamama", "happy"]]},
+    {"hi": "गज्जू ने छप छप करके, नदी भी पार कर ली!", "en": "Splish splash, Gajju crossed the river too!", "bg": "river", "mood": "night", "a": [["elephant", "walk"], ["musafir", "happy", "wrap"]], "p": ["splash"]},
+    {"hi": "और लो! सोहन का गाँव आ गया! सोहन खुशी से उछल पड़ा।", "en": "And look! Sohan's village was here! Sohan jumped with joy.", "bg": "village", "mood": "night", "a": [["musafir", "happy", "off"], ["elephant", "happy"]]},
+    {"hi": "सोहन बोला: धन्यवाद गज्जू! तुम बहुत दयालु हो। मैं तुम्हें कभी नहीं भूलूँगा।", "en": "Sohan said: Thank you, Gajju! You are very kind. I will never forget you.", "bg": "village", "mood": "night", "a": [["musafir", "happy", "off"], ["elephant", "happy"]], "p": ["hearts"], "zoom": true},
+    {"hi": "गज्जू खुश होकर, जंगल लौट गया। पूँ पूँ! किसी की मदद करके, मन कितना अच्छा लगता है!", "en": "Gajju happily went back to the forest. Paoo paoo! Helping someone feels so good!", "bg": "forest", "mood": "night", "a": [["elephant", "trumpet"]]}
+  ],
+  "moral": {"hi": "जो रास्ता भूल जाए, उसकी मदद करो। और मदद मिले, तो धन्यवाद कहो।", "en": "Help those who are lost. And when someone helps you, say thank you."},
+  "card": {"hi": "मदद करो, धन्यवाद कहो!", "en": "Help others, say thank you!"},
+  "describe": "सोहन मुसाफ़िर जंगल में रास्ता भूल जाता है। तब दयालु गज्जू हाथी उसे घर पहुँचाता है! देखो नानी की कहानी में।",
+  "tags": ["दयालु हाथी", "kind elephant jataka story hindi", "jataka kathayen", "hathi ki kahani", "helping others story for kids"],
+  "thumb": 9,
+  "short": {"host": "elephant", "name": {"hi": "गज्जू हाथी", "en": "Gajju the elephant"}, "bg": "forest", "count": "pebbles", "upto": 4,
+            "sound": "धम धम!", "end": {"hi": "गज्जू ने खोए हुए मुसाफ़िर की कैसे मदद की? पूरी कहानी नानी के साथ देखो!", "en": "How did Gajju help the lost traveller? Watch the full story with Nani!"}}
+}

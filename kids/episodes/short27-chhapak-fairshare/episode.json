@@ -1,0 +1,335 @@
+{
+  "slug": "short27-chhapak-fairshare",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Share equally!",
+    "hi": "बराबर बाँटो!"
+  },
+  "thumbTitle": {
+    "en": "Share equally!",
+    "hi": "बराबर बाँटो!"
+  },
+  "source": "Original equal-sharing Short based on our retelling of the public-domain Dabbhapuppha Jataka (Cowell 1895-1907).",
+  "musicSeed": 273,
+  "thumbScene": "fairshare",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ छपक ऊदबिलाव। चलो, बराबर बाँटना सीखें!",
+        "en": "Namaste! I am Chhapak the otter. Let's learn to share equally!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 2,
+          "action": "happy",
+          "kind": "a",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.6,
+          "s": 1.3,
+          "kind": "whole"
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक टुकड़ा मेरा, एक टुकड़ा तुम्हारा। बराबर? हाँ!",
+        "en": "One piece for me, one piece for you. Equal? Yes!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.75,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "sliceplate",
+          "x": 0.27,
+          "y": 0.62,
+          "s": 1.5,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "sliceplate",
+          "x": 0.73,
+          "y": 0.62,
+          "s": 1.5,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "fairbadge",
+          "x": 0.5,
+          "y": 0.47,
+          "s": 1.4,
+          "kind": "fair",
+          "at": 0.5
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "तीन टुकड़े मेरे, और एक तुम्हारा? नहीं, यह बराबर नहीं!",
+        "en": "Three pieces for me, and one for you? No, that's not equal!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "think",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.75,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "sliceplate",
+          "x": 0.27,
+          "y": 0.62,
+          "s": 1.5,
+          "n": [
+            3,
+            3
+          ]
+        },
+        {
+          "what": "sliceplate",
+          "x": 0.73,
+          "y": 0.62,
+          "s": 1.5,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "fairbadge",
+          "x": 0.5,
+          "y": 0.47,
+          "s": 1.4,
+          "kind": "unfair",
+          "at": 0.5
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "दो टुकड़े मेरे, दो टुकड़े तुम्हारे। बराबर! वाह!",
+        "en": "Two pieces for me, two pieces for you. Equal! Wow!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.75,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "sliceplate",
+          "x": 0.27,
+          "y": 0.62,
+          "s": 1.5,
+          "n": [
+            2,
+            2
+          ]
+        },
+        {
+          "what": "sliceplate",
+          "x": 0.73,
+          "y": 0.62,
+          "s": 1.5,
+          "n": [
+            2,
+            2
+          ]
+        },
+        {
+          "what": "fairbadge",
+          "x": 0.5,
+          "y": 0.47,
+          "s": 1.4,
+          "kind": "fair",
+          "at": 0.5
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक तरबूज़, बीच से खट! आधा तुम्हारा, आधा मेरा!",
+        "en": "One watermelon, chop in the middle! Half for you, half for me!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.75,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.3,
+          "y": 0.63,
+          "s": 1.3,
+          "kind": "half"
+        },
+        {
+          "what": "melon",
+          "x": 0.7,
+          "y": 0.63,
+          "s": 1.3,
+          "kind": "half"
+        },
+        {
+          "what": "chop",
+          "x": 0.5,
+          "y": 0.57,
+          "s": 1.2,
+          "at": 0.15
+        },
+        {
+          "what": "fairbadge",
+          "x": 0.5,
+          "y": 0.47,
+          "s": 1.4,
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मिलकर बाँटो, खुश रहो! छपक की पूरी कहानी नानी के साथ देखो!",
+        "en": "Share together, stay happy! Watch Chhapak's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.27,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "kind": "a",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.52,
+          "y": 0.96,
+          "s": 0.8,
+          "kind": "half",
+          "top": true
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short27-chhapak-fairshare/hi/short27-chhapak-fairshare-hi.mp4",
+      "thumb": "kids/episodes/short27-chhapak-fairshare/hi/thumb.png",
+      "sheet": "kids/episodes/short27-chhapak-fairshare/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/6bQFIy5A7ds",
+      "visibility": "public"
+    }
+  }
+}

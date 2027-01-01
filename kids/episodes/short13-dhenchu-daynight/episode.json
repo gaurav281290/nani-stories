@@ -1,0 +1,196 @@
+{
+  "slug": "short13-dhenchu-daynight",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Day or night?",
+    "hi": "दिन या रात?"
+  },
+  "thumbTitle": {
+    "en": "Day or night?",
+    "hi": "दिन या रात?"
+  },
+  "source": "Original day/night game Short based on our retelling of the public-domain Panchatantra tale of the musical donkey (Ryder 1925).",
+  "musicSeed": 133,
+  "thumbScene": "daynight",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ ढेंचू गधा। चलो खेलें, दिन या रात!",
+        "en": "Namaste! I am Dhenchu the donkey. Let's play day or night!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "donkey",
+          "x": 0.44,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सूरज चमक रहा है। दिन या रात? दिन!",
+        "en": "The sun is shining. Day or night? Day!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.45,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "daynight",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "day",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "चाँद और तारे निकल आए। दिन या रात? रात!",
+        "en": "The moon and the stars are out. Day or night? Night!"
+      },
+      "bg": "field",
+      "mood": "night",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.48,
+          "y": 0.84,
+          "s": 2.5,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "daynight",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "night",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ढेंचू खेत में काम करता है। दिन या रात? दिन!",
+        "en": "Dhenchu works in the field. Day or night? Day!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "donkey",
+          "x": 0.3,
+          "y": 0.84,
+          "s": 1.9,
+          "action": "walk",
+          "load": true,
+          "to": {
+            "x": 0.55,
+            "y": 0.84
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "daynight",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "day",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सब सो रहे हैं। दिन या रात? रात! शुभ रात्रि!",
+        "en": "Everyone is sleeping. Day or night? Night! Good night!"
+      },
+      "bg": "village",
+      "mood": "night",
+      "actors": [
+        {
+          "who": "donkey",
+          "x": 0.42,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "daynight",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "night",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "गाने वाले गधे की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the singing donkey with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.9,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "donkey",
+          "x": 0.74,
+          "y": 0.87,
+          "s": 1.1,
+          "action": "happy"
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short13-dhenchu-daynight/hi/short13-dhenchu-daynight-hi.mp4",
+      "thumb": "kids/episodes/short13-dhenchu-daynight/hi/thumb.png",
+      "sheet": "kids/episodes/short13-dhenchu-daynight/hi/sheet.jpg",
+      "seconds": 32,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/V5yUMxILxac",
+      "visibility": "public"
+    }
+  }
+}

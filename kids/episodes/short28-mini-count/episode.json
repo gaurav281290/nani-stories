@@ -1,0 +1,355 @@
+{
+  "slug": "short28-mini-count",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count the ropes!",
+    "hi": "रस्सियाँ गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count with Mini!",
+    "hi": "मिनी के साथ गिनो!"
+  },
+  "source": "Original counting Short based on our retelling of the ancient (public-domain) Aesop fable The Lion and the Mouse.",
+  "musicSeed": 283,
+  "thumbScene": "mousecount",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ मिनी चुहिया। शेरू जाल में फँस गया! चलो, मिलकर गिनें!",
+        "en": "Namaste! I am Mini the mouse. Sheru is stuck in a net! Let's count together!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.1,
+          "action": "sad"
+        },
+        {
+          "who": "mouse",
+          "x": 0.5,
+          "y": 0.92,
+          "s": 2,
+          "action": "wave",
+          "tint": "#c9a27c",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.55,
+          "y": 0.72,
+          "s": 0.85,
+          "top": true,
+          "kind": "shake"
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मैं काटती हूँ, कुट कुट! एक रस्सी। एक!",
+        "en": "I nibble, nibble nibble! One rope. One!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.1,
+          "action": "sad"
+        },
+        {
+          "who": "mouse",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "nibble",
+          "tint": "#c9a27c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.55,
+          "y": 0.72,
+          "s": 0.85,
+          "top": true,
+          "kind": "shake"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.2,
+          "s": 1.1,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "कुट कुट! दो रस्सी। एक, दो!",
+        "en": "Nibble nibble! Two ropes. One, two!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.1,
+          "action": "sad"
+        },
+        {
+          "who": "mouse",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "nibble",
+          "tint": "#c9a27c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.55,
+          "y": 0.72,
+          "s": 0.85,
+          "top": true,
+          "kind": "shake"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.2,
+          "s": 1.1,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "कुट कुट! तीन रस्सी। एक, दो, तीन!",
+        "en": "Nibble nibble! Three ropes. One, two, three!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.1,
+          "action": "sad"
+        },
+        {
+          "who": "mouse",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "nibble",
+          "tint": "#c9a27c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.55,
+          "y": 0.72,
+          "s": 0.85,
+          "top": true,
+          "kind": "shake"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.2,
+          "s": 1.1,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "और चार! जाल टूट गया! शेरू आज़ाद! दहाड़!",
+        "en": "And four! The net broke! Sheru is free! Roar!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.1,
+          "action": "roar"
+        },
+        {
+          "who": "mouse",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "happy",
+          "tint": "#c9a27c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.55,
+          "y": 0.72,
+          "s": 0.85,
+          "top": true,
+          "kind": "shake",
+          "at": 0.45
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.2,
+          "s": 1.1,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "छोटे भी बड़ी मदद करते हैं! मिनी की पूरी कहानी नानी के साथ देखो!",
+        "en": "Little ones can help in big ways! Watch Mini's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.27,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "happy",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short28-mini-count/hi/short28-mini-count-hi.mp4",
+      "thumb": "kids/episodes/short28-mini-count/hi/thumb.png",
+      "sheet": "kids/episodes/short28-mini-count/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/XEN-g42cc3I",
+      "visibility": "public"
+    }
+  }
+}

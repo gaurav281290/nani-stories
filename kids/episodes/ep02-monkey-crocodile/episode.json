@@ -1,0 +1,1113 @@
+{
+  "slug": "ep02-monkey-crocodile",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Monkey and the Crocodile",
+    "hi": "बंदर और मगरमच्छ"
+  },
+  "thumbTitle": {
+    "en": "The Monkey and the Crocodile",
+    "hi": "बंदर और मगरमच्छ"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925) and the Vanarinda Jataka (Cowell 1895).",
+  "musicSeed": 23,
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste, children! Today Nani has a story about a clever monkey and a crocodile.",
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक चतुर बंदर और एक मगरमच्छ की कहानी।"
+      },
+      "minSec": 5,
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "On the bank of a big river stood a jamun tree, full of sweet purple jamuns. A little monkey named Chiku lived in that tree.",
+        "hi": "एक बड़ी नदी के किनारे जामुन का एक पेड़ था, मीठे-मीठे बैंगनी जामुनों से भरा हुआ। उस पेड़ पर चीकू नाम का एक छोटा बंदर रहता था।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.15
+        ],
+        "x": 0.2,
+        "y": 0.5900000000000001
+      },
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One day, a crocodile named Magru swam up to the tree. He was tired and hungry.",
+        "hi": "एक दिन, मगरू नाम का एक मगरमच्छ तैरता हुआ पेड़ के पास आया। वह थका हुआ और भूखा था।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 1.2,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "swim",
+          "to": {
+            "x": 0.55,
+            "y": 0.81
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "sit"
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Kind Chiku said, Hello, friend! Have some sweet jamuns! And he threw jamuns down to Magru.",
+        "hi": "दयालु चीकू ने कहा, नमस्ते दोस्त! लो, मीठे जामुन खाओ! और उसने मगरू की ओर जामुन फेंके।"
+      },
+      "minSec": 7,
+      "bg": "river",
+      "mood": "day",
+      "drops": {
+        "n": 3,
+        "from": {
+          "x": 0.25,
+          "y": 0.5
+        },
+        "to": {
+          "x": 0.37,
+          "y": 0.79
+        }
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "eat"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "throw",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Magru ate them happily. Yum, yum! Thank you, Chiku! From that day, they became best friends.",
+        "hi": "मगरू ने मज़े से जामुन खाए। वाह, कितने मीठे! धन्यवाद, चीकू! उस दिन से दोनों पक्के दोस्त बन गए।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.35,
+        "y": 0.6900000000000001
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "laugh",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Every day Magru came to eat jamuns, and he took some home for his wife.",
+        "hi": "मगरू रोज़ जामुन खाने आता, और कुछ जामुन अपनी पत्नी के लिए घर ले जाता।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "swim",
+          "to": {
+            "x": 1.25,
+            "y": 0.81
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Magru's wife ate the jamuns and said, If these jamuns are so sweet, the monkey's heart must be even sweeter! Bring me his heart!",
+        "hi": "मगरू की पत्नी ने जामुन खाकर कहा, जब जामुन इतने मीठे हैं, तो बंदर का दिल और भी मीठा होगा! मुझे उसका दिल ला दो!"
+      },
+      "bg": "river",
+      "mood": "evening",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.62,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.32,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "idle"
+        },
+        {
+          "who": "crocwife",
+          "x": 0.84,
+          "y": 0.8,
+          "s": 1.35,
+          "flip": true,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "rock",
+          "x": 0.97,
+          "y": 0.76,
+          "s": 1.2
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Magru was very sad. Chiku is my friend! But his wife would not listen.",
+        "hi": "मगरू बहुत उदास हो गया। चीकू तो मेरा दोस्त है! पर उसकी पत्नी ने एक न सुनी।"
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.32,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "sad"
+        },
+        {
+          "who": "crocwife",
+          "x": 0.84,
+          "y": 0.8,
+          "s": 1.35,
+          "flip": true,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "rock",
+          "x": 0.97,
+          "y": 0.76,
+          "s": 1.2
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The next day, Magru said, Chiku, my wife wants to meet you. Come, sit on my back. I will take you to my home!",
+        "hi": "अगले दिन मगरू बोला, चीकू, मेरी पत्नी तुमसे मिलना चाहती है। आओ, मेरी पीठ पर बैठो। मैं तुम्हें अपने घर ले चलूँगा!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.92,
+          "s": 1.1199999999999999,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chiku jumped onto Magru's back, and off they went!",
+        "hi": "चीकू कूदकर मगरू की पीठ पर बैठ गया, और दोनों चल पड़े!"
+      },
+      "minSec": 3.5,
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.92,
+          "s": 1.0499999999999998,
+          "action": "happy",
+          "jumpTo": {
+            "x": 0.54,
+            "y": 0.74
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "They swam into the deep, deep river. Splash, splash!",
+        "hi": "वे गहरी, गहरी नदी में तैरते गए। छप, छप!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "swim",
+          "to": {
+            "x": 0.66,
+            "y": 0.81
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0,
+          "y": 0,
+          "s": 0.9,
+          "action": "ride",
+          "on": 0,
+          "dx": -0.01,
+          "dy": -0.062
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In the middle of the river, Magru said, I am sorry, Chiku. My wife wants to eat your heart!",
+        "hi": "नदी के बीच में मगरू बोला, माफ़ करना चीकू। मेरी पत्नी तुम्हारा दिल खाना चाहती है!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.3
+        ],
+        "x": 0.66,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0,
+          "y": 0,
+          "s": 0.9,
+          "action": "ride",
+          "on": 0,
+          "dx": -0.01,
+          "dy": -0.062
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chiku got a big fright!",
+        "hi": "चीकू बहुत डर गया!"
+      },
+      "minSec": 2.5,
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.3,
+          1.4
+        ],
+        "x": 0.66,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0,
+          "y": 0,
+          "s": 0.9,
+          "action": "scared",
+          "on": 0,
+          "dx": -0.01,
+          "dy": -0.062
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But he stayed calm and thought hard. Ting! He had an idea.",
+        "hi": "पर उसने हिम्मत रखी और सोचने लगा। टिंग! उसे एक तरकीब सूझी।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.3,
+          1.3
+        ],
+        "x": 0.66,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0,
+          "y": 0,
+          "s": 0.9,
+          "action": "think",
+          "on": 0,
+          "dx": -0.01,
+          "dy": -0.062
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "bulb",
+          "x": 0.665,
+          "y": 0.44,
+          "s": 0.8,
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chiku said, Oh Magru, why didn't you tell me before? I keep my heart safe up in the jamun tree! Let's go back and get it.",
+        "hi": "चीकू बोला, अरे मगरू, तुमने पहले क्यों नहीं बताया? मैं तो अपना दिल जामुन के पेड़ पर सँभालकर रखता हूँ! चलो, वापस चलकर ले आते हैं।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.2,
+          1.1
+        ],
+        "x": 0.62,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0,
+          "y": 0,
+          "s": 0.9,
+          "action": "ride",
+          "talk": true,
+          "on": 0,
+          "dx": -0.01,
+          "dy": -0.062
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Silly Magru believed him, and swam back to the jamun tree.",
+        "hi": "भोला मगरू मान गया, और वापस जामुन के पेड़ की ओर तैर चला।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.68,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "swim",
+          "to": {
+            "x": 0.55,
+            "y": 0.81
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0,
+          "y": 0,
+          "s": 0.9,
+          "action": "ride",
+          "on": 0,
+          "dx": -0.01,
+          "dy": -0.062
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "As soon as they reached the bank, Chiku jumped up into his tree. Whoosh!",
+        "hi": "किनारे पर पहुँचते ही चीकू उछलकर अपने पेड़ पर चढ़ गया। सर्र!"
+      },
+      "minSec": 3.5,
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.55,
+          "y": 0.74,
+          "s": 0.9099999999999999,
+          "flip": true,
+          "action": "happy",
+          "jumpTo": {
+            "x": 0.2,
+            "y": 0.56
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chiku laughed and said, Silly Magru! Nobody keeps their heart in a tree! A true friend never tricks a friend.",
+        "hi": "चीकू हँसकर बोला, भोले मगरू! कोई अपना दिल पेड़ पर नहीं रखता! सच्चा दोस्त कभी दोस्त को धोखा नहीं देता।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.3,
+        "y": 0.64
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "sad"
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "laugh",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Magru felt ashamed and swam away. And clever Chiku was safe in his jamun tree.",
+        "hi": "मगरू शर्मिंदा होकर चला गया। और चतुर चीकू अपने जामुन के पेड़ पर सुरक्षित रहा।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "sad",
+          "to": {
+            "x": 1.25,
+            "y": 0.81
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.56,
+          "s": 1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.15
+        },
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "So children, what did we learn? When you are in trouble, stay calm and think. And always choose your friends wisely!",
+        "hi": "तो बच्चों, हमने क्या सीखा? मुश्किल में घबराओ मत, शांत रहकर सोचो। और दोस्त हमेशा सोच-समझकर चुनो!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "card": {
+        "en": "Stay calm and think!",
+        "hi": "घबराओ मत, सोचो!"
+      },
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.95,
+          "s": 1.05,
+          "flip": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bye bye, children! See you next time in Nani's Story Garden.",
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।"
+      },
+      "minSec": 4,
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.95,
+          "s": 1.05,
+          "flip": true,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.97,
+          "s": 0.5
+        }
+      ]
+    }
+  ],
+  "thumbScene": "monkey",
+  "renders": {
+    "en": {
+      "file": "kids/episodes/ep02-monkey-crocodile/en/ep02-monkey-crocodile-en.mp4",
+      "thumb": "kids/episodes/ep02-monkey-crocodile/en/thumb.png",
+      "sheet": "kids/episodes/ep02-monkey-crocodile/en/sheet.jpg",
+      "seconds": 134,
+      "status": "uploaded",
+      "url": "https://youtu.be/_ogQGXrMfEc",
+      "visibility": "private"
+    },
+    "hi": {
+      "file": "kids/episodes/ep02-monkey-crocodile/hi/ep02-monkey-crocodile-hi.mp4",
+      "thumb": "kids/episodes/ep02-monkey-crocodile/hi/thumb.png",
+      "sheet": "kids/episodes/ep02-monkey-crocodile/hi/sheet.jpg",
+      "seconds": 153,
+      "status": "uploaded",
+      "url": "https://youtu.be/VEeuBacvPQE",
+      "visibility": "public",
+      "subtitles": "en"
+    }
+  }
+}

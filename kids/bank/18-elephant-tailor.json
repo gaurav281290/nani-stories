@@ -1,0 +1,32 @@
+{
+  "name": "elephant-tailor",
+  "title": {"hi": "हाथी और दर्ज़ी", "en": "The Elephant and the Tailor"},
+  "emoji": "🐘",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the Indian folk tale The Elephant and the Tailor (traditional oral folklore, public domain). Gentle version: the kind tailor gives sugarcane instead of a banana, a naughty boy taps the trunk with a stick, the elephant sprays muddy water, the boy says sorry and they become friends.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, राजू हाथी और दीनू दर्ज़ी की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Raju the elephant and Deenu the tailor."},
+  "scenes": [
+    {"hi": "एक गाँव में, दीनू दर्ज़ी रहते थे। वह सुंदर सुंदर कपड़े सिलते थे। टक टक टक!", "en": "In a village lived Deenu the tailor. He sewed lovely clothes. Tak tak tak!", "bg": "village", "a": [["deenu", "happy"]], "p": ["shawl"]},
+    {"hi": "रोज़ सुबह, राजू हाथी नदी पर नहाने जाता था। धम, धम, धम!", "en": "Every morning Raju the elephant went to the river for a bath. Thump, thump, thump!", "bg": "village", "a": [["elephant", "walk"]]},
+    {"hi": "रास्ते में वह, दीनू की दुकान पर रुकता। दीनू उसे एक मीठा गन्ना देते।", "en": "On the way he stopped at Deenu's shop. Deenu gave him a sweet sugarcane.", "bg": "village", "a": [["elephant", "happy"], ["deenu", "happy"]], "p": ["sugarcane"], "say": 1},
+    {"hi": "राजू सूँड़ उठा कर कहता: धन्यवाद दीनू चाचा! पूँ पूँ!", "en": "Raju lifted his trunk and said: Thank you, Uncle Deenu! Paoo paoo!", "bg": "village", "a": [["elephant", "trumpet"], ["deenu", "laugh"]], "zoom": true},
+    {"hi": "एक दिन, दुकान पर शरारती पप्पू बैठा था। उसके हाथ में एक डंडी थी।", "en": "One day naughty Pappu was sitting at the shop. He had a stick in his hand.", "bg": "village", "a": [["gopal", "laugh"]], "p": ["stick"]},
+    {"hi": "राजू आया, और गन्ने के लिए सूँड़ आगे बढ़ाई।", "en": "Raju came and stretched out his trunk for the sugarcane.", "bg": "village", "a": [["elephant", "idle"], ["gopal", "laugh"]]},
+    {"hi": "पर पप्पू ने हँस कर, डंडी से सूँड़ को टक से छू दिया। ही ही ही!", "en": "But Pappu laughed and poked the trunk with his stick. Hee hee hee!", "bg": "village", "a": [["gopal", "laugh"], ["elephant", "sad"]], "p": ["stick"], "zoom": true},
+    {"hi": "राजू को अच्छा नहीं लगा। वह चुपचाप नदी पर चला गया।", "en": "Raju did not like it. He quietly went off to the river.", "bg": "river", "a": [["elephant", "sad"]]},
+    {"hi": "नदी पर राजू ने सोचा: हम्म! पप्पू को एक छोटा सा सबक सिखाऊँगा।", "en": "At the river Raju thought: Hmm! I will teach Pappu a little lesson.", "bg": "river", "a": [["elephant", "think"]]},
+    {"hi": "उसने अपनी सूँड़ में, मटमैला कीचड़ वाला पानी भर लिया। गुड़ गुड़ गुड़!", "en": "He filled his trunk with muddy brown water. Gurgle gurgle gurgle!", "bg": "river", "a": [["elephant", "happy"]], "p": ["splash"]},
+    {"hi": "राजू वापस दुकान पर आया, और फुर्र! सारा कीचड़ वाला पानी, पप्पू पर! छपाक!", "en": "Raju came back to the shop and, whoosh! All the muddy water went on Pappu! Splash!", "bg": "village", "a": [["elephant", "trumpet"], ["gopal", "surprised"]], "p": ["mudsplash"], "zoom": true},
+    {"hi": "पप्पू सिर से पैर तक कीचड़ से भर गया! दीनू चाचा हँस पड़े। हा हा हा!", "en": "Pappu was covered in mud from head to toe! Uncle Deenu burst out laughing. Ha ha ha!", "bg": "village", "a": [["gopal", "sorry"], ["deenu", "laugh"]], "say": 1},
+    {"hi": "पप्पू बोला: राजू, मुझे माफ़ कर दो। अब मैं किसी जानवर को नहीं सताऊँगा।", "en": "Pappu said: Raju, please forgive me. I will never tease any animal again.", "bg": "village", "a": [["gopal", "sorry"], ["elephant", "idle"]]},
+    {"hi": "पप्पू ने राजू को, एक मीठा गन्ना दिया। राजू ने खुश होकर सूँड़ हिलाई। पूँ!", "en": "Pappu gave Raju a sweet sugarcane. Raju happily waved his trunk. Paoo!", "bg": "village", "a": [["gopal", "happy"], ["elephant", "happy"]], "p": ["sugarcane"]},
+    {"hi": "उस दिन से पप्पू और राजू, पक्के दोस्त बन गए। झूम झूम!", "en": "From that day Pappu and Raju became best friends. Swing, swing!", "bg": "village", "a": [["elephant", "swing"], ["gopal", "happy"]], "p": ["hearts"]}
+  ],
+  "moral": {"hi": "जानवरों से प्यार करो। किसी को मत सताओ।", "en": "Be kind to animals. Don't tease anyone."},
+  "card": {"hi": "जानवरों से प्यार करो!", "en": "Be kind to animals!"},
+  "describe": "दीनू दर्ज़ी रोज़ राजू हाथी को मीठा गन्ना देते हैं। पर एक दिन शरारती पप्पू राजू को डंडी से छेड़ता है, फिर क्या होता है? देखो नानी की कहानी में।",
+  "tags": ["हाथी और दर्ज़ी", "elephant and tailor story hindi", "hathi aur darzi", "be kind to animals story", "hindi kahani bacchon ki"],
+  "thumb": 10,
+  "short": {"host": "elephant", "name": {"hi": "राजू हाथी", "en": "Raju the elephant"}, "bg": "village", "count": "canerow", "upto": 4,
+            "sound": "पूँ पूँ!", "end": {"hi": "राजू ने पप्पू को कैसे सबक सिखाया? पूरी कहानी नानी के साथ देखो!", "en": "How did Raju teach Pappu a lesson? Watch the full story with Nani!"}}
+}

@@ -1,0 +1,245 @@
+{
+  "slug": "short26-titu-seedtree",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Seed to tree!",
+    "hi": "बीज से पेड़!"
+  },
+  "thumbTitle": {
+    "en": "Seed to tree!",
+    "hi": "बीज से पेड़!"
+  },
+  "source": "Original seed-to-tree counting Short based on our retelling of the public-domain Tittira Jataka (Cowell 1895-1907).",
+  "musicSeed": 263,
+  "thumbScene": "seedtree",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ टीटू तीतर। बीज से पेड़ कैसे बनता है? चलो गिनें!",
+        "en": "Namaste! I am Titu the partridge. How does a seed become a tree? Let's count!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.46,
+          "y": 0.86,
+          "s": 2.3,
+          "action": "happy",
+          "kind": "titar",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक! पहले, मिट्टी में एक छोटा सा बीज।",
+        "en": "One! First, a tiny seed in the soil."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "idle",
+          "kind": "titar"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 3.2,
+          "kind": "seed"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.42,
+          "y": 0.5,
+          "s": 1.6,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.1
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "दो! पानी पिया, और निकले दो नन्हे पत्ते। टिंग!",
+        "en": "Two! It drank water, and two tiny leaves came out. Ting!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 3,
+          "kind": "sprout"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.42,
+          "y": 0.5,
+          "s": 1.6,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.1
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "तीन! धूप मिली, तो बना एक छोटा पौधा।",
+        "en": "Three! It got sunshine, and became a little plant."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 2.3,
+          "kind": "small"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.42,
+          "y": 0.5,
+          "s": 1.6,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.1
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "चार! धीरे धीरे, बना एक गोल झाड़ी जैसा पेड़।",
+        "en": "Four! Slowly, slowly, it became a round, bushy little tree."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "kind": "titar"
+        }
+      ],
+      "props": [
+        {
+          "what": "sapling",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 1.9,
+          "kind": "bush"
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.42,
+          "y": 0.5,
+          "s": 1.6,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.1
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "और फिर, बड़ा बरगद! वाह! टीटू की पूरी कहानी नानी के साथ देखो!",
+        "en": "And then, a big banyan! Wow! Watch Titu's full story with Nani!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.25,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.75,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "titar",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.66,
+          "s": 0.75
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short26-titu-seedtree/hi/short26-titu-seedtree-hi.mp4",
+      "thumb": "kids/episodes/short26-titu-seedtree/hi/thumb.png",
+      "sheet": "kids/episodes/short26-titu-seedtree/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/Ht-YgCNaULM",
+      "visibility": "public"
+    }
+  }
+}

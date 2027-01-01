@@ -1,0 +1,697 @@
+{
+  "slug": "ep43-cow-tiger",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "गाय और बाघ",
+    "en": "The Honest Cow"
+  },
+  "thumbTitle": {
+    "hi": "गाय और बाघ",
+    "en": "The Honest Cow"
+  },
+  "source": "Retold in our own words from the Kannada folk song of Punyakoti, the honest cow (traditional Indian oral folk tale; public domain). Gentle version: the tiger lets the cow go and becomes kind.",
+  "musicSeed": 543,
+  "thumbFrom": 13,
+  "bank": "02-cow-tiger.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गौरी गाय की कहानी, जिसने अपना वादा निभाया।",
+        "en": "Namaste, children! Today Nani will tell the story of Gauri the cow, who kept her promise."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.42,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में गौरी गाय रहती थी। गौरी का एक छोटा सा बछड़ा था।",
+        "en": "Gauri the cow lived in a village. Gauri had a little calf."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "grass",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रोज़ सुबह गौरी गाती: मूँ मूँ! चलो, हरी हरी घास खाने!",
+        "en": "Every morning Gauri sang: Moo, moo! Let's go and eat green, green grass!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "moo",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "एक दिन गौरी घास खाते खाते, दूर जंगल में पहुँच गई।",
+        "en": "One day, while eating grass, Gauri went far into the forest."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "eat",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "grass",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी झाड़ी से धारी बाघ निकला। गुर्र! मुझे बहुत भूख लगी है!",
+        "en": "Just then Dhaari the tiger came out of the bushes. Grr! I am very hungry!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tiger",
+          "x": 0.3,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "roar",
+          "talk": true
+        },
+        {
+          "who": "cow",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "गौरी बोली: बाघ भैया, घर पर मेरा बछड़ा भूखा है। मुझे उसे दूध पिलाने दो।",
+        "en": "Gauri said: Brother Tiger, my calf is hungry at home. Let me go and give him milk."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        },
+        {
+          "who": "tiger",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मैं वादा करती हूँ, दूध पिलाकर, मैं ज़रूर वापस आऊँगी।",
+        "en": "I promise, after giving him milk, I will surely come back."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "moo",
+          "talk": true
+        },
+        {
+          "who": "tiger",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बाघ ने सोचा: क्या गाय सच में वापस आएगी? ठीक है, जाओ!",
+        "en": "The tiger thought: Will the cow really come back? All right, go!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tiger",
+          "x": 0.3,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "thinkbubble",
+          "x": 0.72,
+          "y": 0.3,
+          "s": 1.2,
+          "kind": "q"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "गौरी जल्दी जल्दी घर आई। टन टन टन, उसकी घंटी बजी!",
+        "en": "Gauri hurried home. Ding, ding, ding, went her bell!"
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "walk",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गौरी ने बछड़े को प्यार से दूध पिलाया। बेटा, हमेशा सच बोलना।",
+        "en": "Gauri lovingly gave her calf milk. My child, always tell the truth."
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "hearts",
+          "x": 0.72,
+          "y": 0.36,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर गौरी बोली: मैंने बाघ से वादा किया है। मुझे जाना होगा।",
+        "en": "Then Gauri said: I made a promise to the tiger. I must go."
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "moo",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बाघ ने देखा: गौरी सच में वापस आ गई! अरे वाह!",
+        "en": "The tiger saw: Gauri really came back! Oh, wow!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "walk"
+        },
+        {
+          "who": "tiger",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "surprised",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.72,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "बाघ बोला: गौरी, तुम कितनी सच्ची हो! मैं तुम्हें कुछ नहीं कहूँगा।",
+        "en": "The tiger said: Gauri, how honest you are! I will not touch you."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "tiger",
+          "x": 0.3,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "sorry",
+          "talk": true
+        },
+        {
+          "who": "cow",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "आज से मैं भी, सबसे प्यार करूँगा। जाओ गौरी, घर जाओ!",
+        "en": "From today, I will also be kind to everyone. Go, Gauri, go home!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "tiger",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "cow",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.04,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.96,
+          "y": 0.88,
+          "s": 1
+        },
+        {
+          "what": "hearts",
+          "x": 0.5,
+          "y": 0.36,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गौरी खुशी खुशी घर लौटी। मूँ मूँ! बछड़ा उछल पड़ा। वाह!",
+        "en": "Gauri went home happily. Moo, moo! The calf jumped with joy. Wow!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "moo",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "grass",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? जो वादा करो, उसे हमेशा निभाओ।",
+        "en": "So children, what did we learn? Always keep the promises you make."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.28,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "cow",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "card": {
+        "hi": "हमेशा वादा निभाओ!",
+        "en": "Always keep your promise!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+        "en": "Bye bye, children! Do come back for Nani's next story."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.5,
+          "x": 0.22,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "tiger",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep43-cow-tiger/hi/ep43-cow-tiger-hi.mp4",
+      "thumb": "kids/episodes/ep43-cow-tiger/hi/thumb.png",
+      "sheet": "kids/episodes/ep43-cow-tiger/hi/sheet.jpg",
+      "seconds": 97,
+      "status": "uploaded",
+      "tries": 1,
+      "url": "https://youtu.be/hx0WbSPYOM4",
+      "visibility": "public",
+      "publishedAt": "2026-12-30T17:40"
+    }
+  }
+}

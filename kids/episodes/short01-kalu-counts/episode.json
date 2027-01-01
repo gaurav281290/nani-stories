@@ -1,0 +1,343 @@
+{
+  "slug": "short01-kalu-counts",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "title": {
+    "en": "Count with Kalu!",
+    "hi": "कालू के साथ गिनो!"
+  },
+  "voice": {
+    "en": "af_heart",
+    "hi": "hf_alpha"
+  },
+  "speed": {
+    "en": 0.9,
+    "hi": 0.9
+  },
+  "musicSeed": 11,
+  "scenes": [
+    {
+      "text": {
+        "en": "Caw! Caw! I am Kalu the crow, and I am so thirsty!",
+        "hi": "काँव! काँव! मैं हूँ कालू कौआ, और मुझे बहुत प्यास लगी है!"
+      },
+      "minSec": 5,
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.95,
+          "y": 0.45,
+          "s": 1.45,
+          "flip": true,
+          "action": "fly",
+          "talk": true,
+          "to": {
+            "x": 0.42,
+            "y": 0.82
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.15,
+          "y": 0.72,
+          "s": 0.85
+        },
+        {
+          "what": "pot",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 1.25,
+          "water": [
+            0.18,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The water in this pot is too low. My beak cannot reach it!",
+        "hi": "इस घड़े में पानी बहुत नीचे है। मेरी चोंच वहाँ तक नहीं पहुँचती!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1,
+          1.15
+        ],
+        "x": 0.6,
+        "y": 0.75
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.47,
+          "y": 0.82,
+          "s": 1.45,
+          "action": "drink"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.15,
+          "y": 0.72,
+          "s": 0.85
+        },
+        {
+          "what": "pot",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 1.25,
+          "water": [
+            0.18,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ting! I have an idea. Let's count pebbles together!",
+        "hi": "टिंग! मुझे एक तरकीब सूझी। चलो, साथ में कंकड़ गिनें!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.45,
+          "y": 0.82,
+          "s": 1.45,
+          "flip": true,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.15,
+          "y": 0.72,
+          "s": 0.85
+        },
+        {
+          "what": "pot",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 1.25,
+          "water": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.17,
+          "y": 0.86,
+          "n": [
+            10,
+            10
+          ]
+        },
+        {
+          "what": "bulb",
+          "x": 0.45,
+          "y": 0.56,
+          "s": 1.1,
+          "at": 0.03
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One, plop! Two, plop! Three, plop! Four, plop! Five, plop!",
+        "hi": "एक, छपाक! दो, छपाक! तीन, छपाक! चार, छपाक! पाँच, छपाक!"
+      },
+      "minSec": 8,
+      "bg": "field",
+      "mood": "hot",
+      "count": true,
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.22,
+          "y": 0.82,
+          "s": 1.45,
+          "path": {
+            "from": {
+              "x": 0.2,
+              "y": 0.82
+            },
+            "to": {
+              "x": 0.47,
+              "y": 0.8
+            },
+            "loops": 5
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.15,
+          "y": 0.72,
+          "s": 0.85
+        },
+        {
+          "what": "pot",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 1.25,
+          "water": [
+            0.18,
+            0.86
+          ],
+          "pebbles": [
+            0,
+            12
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.17,
+          "y": 0.86,
+          "n": [
+            10,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Yay! The water came up! Gulp, gulp! Thank you, little pebbles!",
+        "hi": "वाह! पानी ऊपर आ गया! गट, गट! धन्यवाद, छोटे कंकड़ों!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.2
+        ],
+        "x": 0.62,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.47,
+          "y": 0.82,
+          "s": 1.45,
+          "action": "drink"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.15,
+          "y": 0.72,
+          "s": 0.85
+        },
+        {
+          "what": "pot",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 1.25,
+          "water": [
+            0.86,
+            0.86
+          ],
+          "pebbles": [
+            12,
+            12
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.17,
+          "y": 0.86,
+          "n": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many pebbles did we count? Five! Watch the full story with Nani!",
+        "hi": "हमने कितने कंकड़ गिने? पाँच! पूरी कहानी नानी के साथ देखो!"
+      },
+      "minSec": 4,
+      "bg": "field",
+      "mood": "day",
+      "card": {
+        "en": "5 pebbles!",
+        "hi": "5 कंकड़!"
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.42,
+          "y": 0.82,
+          "s": 1.45,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.15,
+          "y": 0.72,
+          "s": 0.85
+        },
+        {
+          "what": "pot",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 1.25,
+          "water": [
+            0.86,
+            0.86
+          ],
+          "pebbles": [
+            12,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "en": {
+      "file": "kids/episodes/short01-kalu-counts/en/short01-kalu-counts-en.mp4",
+      "thumb": "kids/episodes/short01-kalu-counts/en/thumb.png",
+      "sheet": "kids/episodes/short01-kalu-counts/en/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/w3A704DMJAc",
+      "visibility": "private"
+    },
+    "hi": {
+      "file": "kids/episodes/short01-kalu-counts/hi/short01-kalu-counts-hi.mp4",
+      "thumb": "kids/episodes/short01-kalu-counts/hi/thumb.png",
+      "sheet": "kids/episodes/short01-kalu-counts/hi/sheet.jpg",
+      "seconds": 38,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/58xBraItxU8",
+      "visibility": "public",
+      "subtitles": "en"
+    }
+  },
+  "engine": "human"
+}

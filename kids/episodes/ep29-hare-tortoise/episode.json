@@ -1,0 +1,964 @@
+{
+  "slug": "ep29-hare-tortoise",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Hare and the Tortoise",
+    "hi": "खरगोश और कछुआ"
+  },
+  "thumbTitle": {
+    "en": "Who will win?",
+    "hi": "कौन जीतेगा?"
+  },
+  "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Hare and the Tortoise (e.g. Townsend 1867 translation). Softened: Kalu the crow starts the race, the hare says sorry and they become friends.",
+  "musicSeed": 291,
+  "thumbScene": "haretortoise",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक तेज़ खरगोश और एक धीमे कछुए की कहानी।",
+        "en": "Namaste, children! Today Nani will tell a story of a fast hare and a slow tortoise."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक हरे भरे मैदान में पिंकू खरगोश रहता था। वह बहुत तेज़ दौड़ता था। फुर्र!",
+        "en": "In a green meadow lived Pinku the hare. He ran very fast. Whoosh!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "run",
+          "to": {
+            "x": 0.7,
+            "y": 0.9
+          },
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "dust",
+          "x": 0.3,
+          "y": 0.92,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वहीं रहता था कम्बू कछुआ। वह धीरे धीरे चलता था। टुक, टुक, टुक।",
+        "en": "Kambu the tortoise lived there too. He walked slowly. Step, step, step."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.38,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "walk",
+          "to": {
+            "x": 0.55,
+            "y": 0.9
+          },
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पिंकू हँसा, हा हा हा! कम्बू, तुम तो बहुत धीमे हो!",
+        "en": "Pinku laughed, Ha ha ha! Kambu, you are so slow!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "sad"
+        },
+        {
+          "who": "hare",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "laugh",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कम्बू मुस्कुराया। चलो पिंकू, हम दोनों दौड़ लगाते हैं!",
+        "en": "Kambu smiled. Come on, Pinku, let's have a race!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "nod",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पिंकू हँसकर बोला, ठीक है! चलो दौड़ लगाते हैं।",
+        "en": "Pinku laughed and said, All right! Let's race."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "idle"
+        },
+        {
+          "who": "hare",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कालू कौआ बोला, वह लाल रिबन देखो। जो पहले वहाँ पहुँचेगा, वही जीतेगा।",
+        "en": "Kalu the crow said, See that red ribbon. Whoever gets there first wins."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 0.9,
+          "action": "idle"
+        },
+        {
+          "who": "hare",
+          "x": 0.26,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "idle"
+        },
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.55,
+          "s": 1,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.84,
+          "y": 0.9,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक, दो, तीन... भागो!",
+        "en": "One, two, three... go!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 0.9,
+          "action": "walk",
+          "to": {
+            "x": 0.2,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "hare",
+          "x": 0.26,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "run",
+          "to": {
+            "x": 0.6,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.55,
+          "s": 1,
+          "action": "hop",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.84,
+          "y": 0.9,
+          "s": 0.75
+        },
+        {
+          "what": "dust",
+          "x": 0.3,
+          "y": 0.92,
+          "s": 0.8
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "पिंकू सर्र से भागा। वह बहुत आगे निकल गया।",
+        "en": "Pinku zoomed off. He went far, far ahead."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.15,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "run",
+          "to": {
+            "x": 0.85,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "dust",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 0.9
+        },
+        {
+          "what": "speedbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.2,
+          "kind": "fast",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पिंकू ने पीछे देखा। कम्बू तो बहुत पीछे है!",
+        "en": "Pinku looked back. Kambu is far behind!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 0.6,
+          "action": "walk"
+        },
+        {
+          "who": "hare",
+          "x": 0.65,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पिंकू बोला, अभी तो बहुत समय है। थोड़ा आराम कर लेता हूँ।",
+        "en": "Pinku said, There is lots of time. I will rest a little."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sit",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "tree",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और पिंकू पेड़ के नीचे सो गया। खर्र, खर्र!",
+        "en": "And Pinku fell asleep under the tree. Snore, snore!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "tree",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उधर कम्बू चलता रहा। टुक, टुक, टुक। वह रुका नहीं।",
+        "en": "Meanwhile Kambu kept walking. Step, step, step. He did not stop."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "walk",
+          "to": {
+            "x": 0.6,
+            "y": 0.9
+          },
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "speedbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.2,
+          "kind": "slow",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कम्बू सोते हुए पिंकू के पास से निकल गया। श्श्श!",
+        "en": "Kambu passed the sleeping Pinku. Shhh!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sleep"
+        },
+        {
+          "who": "tortoise",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1,
+          "action": "walk",
+          "to": {
+            "x": 0.8,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कम्बू धीरे धीरे, लाल रिबन के पास पहुँच गया।",
+        "en": "Slowly, slowly, Kambu came near the red ribbon."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.15,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "walk",
+          "to": {
+            "x": 0.5,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.84,
+          "y": 0.9,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी पिंकू की नींद खुली। अरे! कम्बू कहाँ है?",
+        "en": "Just then Pinku woke up. Oh! Where is Kambu?"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "scared",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "tree",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पिंकू तेज़ भागा। पर कम्बू ने पहले ही रिबन छू लिया! कम्बू जीत गया!",
+        "en": "Pinku ran fast. But Kambu touched the ribbon first! Kambu won!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.1,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "run",
+          "to": {
+            "x": 0.48,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "tortoise",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1,
+          "action": "walk",
+          "to": {
+            "x": 0.86,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.84,
+          "y": 0.9,
+          "s": 0.75,
+          "at": 0.45
+        },
+        {
+          "what": "dust",
+          "x": 0.18,
+          "y": 0.92,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सब ने ताली बजाई। वाह कम्बू, वाह!",
+        "en": "Everyone clapped. Well done, Kambu!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy"
+        },
+        {
+          "who": "crow",
+          "x": 0.13,
+          "y": 0.55,
+          "s": 1,
+          "action": "happy"
+        },
+        {
+          "who": "hare",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "medal",
+          "x": 0.4,
+          "y": 0.5,
+          "s": 1.5,
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पिंकू बोला, माफ़ करना कम्बू। मैंने तुम्हारा मज़ाक उड़ाया।",
+        "en": "Pinku said, Sorry, Kambu. I made fun of you."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "idle"
+        },
+        {
+          "who": "hare",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "bow",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कम्बू बोला, कोई बात नहीं! चलो, अब हम दोस्त बनकर साथ चलें।",
+        "en": "Kambu said, That's all right! Come, let's walk together as friends."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#fcc419"
+        },
+        {
+          "what": "hearts",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 1.1,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? धीरे धीरे, पर चलते रहो। और किसी का मज़ाक मत उड़ाओ!",
+        "en": "So children, what did we learn? Slowly, slowly, but keep going. And never make fun of anyone!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "tortoise",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "चलते रहो!",
+        "en": "Keep going!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज कोई काम पूरा ज़रूर करना, धीरे धीरे ही सही।",
+        "en": "Bye-bye, children! Finish one job today, even if slowly."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.6,
+          "y": 0.95,
+          "s": 1.1,
+          "action": "wave"
+        },
+        {
+          "who": "tortoise",
+          "x": 0.84,
+          "y": 0.95,
+          "s": 0.9,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep29-hare-tortoise/hi/ep29-hare-tortoise-hi.mp4",
+      "thumb": "kids/episodes/ep29-hare-tortoise/hi/thumb.png",
+      "sheet": "kids/episodes/ep29-hare-tortoise/hi/sheet.jpg",
+      "seconds": 109,
+      "status": "uploaded",
+      "url": "https://youtu.be/i0sDelr6VgE",
+      "visibility": "public"
+    }
+  }
+}

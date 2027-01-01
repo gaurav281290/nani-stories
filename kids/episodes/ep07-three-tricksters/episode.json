@@ -1,0 +1,990 @@
+{
+  "slug": "ep07-three-tricksters",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Brahmin and the Three Tricksters",
+    "hi": "पंडित जी और तीन ठग"
+  },
+  "thumbTitle": {
+    "en": "Goat or Dog?",
+    "hi": "बकरी या कुत्ता?"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Arthur W. Ryder, 1925), the tale of the Brahman, the goat and the rogues; also in the Hitopadesa (Arnold 1861). Softened: the goat is a pet, she bleats, and the Pandit gets her back.",
+  "musicSeed": 71,
+  "thumbScene": "goat",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste, children! Today, hear the story of Bhola Pandit, a sweet goat, and three sly tricksters!",
+        "hi": "नमस्ते बच्चों! आज सुनो भोला पंडित, एक प्यारी बकरी, और तीन चालाक ठगों की कहानी!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "In a village lived Bhola Pandit. He was a very simple and kind man.",
+        "hi": "एक गाँव में भोला पंडित रहते थे। वे बहुत सीधे और भले थे।"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.2
+        },
+        {
+          "what": "flower",
+          "x": 0.78,
+          "y": 0.95,
+          "s": 1.2,
+          "color": "#fcc419"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "en": "One day he was given a goat. Her name was Chunmun. Chunmun said, Meh meh!",
+        "hi": "एक दिन उन्हें एक बकरी मिली। उसका नाम था चुनमुन। चुनमुन बोली, में में!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.3,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "happy"
+        },
+        {
+          "who": "goat",
+          "x": 0.64,
+          "y": 0.9,
+          "s": 1.8,
+          "action": "bleat",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.5,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "en": "Pandit ji lifted Chunmun onto his shoulders and set off for home.",
+        "hi": "पंडित जी ने चुनमुन को कंधे पर उठाया, और घर की ओर चल पड़े।"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.15,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "walk",
+          "goat": true,
+          "to": {
+            "x": 0.65,
+            "y": 0.92
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.88,
+          "y": 0.82,
+          "s": 0.85
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "Three tricksters were hiding on the way. Tricksters tell lies to take other people's things.",
+        "hi": "रास्ते में तीन ठग छुपे थे। ठग झूठ बोलकर दूसरों की चीज़ें ले लेते हैं।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "thug",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "sneak",
+          "kind": "a"
+        },
+        {
+          "who": "thug",
+          "x": 0.5,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "sneak",
+          "kind": "b"
+        },
+        {
+          "who": "thug",
+          "x": 0.75,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "sneak",
+          "kind": "c"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.25,
+          "y": 0.95,
+          "s": 1.9,
+          "top": true
+        },
+        {
+          "what": "bush",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 1.9,
+          "top": true
+        },
+        {
+          "what": "bush",
+          "x": 0.75,
+          "y": 0.95,
+          "s": 1.9,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The first one said, Wow, what a fine goat! Come, let's fool Pandit ji!",
+        "hi": "पहला ठग बोला, वाह, कितनी अच्छी बकरी! चलो, पंडित जी को बुद्धू बनाते हैं!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "thug",
+          "x": 0.24,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "laugh",
+          "kind": "b"
+        },
+        {
+          "who": "thug",
+          "x": 0.5,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "point",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "thug",
+          "x": 0.78,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "laugh",
+          "kind": "c",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "en": "The first trickster came and said, Oh Pandit ji! Why are you carrying a dog on your shoulders?",
+        "hi": "पहला ठग आया और बोला, अरे पंडित जी! आपने कंधे पर कुत्ता क्यों उठाया है?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.28,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "surprised",
+          "goat": true
+        },
+        {
+          "who": "thug",
+          "x": 0.74,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "point",
+          "kind": "a",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.56,
+          "y": 0.25,
+          "s": 1.1,
+          "kind": "dog",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Pandit ji said, A dog? Oh no, brother! This is my goat!",
+        "hi": "पंडित जी बोले, कुत्ता? अरे नहीं भाई! यह तो मेरी बकरी है!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.3,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "idle",
+          "goat": true,
+          "talk": true
+        },
+        {
+          "who": "thug",
+          "x": 0.76,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "laugh",
+          "kind": "a",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.56,
+          "y": 0.25,
+          "s": 1.1,
+          "kind": "goat",
+          "at": 0.4
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.4,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "en": "A little further on, the second trickster met him. Oh Pandit ji! A dog on your shoulders?",
+        "hi": "थोड़ी दूर पर दूसरा ठग मिला। अरे पंडित जी! आपके कंधे पर कुत्ता?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "surprised",
+          "goat": true
+        },
+        {
+          "who": "thug",
+          "x": 0.74,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "point",
+          "kind": "b",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.56,
+          "y": 0.25,
+          "s": 1.1,
+          "kind": "dog",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Pandit ji stopped and began to wonder. Is this a goat or a dog?",
+        "hi": "पंडित जी रुक गए और सोचने लगे। यह बकरी है या कुत्ता?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.4,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "think",
+          "goat": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.66,
+          "y": 0.28,
+          "s": 1.35,
+          "kind": "both",
+          "at": 0.3
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.5,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "en": "Then he met the third trickster. Ha ha ha! Pandit ji is walking around with a dog!",
+        "hi": "फिर तीसरा ठग मिला। हा हा हा! पंडित जी कुत्ता लेकर घूम रहे हैं!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "surprised",
+          "goat": true
+        },
+        {
+          "who": "thug",
+          "x": 0.74,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "laugh",
+          "kind": "c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.5,
+          "y": 0.22,
+          "s": 1.1,
+          "kind": "dog",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Pandit ji got worried. Three people have said it, so maybe it really is a dog!",
+        "hi": "पंडित जी घबरा गए। तीन लोगों ने कहा है, तो शायद यह सच में कुत्ता है!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.42,
+          "y": 0.92,
+          "s": 1.65,
+          "action": "surprised",
+          "goat": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.7,
+          "y": 0.28,
+          "s": 1.3,
+          "kind": "dog",
+          "at": 0.4
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.02,
+          1.1
+        ],
+        "x": 0.48,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "en": "He put Chunmun down, left her right there, and walked away.",
+        "hi": "उन्होंने चुनमुन को नीचे उतारा, और उसे वहीं छोड़कर चल दिए।"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.35,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "sad"
+        },
+        {
+          "who": "pandit",
+          "x": 0.62,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "walk",
+          "to": {
+            "x": 0.86,
+            "y": 0.92
+          }
+        }
+      ],
+      "props": [],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "en": "The three tricksters danced with joy. Ha ha ha! Now the goat is ours!",
+        "hi": "तीनों ठग खुशी से नाचने लगे। हा हा हा! अब बकरी हमारी है!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "thug",
+          "x": 0.16,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "thug",
+          "x": 0.36,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "laugh",
+          "kind": "b"
+        },
+        {
+          "who": "goat",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "sad"
+        },
+        {
+          "who": "thug",
+          "x": 0.84,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "c",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Just then, Chunmun called out loudly, Meh meh! Meh meh!",
+        "hi": "तभी चुनमुन ज़ोर से बोली, में में! में में!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.46,
+          "y": 0.9,
+          "s": 2.5,
+          "action": "bleat",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 4,
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "en": "Pandit ji stopped. Wait! A dog says bow wow. It's a goat that says meh meh!",
+        "hi": "पंडित जी रुक गए। अरे! कुत्ता तो भौं भौं बोलता है। में में तो बकरी बोलती है!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.38,
+          "y": 0.92,
+          "s": 1.65,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bulb",
+          "x": 0.52,
+          "y": 0.3,
+          "s": 1.1,
+          "at": 0.2
+        },
+        {
+          "what": "bubble",
+          "x": 0.74,
+          "y": 0.34,
+          "s": 1.3,
+          "kind": "goat",
+          "at": 0.55
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.5,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "en": "That is my Chunmun! Pandit ji came running back.",
+        "hi": "यह तो मेरी चुनमुन है! पंडित जी दौड़कर वापस आए।"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.22,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy"
+        },
+        {
+          "who": "pandit",
+          "x": 0.95,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "run",
+          "flip": true,
+          "talk": true,
+          "to": {
+            "x": 0.52,
+            "y": 0.92
+          }
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "en": "Pandit ji said, You all told a lie! This is a goat, and she is mine!",
+        "hi": "पंडित जी बोले, तुम सबने झूठ बोला! यह बकरी है, और यह मेरी है!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "pandit",
+          "x": 0.3,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "point",
+          "talk": true
+        },
+        {
+          "who": "thug",
+          "x": 0.56,
+          "y": 0.92,
+          "s": 1.2,
+          "action": "surprised",
+          "kind": "a",
+          "flip": true
+        },
+        {
+          "who": "thug",
+          "x": 0.74,
+          "y": 0.92,
+          "s": 1.2,
+          "action": "surprised",
+          "kind": "b",
+          "flip": true
+        },
+        {
+          "who": "thug",
+          "x": 0.92,
+          "y": 0.92,
+          "s": 1.2,
+          "action": "surprised",
+          "kind": "c",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "The tricksters were ashamed. They said, Sorry, Pandit ji! And they ran away from there.",
+        "hi": "ठग शरमा गए। वे बोले, माफ़ कर दो पंडित जी! और वहाँ से भाग गए।"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.13,
+          "y": 0.9,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "pandit",
+          "x": 0.34,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "thug",
+          "x": 0.62,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "sorry",
+          "kind": "a",
+          "flip": true,
+          "talk": true,
+          "vanishAt": 0.62
+        },
+        {
+          "who": "thug",
+          "x": 0.76,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "sorry",
+          "kind": "b",
+          "flip": true,
+          "talk": false,
+          "vanishAt": 0.62
+        },
+        {
+          "who": "thug",
+          "x": 0.9,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "sorry",
+          "kind": "c",
+          "flip": true,
+          "talk": false,
+          "vanishAt": 0.62
+        },
+        {
+          "who": "thug",
+          "x": 0.42,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "run",
+          "kind": "a",
+          "appearAt": 0.62,
+          "to": {
+            "x": 1.17,
+            "y": 0.92
+          }
+        },
+        {
+          "who": "thug",
+          "x": 0.56,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "run",
+          "kind": "b",
+          "appearAt": 0.62,
+          "to": {
+            "x": 1.31,
+            "y": 0.92
+          }
+        },
+        {
+          "who": "thug",
+          "x": 0.7,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "run",
+          "kind": "c",
+          "appearAt": 0.62,
+          "to": {
+            "x": 1.45,
+            "y": 0.92
+          }
+        }
+      ],
+      "props": [],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "en": "Pandit ji hugged Chunmun. From now on, I will trust my own eyes!",
+        "hi": "पंडित जी ने चुनमुन को गले लगाया। अब मैं अपनी आँखों पर भरोसा करूँगा!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.38,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "hug",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.56,
+          "y": 0.9,
+          "s": 1.75,
+          "action": "happy"
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.48,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "en": "So children, what did we learn? Repeating a lie does not make it true. Trust your own eyes!",
+        "hi": "तो बच्चों, हमने क्या सीखा? झूठ बार-बार बोलने से सच नहीं बनता। अपनी आँखों पर भरोसा करो!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "en": "Trust your own eyes!",
+        "hi": "अपनी आँखों पर भरोसा करो!"
+      }
+    },
+    {
+      "text": {
+        "en": "Bye-bye, children! See you again in Nani's stories.",
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep07-three-tricksters/hi/ep07-three-tricksters-hi.mp4",
+      "thumb": "kids/episodes/ep07-three-tricksters/hi/thumb.png",
+      "sheet": "kids/episodes/ep07-three-tricksters/hi/sheet.jpg",
+      "seconds": 131,
+      "status": "uploaded",
+      "url": "https://youtu.be/xHGX4_gWpT8",
+      "visibility": "public"
+    }
+  }
+}

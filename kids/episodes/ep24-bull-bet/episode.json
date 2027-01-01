@@ -1,0 +1,781 @@
+{
+  "slug": "ep24-bull-bet",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Bull and the Hundred Carts",
+    "hi": "नंदी बैल और सौ गाड़ियाँ"
+  },
+  "thumbTitle": {
+    "en": "The Bull and the Hundred Carts",
+    "hi": "नंदी बैल और सौ गाड़ियाँ"
+  },
+  "source": "Retold in our own words from the public-domain Nandivisala Jataka (Cowell 1895-1907), no. 28. Softened: no wager; the merchant promises a prize, and Ramu says sorry for his harsh words.",
+  "musicSeed": 241,
+  "thumbScene": "bullbet",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी नंदी बैल की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of Nandi the bull!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में रामू रहता था। उसके पास एक छोटा बछड़ा था।",
+        "en": "In a village lived Ramu. He had a little calf."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ramu",
+          "x": 0.3,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "happy"
+        },
+        {
+          "who": "nandi",
+          "x": 0.66,
+          "y": 0.93,
+          "s": 1.05,
+          "action": "happy",
+          "calf": true,
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "रामू उसे प्यार से नंदी बुलाता था। वह उसे हरी घास खिलाता था।",
+        "en": "Ramu lovingly called him Nandi. He fed him fresh green grass."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.36,
+          "y": 0.84,
+          "s": 1.25,
+          "action": "eat",
+          "calf": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.82,
+          "y": 0.94,
+          "s": 1.45,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grass",
+          "x": 0.55,
+          "y": 0.845,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नंदी बड़ा हो गया। वह बहुत ताकतवर बैल बन गया!",
+        "en": "Nandi grew up. He became a very strong bull!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.75,
+          "action": "proud"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.78,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नंदी ने सोचा, रामू मुझे कितना प्यार करता है! मैं उसकी मदद करूँगा।",
+        "en": "Nandi thought, How much Ramu loves me! I will help him."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.6,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.74,
+          "y": 0.35,
+          "s": 1.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नंदी बोला, रामू, मैं सौ गाड़ियाँ खींच सकता हूँ!",
+        "en": "Nandi said, Ramu, I can pull a hundred carts!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.34,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.78,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "रामू ने सेठ जी से कहा, मेरा नंदी सौ गाड़ियाँ खींचेगा!",
+        "en": "Ramu told the merchant, My Nandi will pull a hundred carts!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ramu",
+          "x": 0.32,
+          "y": 0.94,
+          "s": 1.55,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "seth",
+          "x": 0.7,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "सेठ जी हँसे। सौ गाड़ियाँ? खींच ले, तो सोने के सिक्के दूँगा!",
+        "en": "The merchant laughed. A hundred carts? If he pulls them, I will give gold coins!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "seth",
+          "x": 0.36,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "laugh",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "coinbag",
+          "x": 0.7,
+          "y": 0.84,
+          "s": 1.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सौ गाड़ियाँ एक लंबी कतार में बाँधी गईं।",
+        "en": "A hundred carts were tied together in one long line."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carttrain",
+          "x": 0.86,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "idle",
+          "rope": 0
+        }
+      ],
+      "props": [
+        {
+          "what": "hundredsign",
+          "x": 0.9,
+          "y": 0.72,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रामू घबरा गया। वह ज़ोर से चिल्लाया, चल, आलसी बैल!",
+        "en": "Ramu got nervous. He shouted loudly, Move, you lazy bull!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carttrain",
+          "x": 0.38,
+          "y": 0.92,
+          "s": 1.1,
+          "action": "idle",
+          "rope": 175
+        },
+        {
+          "who": "nandi",
+          "x": 0.56,
+          "y": 0.93,
+          "s": 1.25,
+          "action": "idle",
+          "yoke": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.88,
+          "y": 0.94,
+          "s": 1.4,
+          "action": "point",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "squabble",
+          "x": 0.72,
+          "y": 0.28,
+          "s": 1.1,
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नंदी को बहुत बुरा लगा। वह एक कदम भी नहीं चला।",
+        "en": "Nandi felt very hurt. He did not take even one step."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carttrain",
+          "x": 0.4,
+          "y": 0.92,
+          "s": 1.25,
+          "action": "idle",
+          "rope": 180
+        },
+        {
+          "who": "nandi",
+          "x": 0.62,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "refuse",
+          "yoke": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "सेठ जी हँसने लगे। रामू उदास होकर घर आ गया।",
+        "en": "The merchant began to laugh. Ramu went home sad."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "seth",
+          "x": 0.18,
+          "y": 0.94,
+          "s": 1.4,
+          "action": "laugh"
+        },
+        {
+          "who": "ramu",
+          "x": 0.5,
+          "y": 0.94,
+          "s": 1.45,
+          "action": "sorry",
+          "to": {
+            "x": 0.74,
+            "y": 0.94
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "नंदी ने पूछा, रामू, क्या मैं कभी आलसी था?",
+        "en": "Nandi asked, Ramu, was I ever lazy?"
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "sad",
+          "talk": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.8,
+          "y": 0.94,
+          "s": 1.45,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "रामू बोला, नहीं नंदी। मुझे माफ़ कर दो।",
+        "en": "Ramu said, No, Nandi. Please forgive me."
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "ramu",
+          "x": 0.72,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "sorry",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "nandi",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "idle"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "नंदी बोला, प्यार से बोलो, तो मैं ज़रूर चलूँगा!",
+        "en": "Nandi said, Speak to me with love, and I will surely go!"
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.34,
+          "y": 0.93,
+          "s": 1.55,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.8,
+          "y": 0.94,
+          "s": 1.45,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.6,
+          "y": 0.32,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अगले दिन रामू ने नंदी को फूलों की माला पहनाई।",
+        "en": "The next day Ramu put a garland of flowers on Nandi."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.6,
+          "action": "happy",
+          "garland": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.78,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "reach",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "रामू ने प्यार से कहा, चलो मेरे प्यारे नंदी! शाबाश!",
+        "en": "Ramu said with love, Come on, my dear Nandi! Well done!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carttrain",
+          "x": 0.38,
+          "y": 0.92,
+          "s": 1.1,
+          "action": "idle",
+          "rope": 175
+        },
+        {
+          "who": "nandi",
+          "x": 0.56,
+          "y": 0.93,
+          "s": 1.25,
+          "action": "proud",
+          "yoke": true,
+          "garland": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.88,
+          "y": 0.94,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.73,
+          "y": 0.3,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नंदी ने पूरा ज़ोर लगाया। पहिए धीरे धीरे घूमने लगे!",
+        "en": "Nandi pulled with all his strength. Slowly, slowly the wheels began to turn!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carttrain",
+          "x": 0.36,
+          "y": 0.92,
+          "s": 1.25,
+          "action": "roll",
+          "rope": 180,
+          "to": {
+            "x": 0.42,
+            "y": 0.92
+          }
+        },
+        {
+          "who": "nandi",
+          "x": 0.58,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "pull",
+          "yoke": true,
+          "garland": true,
+          "to": {
+            "x": 0.64,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक, दो, तीन, और सौ गाड़ियाँ चल पड़ीं! वाह!",
+        "en": "One, two, three, and a hundred carts began to move! Wow!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carttrain",
+          "x": 0.44,
+          "y": 0.92,
+          "s": 1.2,
+          "action": "roll",
+          "rope": 180,
+          "to": {
+            "x": 0.59,
+            "y": 0.92
+          }
+        },
+        {
+          "who": "nandi",
+          "x": 0.65,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "walk",
+          "yoke": true,
+          "garland": true,
+          "to": {
+            "x": 0.8,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "hundredsign",
+          "x": 0.42,
+          "y": 0.7,
+          "s": 0.7
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सेठ जी हैरान रह गए! उन्होंने सोने के सिक्के दे दिए।",
+        "en": "The merchant was amazed! He gave the gold coins."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "seth",
+          "x": 0.2,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "surprised"
+        },
+        {
+          "who": "ramu",
+          "x": 0.64,
+          "y": 0.94,
+          "s": 1.45,
+          "action": "happy"
+        },
+        {
+          "who": "nandi",
+          "x": 0.86,
+          "y": 0.93,
+          "s": 1.05,
+          "action": "happy",
+          "garland": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "coinbag",
+          "x": 0.41,
+          "y": 0.84,
+          "s": 1.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? मीठे बोल में बड़ी ताकत होती है।",
+        "en": "So children, what did we learn? There is great power in sweet words."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "nandi",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy",
+          "garland": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "हमेशा प्यार से बोलो!",
+        "en": "Always speak with love!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज सबसे मीठे बोल बोलना।",
+        "en": "Bye-bye, children! Speak sweet words to everyone today."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "ramu",
+          "x": 0.48,
+          "y": 0.94,
+          "s": 1.25,
+          "action": "happy"
+        },
+        {
+          "who": "nandi",
+          "x": 0.77,
+          "y": 0.93,
+          "s": 1.25,
+          "action": "happy",
+          "garland": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep24-bull-bet/hi/ep24-bull-bet-hi.mp4",
+      "thumb": "kids/episodes/ep24-bull-bet/hi/thumb.png",
+      "sheet": "kids/episodes/ep24-bull-bet/hi/sheet.jpg",
+      "seconds": 108,
+      "status": "uploaded",
+      "url": "https://youtu.be/QYXNnSfmpxw",
+      "visibility": "public"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "lion-gnat",
+  "title": {"hi": "शेर और मच्छर", "en": "The Lion and the Gnat"},
+  "emoji": "🦁",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Gnat and the Lion (public domain). Gentle version: instead of a spider web, the boastful gnat gets tangled in a thorny bush and the lion kindly frees him; both learn not to be proud.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, बड़े से शेर और छोटे से मच्छर की कहानी।", "en": "Namaste, children! Today Nani will tell the story of a big lion and a tiny gnat."},
+  "scenes": [
+    {"hi": "एक जंगल में, शेरा शेर रहता था। वह ज़ोर से दहाड़ता: दहाड़! मैं सबसे बड़ा!", "en": "In a forest lived Shera the lion. He roared loudly: Roar! I am the biggest!", "bg": "forest", "a": [["lion", "roar"]]},
+    {"hi": "सब जानवर डर कर छुप जाते। शेरा को अपने ऊपर बहुत घमंड था।", "en": "All the animals hid away. Shera was very proud of himself.", "bg": "forest", "a": [["lion", "roar"], ["hare", "scared"], ["monkey", "scared"]]},
+    {"hi": "एक दिन, एक छोटा सा मच्छर आया। उसका नाम था भिनभिन। भिन भिन भिन!", "en": "One day a tiny gnat came along. His name was Bhinbhin. Buzz buzz buzz!", "bg": "forest", "a": [["fly", "sing"]]},
+    {"hi": "भिनभिन बोला: शेरा भैया, मैं तुमसे बिल्कुल नहीं डरता!", "en": "Bhinbhin said: Brother Shera, I am not scared of you at all!", "bg": "forest", "a": [["fly", "happy"], ["lion", "idle"]]},
+    {"hi": "शेरा गुस्से से बोला: तुम इतने छोटे हो! भागो यहाँ से!", "en": "Shera said angrily: You are so small! Go away from here!", "bg": "forest", "a": [["lion", "angry"], ["fly", "idle"]], "zoom": true},
+    {"hi": "भिनभिन उड़ कर, शेरा की नाक पर बैठ गया। भिन भिन! गुदगुदी, गुदगुदी!", "en": "Bhinbhin flew and sat on Shera's nose. Buzz buzz! Tickle, tickle!", "bg": "forest", "a": [["fly", "sing"], ["lion", "yawn"]]},
+    {"hi": "शेरा ने पंजा हिलाया, इधर, उधर! पर भिनभिन फुर्र से उड़ गया।", "en": "Shera waved his paw, this way, that way! But Bhinbhin flew off, whoosh!", "bg": "forest", "a": [["lion", "angry"], ["fly", "sing"]]},
+    {"hi": "भिनभिन कभी कान पर, कभी पूँछ पर! शेरा थक गया और बोला: अच्छा बाबा, तुम जीते!", "en": "Bhinbhin buzzed on his ear, then on his tail! Shera got tired and said: All right, you win!", "bg": "forest", "a": [["lion", "sad"], ["fly", "happy"]], "zoom": true},
+    {"hi": "भिनभिन बहुत इतराया। वह गाता हुआ उड़ा: मैंने शेर को हरा दिया! भिन भिन!", "en": "Bhinbhin felt very proud. He flew away singing: I beat the lion! Buzz buzz!", "bg": "forest", "a": [["fly", "sing"]]},
+    {"hi": "पर उसने आगे नहीं देखा। सामने काँटों वाली झाड़ी थी। भिनभिन उसमें उलझ गया!", "en": "But he did not look ahead. There was a thorny bush in front. Bhinbhin got tangled in it!", "bg": "forest", "a": [["fly", "idle"]], "p": [["sapling", "bush"]], "zoom": true},
+    {"hi": "भिनभिन बोला: बचाओ! बचाओ! मेरे पंख फँस गए!", "en": "Bhinbhin said: Help! Help! My wings are stuck!", "bg": "forest", "a": [["fly", "idle"]], "p": [["sapling", "bush"]]},
+    {"hi": "शेरा ने आवाज़ सुनी। वह धीरे धीरे झाड़ी के पास आया।", "en": "Shera heard the voice. He came slowly to the bush.", "bg": "forest", "a": [["lion", "walk"], ["fly", "idle"]], "p": [["sapling", "bush"]]},
+    {"hi": "शेरा ने प्यार से, एक एक काँटा हटाया। धीरे, धीरे... और भिनभिन आज़ाद!", "en": "Shera gently moved the thorns one by one. Slowly, slowly... and Bhinbhin was free!", "bg": "forest", "a": [["lion", "look"], ["fly", "happy"]], "p": [["sapling", "bush"]]},
+    {"hi": "भिनभिन बोला: धन्यवाद शेरा भैया! मुझे घमंड नहीं करना चाहिए था।", "en": "Bhinbhin said: Thank you, Brother Shera! I should not have been so proud.", "bg": "forest", "a": [["fly", "happy"], ["liongape", "happy"]]},
+    {"hi": "शेरा बोला: मुझे भी नहीं! छोटे हों या बड़े, सब अच्छे हैं। और दोनों दोस्त बन गए।", "en": "Shera said: Nor should I! Small or big, everyone is good. And the two became friends.", "bg": "forest", "a": [["liongape", "happy"], ["fly", "sing"]], "p": ["hearts"]}
+  ],
+  "moral": {"hi": "घमंड मत करो। छोटे हों या बड़े, सबसे प्यार से रहो।", "en": "Don't be proud. Small or big, be kind to everyone."},
+  "card": {"hi": "घमंड मत करो!", "en": "Don't be proud!"},
+  "describe": "शेरा शेर को अपने ऊपर बहुत घमंड है, और छोटा भिनभिन मच्छर उसे खूब सताता है। फिर भिनभिन झाड़ी में फँस जाता है, तो कौन बचाता है? देखो नानी की कहानी में।",
+  "tags": ["शेर और मच्छर", "lion and gnat story hindi", "sher aur machchhar", "aesop fables in hindi", "pride moral story for kids"],
+  "thumb": 13,
+  "short": {"host": "fly", "name": {"hi": "भिनभिन मच्छर", "en": "Bhinbhin the gnat"}, "bg": "garden", "count": "grapevine", "upto": 4,
+            "sound": "भिन भिन!", "end": {"hi": "भिनभिन ने शेर को कैसे सताया? पूरी कहानी नानी के साथ देखो!", "en": "How did Bhinbhin tease the lion? Watch the full story with Nani!"}}
+}

@@ -1,0 +1,32 @@
+{
+  "name": "dog-manger",
+  "title": {"hi": "कुत्ता और गाय", "en": "The Dog in the Hay"},
+  "emoji": "🐕",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Dog in the Manger (public domain). Gentle version: the cow kindly brings the dog his lost bone, and the dog learns to share the hay.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, भूरू कुत्ते और धौली गाय की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Bhuru the dog and Dhauli the cow."},
+  "scenes": [
+    {"hi": "एक गाँव में, भूरू नाम का एक कुत्ता रहता था। वह गौशाला के पास घूमता था।", "en": "In a village lived a dog named Bhuru. He liked to wander near the cowshed.", "bg": "village", "a": [["dog", "walk"]]},
+    {"hi": "गौशाला में, नरम नरम सूखी घास रखी थी। भूरू उस पर लेट गया। आह, कितनी नरम!", "en": "In the cowshed there was soft, dry hay. Bhuru lay down on it. Ah, so soft!", "bg": "village", "a": [["dog", "happy"]], "p": ["grass"]},
+    {"hi": "दोपहर को धौली गाय आई। वह बहुत भूखी थी। म्बाँ म्बाँ!", "en": "At noon Dhauli the cow came. She was very hungry. Moo moo!", "bg": "village", "mood": "hot", "a": [["cow", "moo"]]},
+    {"hi": "धौली बोली: भूरू भैया, थोड़ा हटो ना। मुझे घास खानी है।", "en": "Dhauli said: Brother Bhuru, please move a little. I want to eat the hay.", "bg": "village", "mood": "hot", "a": [["cow", "moo"], ["dog", "idle"]], "p": ["grass"]},
+    {"hi": "भूरू बोला: भौं भौं! नहीं! यह मेरी घास है!", "en": "Bhuru said: Woof woof! No! This is my hay!", "bg": "village", "mood": "hot", "a": [["dog", "idle"], ["cow", "sad"]], "p": ["grass"], "zoom": true},
+    {"hi": "धौली बोली: पर भूरू, तुम तो घास खाते ही नहीं हो!", "en": "Dhauli said: But Bhuru, you don't even eat hay!", "bg": "village", "mood": "hot", "a": [["cow", "sad"], ["dog", "idle"]]},
+    {"hi": "भूरू बोला: मैं नहीं खाता, पर तुम्हें भी नहीं खाने दूँगा! भौं भौं!", "en": "Bhuru said: I don't eat it, but I won't let you eat it either! Woof woof!", "bg": "village", "mood": "hot", "a": [["dog", "idle"]], "p": ["grass"]},
+    {"hi": "धौली उदास होकर चली गई। उसका पेट खाली था। म्बाँ...", "en": "Dhauli went away sadly. Her tummy was empty. Moo...", "bg": "village", "mood": "hot", "a": [["cow", "sad"]]},
+    {"hi": "शाम को भूरू को भूख लगी। मेरी हड्डी कहाँ गई? इधर देखा, उधर देखा।", "en": "In the evening Bhuru got hungry. Where did my bone go? He looked here, he looked there.", "bg": "field", "mood": "evening", "a": [["dog", "sad"]]},
+    {"hi": "तभी धौली आई। उसने खेत में, भूरू की हड्डी ढूँढ ली थी।", "en": "Just then Dhauli came. She had found Bhuru's bone in the field.", "bg": "field", "mood": "evening", "a": [["cow", "walk"], ["dog", "sad"]], "p": ["bone"]},
+    {"hi": "धौली बोली: लो भूरू, यह तुम्हारी हड्डी है। मैं तो हड्डी खाती ही नहीं।", "en": "Dhauli said: Here, Bhuru, this is your bone. I don't even eat bones.", "bg": "field", "mood": "evening", "a": [["cow", "happy"], ["dog", "happy"]], "p": ["bone"], "zoom": true},
+    {"hi": "भूरू को शर्म आई। उसने सोचा: धौली ने मेरी मदद की, और मैंने उसकी घास रोक ली!", "en": "Bhuru felt ashamed. He thought: Dhauli helped me, and I kept her hay from her!", "bg": "field", "mood": "evening", "a": [["dog", "sad"]], "zoom": true},
+    {"hi": "भूरू घास से उतर गया। बोला: आओ धौली दीदी, जितनी चाहो, उतनी घास खाओ!", "en": "Bhuru got off the hay. He said: Come, Sister Dhauli, eat as much hay as you like!", "bg": "village", "mood": "evening", "a": [["dog", "happy"], ["cow", "happy"]], "p": ["grass"]},
+    {"hi": "धौली ने पेट भर घास खाई। कुर कुर! और भूरू ने अपनी हड्डी खाई।", "en": "Dhauli ate her fill of hay. Munch munch! And Bhuru ate his bone.", "bg": "village", "mood": "evening", "a": [["cow", "eat"], ["dog", "happy"]], "p": ["grass"]},
+    {"hi": "उस दिन से दोनों, पक्के दोस्त बन गए। भौं भौं! म्बाँ म्बाँ!", "en": "From that day the two became best friends. Woof woof! Moo moo!", "bg": "village", "mood": "evening", "a": [["dog", "happy"], ["cow", "happy"]], "p": ["hearts"]}
+  ],
+  "moral": {"hi": "जो चीज़ तुम्हारे काम की नहीं, उसे दूसरों से मत रोको। मिलकर बाँटो।", "en": "Don't keep from others what you don't need yourself. Share."},
+  "card": {"hi": "मिलकर बाँटो!", "en": "Share with others!"},
+  "describe": "भूरू कुत्ता घास नहीं खाता, फिर भी धौली गाय को घास नहीं खाने देता। फिर धौली उसकी खोई हड्डी ले आती है! देखो नानी की कहानी में।",
+  "tags": ["कुत्ता और गाय", "dog in the manger story hindi", "kutta aur gaay", "sharing story for kids", "aesop fables in hindi"],
+  "thumb": 10,
+  "short": {"host": "dog", "name": {"hi": "भूरू कुत्ता", "en": "Bhuru the dog"}, "bg": "village", "count": "bonebowl", "upto": 4,
+            "sound": "भौं भौं!", "end": {"hi": "भूरू ने धौली को घास क्यों नहीं खाने दी? पूरी कहानी नानी के साथ देखो!", "en": "Why didn't Bhuru let Dhauli eat the hay? Watch the full story with Nani!"}}
+}

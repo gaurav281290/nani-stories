@@ -1,0 +1,248 @@
+{
+  "slug": "short25-thakthak-thankyou",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Say thank you!",
+    "hi": "धन्यवाद बोलो!"
+  },
+  "thumbTitle": {
+    "en": "Say thank you!",
+    "hi": "धन्यवाद बोलो!"
+  },
+  "source": "Original thank-you game Short based on our retelling of the public-domain Javasakuna Jataka (Cowell 1895-1907).",
+  "musicSeed": 253,
+  "thumbScene": "thankyou",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ ठकठक। चलो खेलें, धन्यवाद वाला खेल!",
+        "en": "Namaste! I am Thakthak. Let's play the thank-you game!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "woodpecker",
+          "x": 0.46,
+          "y": 0.86,
+          "s": 2.4,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "नानी ने मीठा आम दिया। क्या बोलोगे? धन्यवाद, नानी!",
+        "en": "Nani gave a sweet mango. What will you say? Thank you, Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.26,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mango",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.2
+        },
+        {
+          "what": "thanksbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "गोलू ने गाजर दी। क्या बोलोगे? धन्यवाद, गोलू!",
+        "en": "Golu gave a carrot. What will you say? Thank you, Golu!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.26,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "tortoise",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "carrot",
+          "x": 0.48,
+          "y": 0.84,
+          "s": 2.0
+        },
+        {
+          "what": "thanksbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "रामू ने हरी घास दी। क्या बोलोगे? धन्यवाद, रामू!",
+        "en": "Ramu gave fresh green grass. What will you say? Thank you, Ramu!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ramu",
+          "x": 0.22,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "nandi",
+          "x": 0.7,
+          "y": 0.87,
+          "s": 1.05,
+          "action": "eat",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grass",
+          "x": 0.48,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "thanksbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ठकठक ने हड्डी निकाली। क्या बोलोगे? धन्यवाद, ठकठक!",
+        "en": "Thakthak took out the bone. What will you say? Thank you, Thakthak!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.76,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bone",
+          "x": 0.55,
+          "y": 0.84,
+          "s": 0.9
+        },
+        {
+          "what": "thanksbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ठकठक और शेरू की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of Thakthak and Sheru with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.25,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.75,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short25-thakthak-thankyou/hi/short25-thakthak-thankyou-hi.mp4",
+      "thumb": "kids/episodes/short25-thakthak-thankyou/hi/thumb.png",
+      "sheet": "kids/episodes/short25-thakthak-thankyou/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/pmCaIdFGwpc",
+      "visibility": "public"
+    }
+  }
+}

@@ -1,0 +1,811 @@
+{
+  "slug": "ep23-elephant-dog",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Elephant and the Dog",
+    "hi": "हाथी और कुत्ता"
+  },
+  "thumbTitle": {
+    "en": "The Elephant and the Dog",
+    "hi": "हाथी और कुत्ता"
+  },
+  "source": "Retold in our own words from the public-domain Abhinha Jataka (Cowell 1895-1907). Softened: the farmer means no harm and lets Moti go as soon as he hears about his friend.",
+  "musicSeed": 231,
+  "thumbScene": "elephantdog",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी हाथी और कुत्ते की दोस्ती!",
+        "en": "Namaste, children! Today Nani will tell of the friendship of an elephant and a dog!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक राजा के पास एक बड़ा हाथी था। उसका नाम था मंगल।",
+        "en": "A king had a big elephant. His name was Mangal."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy",
+          "royal": true
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.82,
+          "y": 0.74,
+          "s": 0.7
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगल रोज़ बहुत सारा चावल खाता था। यम यम!",
+        "en": "Every day Mangal ate lots and lots of rice. Yum, yum!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.33,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "feed",
+          "royal": true
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.36,
+          "y": 0.8,
+          "s": 1.15
+        },
+        {
+          "what": "ricetub",
+          "x": 0.66,
+          "y": 0.92,
+          "s": 1.25
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन वहाँ एक छोटा कुत्ता आया। उसका नाम था मोती।",
+        "en": "One day a little dog came there. His name was Moti."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.95,
+          "y": 0.93,
+          "s": 1.7,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.52,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.3,
+          "y": 0.8,
+          "s": 1.15
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.78,
+          "s": 0.9
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मोती बहुत भूखा था। वह ज़मीन पर गिरा चावल खाने लगा।",
+        "en": "Moti was very hungry. He began to eat the rice that had fallen on the ground."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.3,
+          "y": 0.84,
+          "s": 1.75,
+          "action": "eat"
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.45,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "ricetub",
+          "x": 0.66,
+          "y": 0.84,
+          "s": 1.35,
+          "kind": "spill"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगल ने प्यार से कहा, आओ मोती, मेरे साथ खाओ!",
+        "en": "Mangal said kindly, Come, Moti, eat with me!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.27,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "idle",
+          "royal": true,
+          "talk": true
+        },
+        {
+          "who": "moti",
+          "x": 0.82,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.32,
+          "y": 0.8,
+          "s": 1.15
+        },
+        {
+          "what": "ricetub",
+          "x": 0.58,
+          "y": 0.85,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उस दिन से दोनों पक्के दोस्त बन गए।",
+        "en": "From that day the two became best friends."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.33,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "happy",
+          "royal": true
+        },
+        {
+          "who": "moti",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.8,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.63,
+          "y": 0.36,
+          "s": 1.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगल मोती को अपनी सूँड़ पर झूला झुलाता। झूम झूम!",
+        "en": "Mangal gave Moti rides on his trunk like a swing. Swish, swish!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "swing",
+          "royal": true,
+          "rider": "moti"
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.85,
+          "y": 0.35,
+          "s": 1
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "रात को दोनों साथ साथ सोते थे।",
+        "en": "At night they slept side by side."
+      },
+      "bg": "field",
+      "mood": "night",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "nap",
+          "royal": true
+        },
+        {
+          "who": "moti",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 1.7,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.4,
+          "y": 0.8,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन एक किसान आया। उसे मोती बहुत अच्छा लगा।",
+        "en": "One day a farmer came. He liked Moti very much."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.3,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "happy"
+        },
+        {
+          "who": "moti",
+          "x": 0.64,
+          "y": 0.92,
+          "s": 1.8,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.86,
+          "y": 0.74,
+          "s": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "किसान मोती को अपने गाँव ले गया। मोती उदास था।",
+        "en": "The farmer took Moti to his village. Moti was sad."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.12,
+          "y": 0.93,
+          "s": 1.6,
+          "action": "led",
+          "to": {
+            "x": 0.36,
+            "y": 0.93
+          }
+        },
+        {
+          "who": "farmer",
+          "x": 0.34,
+          "y": 0.94,
+          "s": 1.45,
+          "action": "walk",
+          "to": {
+            "x": 0.58,
+            "y": 0.94
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "मंगल ने इधर देखा, उधर देखा। मोती कहाँ है?",
+        "en": "Mangal looked here, Mangal looked there. Where is Moti?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.36,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "think",
+          "royal": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.38,
+          "y": 0.8,
+          "s": 1.15
+        },
+        {
+          "what": "bubble",
+          "x": 0.76,
+          "y": 0.3,
+          "s": 1.2,
+          "kind": "dog",
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंगल ने खाना नहीं खाया। वह बहुत उदास हो गया।",
+        "en": "Mangal did not eat his food. He became very sad."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.34,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "sad",
+          "royal": true
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.38,
+          "y": 0.8,
+          "s": 1.15
+        },
+        {
+          "what": "ricetub",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.25
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा बोले, अरे! मेरे हाथी को क्या हुआ?",
+        "en": "The king said, Oh! What has happened to my elephant?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.24,
+          "y": 0.95,
+          "s": 1.5,
+          "action": "think",
+          "talk": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.7,
+          "y": 0.92,
+          "s": 1.25,
+          "action": "sad",
+          "royal": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.72,
+          "y": 0.8,
+          "s": 1.05
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मंत्री बोले, मंगल बीमार नहीं है। उसे अपने दोस्त की याद आती है।",
+        "en": "The minister said, Mangal is not ill. He misses his friend."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mantri",
+          "x": 0.3,
+          "y": 0.95,
+          "s": 1.55,
+          "action": "point",
+          "talk": true
+        },
+        {
+          "who": "raja",
+          "x": 0.12,
+          "y": 0.95,
+          "s": 1.4,
+          "action": "surprised"
+        },
+        {
+          "who": "elephant",
+          "x": 0.76,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "sad",
+          "royal": true,
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "राजा बोले, जल्दी जाओ! मोती को ढूँढो!",
+        "en": "The king said, Go quickly! Find Moti!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.32,
+          "y": 0.95,
+          "s": 1.55,
+          "action": "point",
+          "talk": true
+        },
+        {
+          "who": "guard",
+          "x": 0.6,
+          "y": 0.94,
+          "s": 1.35,
+          "action": "run",
+          "to": {
+            "x": 0.86,
+            "y": 0.94
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.16,
+          "y": 0.72,
+          "s": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "किसान ने सुना, तो बोला, जाओ मोती, अपने दोस्त के पास!",
+        "en": "When the farmer heard, he said, Go, Moti, go to your friend!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.28,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "point",
+          "talk": true
+        },
+        {
+          "who": "moti",
+          "x": 0.64,
+          "y": 0.92,
+          "s": 1.75,
+          "action": "happy"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "मोती दौड़ा, और तेज़ दौड़ा, और मंगल के पास पहुँच गया!",
+        "en": "Moti ran, and ran even faster, and reached Mangal!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.05,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "run",
+          "to": {
+            "x": 0.46,
+            "y": 0.94
+          }
+        },
+        {
+          "who": "elephant",
+          "x": 0.8,
+          "y": 0.91,
+          "s": 1.2,
+          "action": "happy",
+          "royal": true,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मंगल ने मोती को सूँड़ में उठा लिया। दोनों खूब हँसे!",
+        "en": "Mangal lifted Moti up in his trunk. They both laughed and laughed!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.38,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "swing",
+          "royal": true,
+          "rider": "moti",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.82,
+          "y": 0.35,
+          "s": 1.3
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मंगल ने पहले मोती को चावल खिलाया, फिर खुद खाया।",
+        "en": "Mangal fed Moti first, and only then ate himself."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "happy",
+          "royal": true
+        },
+        {
+          "who": "moti",
+          "x": 0.84,
+          "y": 0.93,
+          "s": 1.6,
+          "action": "eat",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "stable",
+          "x": 0.32,
+          "y": 0.8,
+          "s": 1.15
+        },
+        {
+          "what": "ricetub",
+          "x": 0.61,
+          "y": 0.93,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? सच्चे दोस्त हमेशा साथ रहते हैं।",
+        "en": "So children, what did we learn? True friends always stay together."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.32,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "moti",
+          "x": 0.7,
+          "y": 0.92,
+          "s": 1.75,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "सच्चा दोस्त सबसे बड़ा खज़ाना है!",
+        "en": "A true friend is the greatest treasure!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! अपने दोस्त को आज गले लगाना।",
+        "en": "Bye-bye, children! Give your friend a hug today."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.24,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "moti",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "happy"
+        },
+        {
+          "who": "elephant",
+          "x": 0.76,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "happy",
+          "royal": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep23-elephant-dog/hi/ep23-elephant-dog-hi.mp4",
+      "thumb": "kids/episodes/ep23-elephant-dog/hi/thumb.png",
+      "sheet": "kids/episodes/ep23-elephant-dog/hi/sheet.jpg",
+      "seconds": 107,
+      "status": "uploaded",
+      "url": "https://youtu.be/567JuaAt0z4",
+      "visibility": "public"
+    }
+  }
+}

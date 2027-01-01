@@ -1,0 +1,867 @@
+{
+ "slug": "ep35-wind-sun",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "The Wind and the Sun",
+  "hi": "हवा और सूरज"
+ },
+ "thumbTitle": {
+  "en": "The Wind and the Sun",
+  "hi": "हवा और सूरज"
+ },
+ "source": "Retold in our own words from the ancient (public-domain) Aesop fable The North Wind and the Sun (e.g. Townsend 1867 translation). Softened: the wind and the sun stay friends, and the wind learns to blow a gentle breeze.",
+ "musicSeed": 351,
+ "thumbScene": "windsun",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, हवा और सूरज की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of the Wind and the Sun."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "आसमान में रहते थे, सूरज दादा, और पवन भैया। पवन भैया मतलब, हवा।",
+    "en": "In the sky lived Grandpa Sun and Brother Pawan. Brother Pawan means the wind."
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.7,
+     "y": 0.42,
+     "s": 0.85,
+     "action": "happy"
+    },
+    {
+     "who": "pawan",
+     "x": 0.3,
+     "y": 0.45,
+     "s": 0.9,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "एक दिन पवन बोला, मैं सबसे ताकतवर हूँ! मैं ज़ोर से चलूँ, तो पेड़ भी हिल जाते हैं!",
+    "en": "One day Pawan said, I am the strongest! When I blow hard, even the trees shake!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.72,
+     "y": 0.42,
+     "s": 0.8,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.3,
+     "y": 0.45,
+     "s": 1,
+     "action": "proud",
+     "talk": true
+    }
+   ],
+   "props": [],
+   "cam": {
+    "zoom": [
+     1,
+     1.06
+    ],
+    "x": 0.35,
+    "y": 0.45
+   }
+  },
+  {
+   "text": {
+    "hi": "सूरज दादा मुस्कुराए। अच्छा? चलो देखते हैं, कौन ज़्यादा ताकतवर है।",
+    "en": "Grandpa Sun smiled. Is that so? Let's see who is stronger."
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.7,
+     "y": 0.42,
+     "s": 0.9,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "pawan",
+     "x": 0.28,
+     "y": 0.45,
+     "s": 0.9,
+     "action": "idle"
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "तभी नीचे सड़क पर, एक मुसाफ़िर जा रहा था। उसने लाल शॉल ओढ़ी थी।",
+    "en": "Just then, a traveller was walking on the road below. He was wearing a red shawl."
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "musafir",
+     "x": 0.25,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "walk",
+     "kind": "wrap",
+     "to": {
+      "x": 0.55,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "सूरज दादा बोले, जो इस मुसाफ़िर की शॉल उतरवा दे, वही जीतेगा।",
+    "en": "Grandpa Sun said, whoever can get the traveller's shawl off, wins."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.6,
+     "action": "idle"
+    },
+    {
+     "who": "musafir",
+     "x": 0.5,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "walk",
+     "kind": "wrap",
+     "to": {
+      "x": 0.58,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पवन बोला, यह तो आसान है! पहले मैं!",
+    "en": "Pawan said, that is easy! Me first!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.7,
+     "action": "laugh",
+     "talk": true
+    },
+    {
+     "who": "musafir",
+     "x": 0.58,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle",
+     "kind": "wrap"
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पवन ने फूँक मारी, फ़ूँ, फ़ूँ! ठंडी हवा चली, सर्र, सर्र!",
+    "en": "Pawan blew, whoo, whoo! A cold wind blew, swish, swish!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.7,
+     "action": "blow"
+    },
+    {
+     "who": "musafir",
+     "x": 0.56,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "walk",
+     "kind": "flap",
+     "to": {
+      "x": 0.6,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "मुसाफ़िर की शॉल उड़ने लगी। पर उसने, शॉल को पकड़ लिया।",
+    "en": "The traveller's shawl began to fly. But he held on to it."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.7,
+     "action": "blow"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle",
+     "kind": "flap",
+     "vanishAt": 0.5
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "sorry",
+     "kind": "tight",
+     "appearAt": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पवन ने और ज़ोर से फूँका, फ़ूँ ऊँ ऊँ! पत्ते उड़े, पेड़ हिले!",
+    "en": "Pawan blew even harder, whoooo! Leaves flew, trees shook!"
+   },
+   "bg": "field",
+   "mood": "cold",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.75,
+     "action": "huff"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "sorry",
+     "kind": "tight"
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1,
+     "shake": true
+    },
+    {
+     "what": "coldwind",
+     "x": 0.55,
+     "y": 0.45,
+     "s": 1.2
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पर मुसाफ़िर ने, शॉल को और कसकर लपेट लिया। ब्रर्र, कितनी ठंड है!",
+    "en": "But the traveller wrapped the shawl even tighter. Brrr, it is so cold!"
+   },
+   "bg": "field",
+   "mood": "cold",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.7,
+     "action": "blow"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.25,
+     "action": "sorry",
+     "kind": "tight",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.1
+    ],
+    "x": 0.6,
+    "y": 0.65
+   }
+  },
+  {
+   "text": {
+    "hi": "पवन थक गया। हाँफ, हाँफ! मुझसे नहीं हुआ।",
+    "en": "Pawan got tired. Huff, puff! I could not do it."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.7,
+     "action": "tired",
+     "talk": true
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "sorry",
+     "kind": "tight"
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "अब सूरज दादा की बारी। उन्होंने धीरे से, प्यार से, गरम धूप फैलाई।",
+    "en": "Now it was Grandpa Sun's turn. Gently, lovingly, he spread his warm sunshine."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.6,
+     "action": "shine"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.55,
+     "action": "sad"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle",
+     "kind": "wrap"
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "मुसाफ़िर बोला, आहा! कितनी अच्छी धूप है।",
+    "en": "The traveller said, aha! What lovely sunshine."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.6,
+     "action": "happy"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle",
+     "kind": "wrap",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "धूप और गरम हुई। मुसाफ़िर को पसीना आने लगा। उफ़, गर्मी!",
+    "en": "The sunshine got warmer. The traveller began to sweat. Phew, it's hot!"
+   },
+   "bg": "field",
+   "mood": "hot",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.65,
+     "action": "shine"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle",
+     "kind": "hot",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "मुसाफ़िर ने अपनी शॉल उतार दी, और पेड़ की छाँव में, आराम करने लगा।",
+    "en": "The traveller took off his shawl and rested in the shade of a tree."
+   },
+   "bg": "field",
+   "mood": "hot",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.82,
+     "y": 0.2,
+     "s": 0.6,
+     "action": "happy"
+    },
+    {
+     "who": "pawan",
+     "x": 0.2,
+     "y": 0.22,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "idle",
+     "kind": "hot",
+     "vanishAt": 0.4
+    },
+    {
+     "who": "musafir",
+     "x": 0.6,
+     "y": 0.95,
+     "s": 1.15,
+     "action": "happy",
+     "kind": "off",
+     "appearAt": 0.4,
+     "to": {
+      "x": 0.84,
+      "y": 0.95
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.88,
+     "y": 0.97,
+     "s": 1.1
+    },
+    {
+     "what": "shawl",
+     "x": 0.72,
+     "y": 0.96,
+     "s": 0.9,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पवन बोला, सूरज दादा, आप जीत गए! पर कैसे?",
+    "en": "Pawan said, Grandpa Sun, you won! But how?"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.7,
+     "y": 0.42,
+     "s": 0.85,
+     "action": "happy"
+    },
+    {
+     "who": "pawan",
+     "x": 0.3,
+     "y": 0.45,
+     "s": 0.9,
+     "action": "think",
+     "talk": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "सूरज दादा बोले, ज़ोर से नहीं, प्यार से, काम बनता है।",
+    "en": "Grandpa Sun said, not by force, but with love, things get done."
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.7,
+     "y": 0.42,
+     "s": 0.9,
+     "action": "proud",
+     "talk": true
+    },
+    {
+     "who": "pawan",
+     "x": 0.28,
+     "y": 0.45,
+     "s": 0.85,
+     "action": "idle"
+    }
+   ],
+   "props": [],
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.65,
+    "y": 0.45
+   }
+  },
+  {
+   "text": {
+    "hi": "पवन हँसा। अब से मैं भी, धीरे धीरे, ठंडी ठंडी हवा चलाऊँगा।",
+    "en": "Pawan laughed. From now on, I too will blow a soft, cool breeze."
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "suraj",
+     "x": 0.72,
+     "y": 0.42,
+     "s": 0.8,
+     "action": "happy"
+    },
+    {
+     "who": "pawan",
+     "x": 0.3,
+     "y": 0.45,
+     "s": 0.95,
+     "action": "laugh",
+     "talk": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? ज़बरदस्ती से नहीं, प्यार और नरमी से, सब काम बनते हैं।",
+    "en": "So children, what did we learn? Not by force, but with love and gentleness, everything gets done."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "musafir",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 0.95,
+     "action": "happy",
+     "kind": "off"
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "प्यार से बात बनती है!",
+    "en": "Gentleness wins!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "musafir",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 0.95,
+     "action": "happy",
+     "kind": "off"
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep35-wind-sun/hi/ep35-wind-sun-hi.mp4",
+   "thumb": "kids/episodes/ep35-wind-sun/hi/thumb.png",
+   "sheet": "kids/episodes/ep35-wind-sun/hi/sheet.jpg",
+   "seconds": 116,
+   "status": "uploaded",
+   "url": "https://youtu.be/nM1kAgCfxB8",
+   "visibility": "public"
+  }
+ }
+}

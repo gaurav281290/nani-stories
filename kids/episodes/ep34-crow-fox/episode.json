@@ -1,0 +1,891 @@
+{
+ "slug": "ep34-crow-fox",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "The Crow and the Fox",
+  "hi": "कौआ और लोमड़ी"
+ },
+ "thumbTitle": {
+  "en": "The Crow and the Fox",
+  "hi": "कौआ और लोमड़ी"
+ },
+ "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Fox and the Crow (e.g. Townsend 1867 translation). Softened: nobody is hurt, and the next day Kalu is clever and eats his roti before singing.",
+ "musicSeed": 341,
+ "thumbScene": "crowfox",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, एक कौए और एक लोमड़ी की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of a crow and a fox."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "कौए का नाम था कालू। और लोमड़ी का नाम था लाली।",
+    "en": "The crow's name was Kalu. And the fox's name was Lali."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.3,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.62,
+     "y": 0.86,
+     "s": 0.8,
+     "action": "hop"
+    },
+    {
+     "who": "fox",
+     "x": 0.82,
+     "y": 0.95,
+     "s": 1,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "एक सुबह, कालू को एक रोटी मिली। गोल, गरम, नरम रोटी! वाह!",
+    "en": "One morning, Kalu found a roti. A round, warm, soft roti! Wow!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.15,
+     "y": 0.4,
+     "s": 0.9,
+     "action": "fly",
+     "roti": true,
+     "to": {
+      "x": 0.7,
+      "y": 0.35
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "कालू रोटी लेकर, एक ऊँचे पेड़ की डाल पर बैठ गया। अब मज़े से खाऊँगा!",
+    "en": "Kalu took the roti and sat on a branch of a tall tree. Now I will eat it happily!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "happy",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "bush",
+     "x": 0.1,
+     "y": 0.92,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तभी वहाँ लाली लोमड़ी आई। उसका पेट बोला, गुड़, गुड़, गुड़!",
+    "en": "Just then Lali the fox came by. Her tummy said, grr, grr, grr!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.15,
+     "y": 0.92,
+     "s": 1.4,
+     "action": "walk",
+     "to": {
+      "x": 0.45,
+      "y": 0.92
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "लाली ने ऊपर देखा। अरे! कालू के मुँह में रोटी! उसके मुँह में पानी आ गया।",
+    "en": "Lali looked up. Oh! A roti in Kalu's beak! Her mouth began to water."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "think"
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लाली ने सोचा, ये रोटी मुझे कैसे मिलेगी? टिंग! उसे एक चाल सूझी।",
+    "en": "Lali thought, how can I get that roti? Ting! She thought of a trick."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy"
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "bulb",
+     "x": 0.3,
+     "y": 0.42,
+     "s": 1,
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लाली मीठी आवाज़ में बोली, नमस्ते कालू भैया! आप कितने सुंदर हो!",
+    "en": "Lali said in a sweet voice, Namaste, brother Kalu! How handsome you are!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.45,
+    "y": 0.6
+   }
+  },
+  {
+   "text": {
+    "hi": "आपके पंख कितने काले और चमकीले हैं! वाह, वाह!",
+    "en": "Your feathers are so black and shiny! Wow, wow!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "sparkles",
+     "x": 0.62,
+     "y": 0.25,
+     "s": 0.8,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू ने यह सुना, तो बहुत खुश हुआ। उसने अपने पंख फुलाए।",
+    "en": "When Kalu heard this, he was very happy. He puffed up his feathers."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy"
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "happy",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "hearts",
+     "x": 0.62,
+     "y": 0.25,
+     "s": 0.7,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लाली फिर बोली, आपकी आवाज़ भी बहुत मीठी होगी! एक गाना सुनाओ ना!",
+    "en": "Lali said again, your voice must be very sweet too! Please sing a song!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू ने सोचा, लाली मेरी इतनी तारीफ़ कर रही है। मैं ज़रूर गाऊँगा!",
+    "en": "Kalu thought, Lali is praising me so much. I will surely sing!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy"
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "think",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू ने चोंच खोली, और गाया, काँव, काँव, काँव! और... धप! रोटी नीचे गिर गई!",
+    "en": "Kalu opened his beak and sang, caw, caw, caw! And... thud! The roti fell down!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy"
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true,
+     "vanishAt": 0.35
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "happy",
+     "flip": true,
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "notes",
+     "x": 0.62,
+     "y": 0.25,
+     "s": 0.8,
+     "at": 0.35
+    },
+    {
+     "what": "miniroti",
+     "x": 0.38,
+     "y": 0.9,
+     "s": 0.7,
+     "fallFrom": 0.48,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "लाली ने झट से रोटी पकड़ ली। हा हा! धन्यवाद, कालू भैया!",
+    "en": "Lali quickly grabbed the roti. Ha ha! Thank you, brother Kalu!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "laugh",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "miniroti",
+     "x": 0.4,
+     "y": 0.9,
+     "s": 0.7
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू समझ गया। लाली ने उसकी तारीफ़, बस रोटी के लिए की थी। कालू उदास हो गया।",
+    "en": "Kalu understood. Lali had praised him only to get the roti. Kalu became sad."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.15
+    ],
+    "x": 0.62,
+    "y": 0.45
+   }
+  },
+  {
+   "text": {
+    "hi": "लाली बोली, सुनो कालू, मीठी बातें सुनकर, फूलना मत। पहले सोचना! और वह चली गई।",
+    "en": "Lali said, listen Kalu, don't get puffed up by sweet words. Think first! And she went away."
+   },
+   "bg": "field",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "proud",
+     "talk": true,
+     "to": {
+      "x": 0.05,
+      "y": 0.94
+     }
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "अगले दिन, कालू को फिर एक रोटी मिली। लाली फिर आई। कालू भैया, एक गाना सुनाओ ना!",
+    "en": "The next day, Kalu found a roti again. Lali came again. Brother Kalu, please sing a song!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "पर इस बार कालू चतुर था। उसने पहले, पूरी रोटी खा ली। हम्म, स्वाद!",
+    "en": "But this time Kalu was clever. First he ate up the whole roti. Mmm, tasty!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "think"
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "idle",
+     "flip": true,
+     "roti": true,
+     "vanishAt": 0.5
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "happy",
+     "flip": true,
+     "appearAt": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "bulb",
+     "x": 0.6,
+     "y": 0.25,
+     "s": 0.8,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "फिर कालू ने गाया, काँव, काँव! अब लाली क्या करती? वह हँसकर चली गई।",
+    "en": "Then Kalu sang, caw, caw! What could Lali do now? She laughed and went away."
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "fox",
+     "x": 0.3,
+     "y": 0.94,
+     "s": 1.3,
+     "action": "laugh",
+     "to": {
+      "x": 0.08,
+      "y": 0.94
+     }
+    },
+    {
+     "who": "crow",
+     "x": 0.68,
+     "y": 0.47,
+     "s": 1.05,
+     "action": "happy",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 1.3
+    },
+    {
+     "what": "notes",
+     "x": 0.62,
+     "y": 0.25,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? कोई मीठी मीठी बातें करे, तो पहले सोचो, फिर करो।",
+    "en": "So children, what did we learn? When someone says very sweet words, think first, then act."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8,
+     "action": "idle"
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "मीठी बातों पर, पहले सोचो!",
+    "en": "Before you trust sweet words, think!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.6,
+     "y": 0.86,
+     "s": 0.8,
+     "action": "happy"
+    },
+    {
+     "who": "fox",
+     "x": 0.8,
+     "y": 0.95,
+     "s": 1,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep34-crow-fox/hi/ep34-crow-fox-hi.mp4",
+   "thumb": "kids/episodes/ep34-crow-fox/hi/thumb.png",
+   "sheet": "kids/episodes/ep34-crow-fox/hi/sheet.jpg",
+   "seconds": 127,
+   "status": "uploaded",
+   "url": "https://youtu.be/8ydhX2cW5ZI",
+   "visibility": "public"
+  }
+ }
+}

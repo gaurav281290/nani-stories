@@ -1,0 +1,970 @@
+{
+  "slug": "ep28-lion-mouse",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Lion and the Mouse",
+    "hi": "शेर और चूहा"
+  },
+  "thumbTitle": {
+    "en": "Who will help?",
+    "hi": "कौन बचाएगा?"
+  },
+  "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Lion and the Mouse (e.g. Townsend 1867 translation). Softened: the hunter never appears again and nobody is hurt; the lion and the mouse become friends.",
+  "musicSeed": 281,
+  "thumbScene": "lionmouse",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक बड़े शेर और एक छोटी सी चुहिया की कहानी।",
+        "en": "Namaste, children! Today Nani will tell a story of a big lion and a tiny little mouse."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक घने जंगल में शेरू शेर रहता था। वह जंगल का राजा था। दहाड़!",
+        "en": "In a thick forest lived Sheru the lion. He was the king of the forest. Roar!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "roar",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दोपहर शेरू एक पेड़ के नीचे सो रहा था। खर्र, खर्र!",
+        "en": "One afternoon Sheru was sleeping under a tree. Snore, snore!"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "tree",
+          "x": 0.75,
+          "y": 0.88,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वहीं पास में रहती थी मिनी चुहिया। छोटी सी, प्यारी सी। चूँ चूँ!",
+        "en": "Nearby lived Mini the mouse. Tiny and sweet. Squeak squeak!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 2,
+          "action": "wave",
+          "tint": "#c9a27c",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मिनी खेलते खेलते, शेरू के ऊपर चढ़ गई। उछल कूद, उछल कूद!",
+        "en": "While playing, Mini climbed on top of Sheru. Hop and jump, hop and jump!"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sleep"
+        },
+        {
+          "who": "mouse",
+          "x": 0.47,
+          "y": 0.88,
+          "s": 0.9,
+          "action": "run",
+          "tint": "#c9a27c",
+          "on": 0,
+          "dx": 0.02,
+          "dy": -0.2
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू की नींद खुल गई। उसने अपने पंजे से मिनी को पकड़ लिया!",
+        "en": "Sheru woke up. He caught Mini with his paw!"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "roar",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.66,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "sad",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू गुर्राया, किसने मेरी नींद तोड़ी? मैं तुम्हें खा जाऊँगा!",
+        "en": "Sheru growled, Who broke my sleep? I will eat you up!"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "roar",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.66,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "sad",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मिनी काँपकर बोली, माफ़ करो राजा जी! मुझे जाने दो। एक दिन मैं भी आपकी मदद करूँगी।",
+        "en": "Mini trembled and said, Sorry, King! Please let me go. One day I will help you too."
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "look"
+        },
+        {
+          "who": "mouse",
+          "x": 0.66,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "sad",
+          "tint": "#c9a27c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू हँस पड़ा। हा हा हा! इतनी छोटी चुहिया, मेरी मदद करेगी?",
+        "en": "Sheru laughed. Ha ha ha! Such a tiny mouse will help me?"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "up",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.68,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "think",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर शेरू का मन अच्छा था। उसने मिनी को छोड़ दिया। जाओ, छोटी!",
+        "en": "But Sheru had a kind heart. He let Mini go. Off you go, little one!"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.62,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "run",
+          "tint": "#c9a27c",
+          "to": {
+            "x": 1.1,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कुछ दिन बाद, जंगल में एक शिकारी आया। उसने पेड़ों के बीच एक बड़ा जाल बिछाया।",
+        "en": "A few days later a hunter came to the forest. He spread a big net among the trees."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sneak"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "net",
+          "x": 0.66,
+          "y": 0.9,
+          "s": 1.8,
+          "kind": "spread"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू वहाँ से गुज़रा, और धप्प! वह जाल में फँस गया।",
+        "en": "Sheru walked by, and thud! He got caught in the net."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.05,
+          "top": true,
+          "kind": "shake"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू ने बहुत ज़ोर लगाया। पर जाल और कस गया। उफ़!",
+        "en": "Sheru pulled very hard. But the net only got tighter. Oof!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.05,
+          "top": true,
+          "kind": "shake"
+        },
+        {
+          "what": "dust",
+          "x": 0.45,
+          "y": 0.92,
+          "s": 1.1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू ज़ोर से दहाड़ा। बचाओ! कोई मेरी मदद करो!",
+        "en": "Sheru roared loudly. Help! Someone please help me!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "roar",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.05,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मिनी ने दहाड़ सुनी। अरे! यह तो शेरू राजा की आवाज़ है। वह दौड़ी, सर्र सर्र!",
+        "en": "Mini heard the roar. Oh! That is King Sheru's voice. She ran, zip zip!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "run",
+          "tint": "#c9a27c",
+          "to": {
+            "x": 0.7,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "dust",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मिनी बोली, डरो मत राजा जी! मैं आ गई।",
+        "en": "Mini said, Don't be afraid, King! I am here."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "look"
+        },
+        {
+          "who": "mouse",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 1.4,
+          "action": "wave",
+          "tint": "#c9a27c",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.05,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मिनी ने अपने छोटे छोटे दाँतों से जाल काटना शुरू किया। कुट कुट कुट!",
+        "en": "Mini began to cut the net with her tiny teeth. Nibble nibble nibble!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "idle"
+        },
+        {
+          "who": "mouse",
+          "x": 0.7,
+          "y": 0.88,
+          "s": 1.4,
+          "action": "nibble",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.05,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक रस्सी, दो रस्सी, तीन रस्सी... और जाल टूट गया! शेरू आज़ाद हो गया!",
+        "en": "One rope, two ropes, three ropes... and the net broke! Sheru was free!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "up"
+        },
+        {
+          "who": "mouse",
+          "x": 0.7,
+          "y": 0.88,
+          "s": 1.4,
+          "action": "nibble",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bignet",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.05,
+          "top": true,
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू बोला, धन्यवाद मिनी! तुम छोटी हो, पर तुम्हारा दिल बहुत बड़ा है।",
+        "en": "Sheru said, Thank you, Mini! You are small, but your heart is very big."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.68,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "hearts",
+          "x": 0.52,
+          "y": 0.4,
+          "s": 1.1,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उस दिन से शेरू और मिनी पक्के दोस्त बन गए।",
+        "en": "From that day, Sheru and Mini became best friends."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "mouse",
+          "x": 0.47,
+          "y": 0.88,
+          "s": 0.9,
+          "action": "happy",
+          "tint": "#c9a27c",
+          "on": 0,
+          "dx": 0.03,
+          "dy": -0.32
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? कोई भी दोस्त छोटा नहीं होता। सब पर दया करो!",
+        "en": "So children, what did we learn? No friend is too small. Be kind to everyone!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "happy",
+          "tint": "#c9a27c"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "कोई छोटा नहीं!",
+        "en": "No one is too small!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज किसी छोटे की मदद ज़रूर करना।",
+        "en": "Bye-bye, children! Help someone small today."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "lion",
+          "x": 0.62,
+          "y": 0.95,
+          "s": 1,
+          "action": "idle"
+        },
+        {
+          "who": "mouse",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "wave",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep28-lion-mouse/hi/ep28-lion-mouse-hi.mp4",
+      "thumb": "kids/episodes/ep28-lion-mouse/hi/thumb.png",
+      "sheet": "kids/episodes/ep28-lion-mouse/hi/sheet.jpg",
+      "seconds": 126,
+      "status": "uploaded",
+      "url": "https://youtu.be/yxt4zzYJUtM",
+      "visibility": "public"
+    }
+  }
+}

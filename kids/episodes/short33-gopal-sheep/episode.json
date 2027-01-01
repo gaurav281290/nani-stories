@@ -1,0 +1,329 @@
+{
+ "slug": "short33-gopal-sheep",
+ "format": "short",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Count the sheep!",
+  "hi": "भेड़ें गिनो!"
+ },
+ "thumbTitle": {
+  "en": "Count with Gopal!",
+  "hi": "गोपाल के साथ गिनो!"
+ },
+ "source": "Original counting Short based on our retelling of the ancient (public-domain) Aesop fable The Shepherd's Boy and the Wolf.",
+ "musicSeed": 333,
+ "thumbScene": "sheepcount",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते! मैं हूँ गोपाल। मेरी भेड़ें बाड़े में आ रही हैं। मेरे साथ गिनो!",
+    "en": "Namaste! I am Gopal. My sheep are coming into the pen. Count with me!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "gopal",
+     "x": 0.87,
+     "y": 0.99,
+     "s": 0.85,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "sheepfold",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.4,
+     "n": [
+      0,
+      0
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "देखो, एक भेड़! एक!",
+    "en": "Look, one sheep! One!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "gopal",
+     "x": 0.87,
+     "y": 0.99,
+     "s": 0.85,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    },
+    {
+     "who": "sheep",
+     "x": 1.15,
+     "y": 0.8,
+     "s": 1,
+     "action": "walk",
+     "flip": true,
+     "to": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "vanishAt": 0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "sheepfold",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.4,
+     "n": [
+      0,
+      1
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      1,
+      1
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "अब दो भेड़ें हो गईं! एक, दो!",
+    "en": "Now there are two sheep! One, two!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "gopal",
+     "x": 0.87,
+     "y": 0.99,
+     "s": 0.85,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    },
+    {
+     "who": "sheep",
+     "x": 1.15,
+     "y": 0.8,
+     "s": 1,
+     "action": "walk",
+     "flip": true,
+     "to": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "vanishAt": 0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "sheepfold",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.4,
+     "n": [
+      1,
+      2
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      2,
+      2
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "तीन भेड़ें! एक, दो, तीन!",
+    "en": "Three sheep! One, two, three!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "gopal",
+     "x": 0.87,
+     "y": 0.99,
+     "s": 0.85,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    },
+    {
+     "who": "sheep",
+     "x": 1.15,
+     "y": 0.8,
+     "s": 1,
+     "action": "walk",
+     "flip": true,
+     "to": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "vanishAt": 0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "sheepfold",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.4,
+     "n": [
+      2,
+      3
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      3,
+      3
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "और चार! मैं, मैं! वाह, कितनी सारी भेड़ें!",
+    "en": "And four! Baa, baa! Wow, so many sheep!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "gopal",
+     "x": 0.87,
+     "y": 0.99,
+     "s": 0.85,
+     "action": "happy",
+     "talk": true,
+     "flip": true
+    },
+    {
+     "who": "sheep",
+     "x": 1.15,
+     "y": 0.8,
+     "s": 1,
+     "action": "walk",
+     "flip": true,
+     "to": {
+      "x": 0.72,
+      "y": 0.8
+     },
+     "vanishAt": 0.3
+    }
+   ],
+   "props": [
+    {
+     "what": "sheepfold",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.4,
+     "n": [
+      3,
+      4
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      4,
+      4
+     ],
+     "at": 0.35
+    },
+    {
+     "what": "sparkles",
+     "x": 0.6,
+     "y": 0.45,
+     "s": 1,
+     "at": 0.4
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "शाबाश! गोपाल की पूरी कहानी नानी के साथ देखो!",
+    "en": "Well done! Watch Gopal's full story with Nani!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.27,
+     "y": 0.9,
+     "s": 1.4,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "sheep",
+     "x": 0.74,
+     "y": 0.92,
+     "s": 1.5,
+     "action": "happy",
+     "kind": "lamb",
+     "flip": true
+    }
+   ],
+   "props": [],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/short33-gopal-sheep/hi/short33-gopal-sheep-hi.mp4",
+   "thumb": "kids/episodes/short33-gopal-sheep/hi/thumb.png",
+   "sheet": "kids/episodes/short33-gopal-sheep/hi/sheet.jpg",
+   "seconds": 33,
+   "status": "uploaded",
+   "url": "https://youtube.com/shorts/elXRSTg_kvM",
+   "visibility": "public"
+  }
+ }
+}

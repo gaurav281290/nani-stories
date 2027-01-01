@@ -1,0 +1,1224 @@
+{
+  "slug": "ep09-elephants-mice",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Elephants and the Mice",
+    "hi": "हाथी और चूहे"
+  },
+  "thumbTitle": {
+    "en": "The Elephants and the Mice",
+    "hi": "हाथी और चूहे"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Arthur W. Ryder, 1925), 'The Mice That Set Elephants Free'. Softened: only burrows are broken, no animal is hurt, and the hunter is comic and runs away.",
+  "musicSeed": 91,
+  "thumbScene": "elephant",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी बड़े हाथियों और छोटे चूहों की कहानी!",
+        "en": "Namaste, children! Today Nani has a story about big elephants and tiny mice!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में चूहों का गाँव था। उनका राजा था चुन्नू चूहा।",
+        "en": "In a forest there was a village of mice. Their king was Chunnu the mouse."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.34,
+          "y": 0.86,
+          "s": 2,
+          "action": "happy",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.55,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "idle",
+          "tint": "#c9a27c"
+        },
+        {
+          "who": "mouse",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "happy",
+          "tint": "#d9d2c5"
+        },
+        {
+          "who": "mouse",
+          "x": 0.86,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "idle",
+          "tint": "#a58d7f"
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.12,
+          "y": 0.82,
+          "s": 1.1
+        },
+        {
+          "what": "burrow",
+          "x": 0.62,
+          "y": 0.76,
+          "s": 0.8
+        },
+        {
+          "what": "burrow",
+          "x": 0.9,
+          "y": 0.76,
+          "s": 0.8
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.45,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "पास में बड़े-बड़े हाथी रहते थे। उनका राजा था गजराज।",
+        "en": "Nearby lived some very big elephants. Their king was Gajraj."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.8,
+          "y": 0.84,
+          "s": 0.95,
+          "action": "idle",
+          "tint": "#a9a3b8",
+          "flip": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.16,
+          "y": 0.84,
+          "s": 0.8,
+          "action": "idle",
+          "tint": "#9fb3b0"
+        },
+        {
+          "who": "elephant",
+          "x": 0.42,
+          "y": 0.88,
+          "s": 1.4,
+          "action": "happy",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.45,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "एक दिन हाथियों को बहुत प्यास लगी। सब तालाब की ओर चले। धम, धम, धम!",
+        "en": "One day the elephants were very thirsty. They all set off for the lake. Thump, thump, thump!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": -0.02,
+          "y": 0.86,
+          "s": 0.95,
+          "action": "walk",
+          "tint": "#9fb3b0",
+          "to": {
+            "x": 0.16,
+            "y": 0.86
+          }
+        },
+        {
+          "who": "elephant",
+          "x": 0.26,
+          "y": 0.86,
+          "s": 1.05,
+          "action": "walk",
+          "tint": "#a9a3b8",
+          "to": {
+            "x": 0.45,
+            "y": 0.86
+          }
+        },
+        {
+          "who": "elephant",
+          "x": 0.58,
+          "y": 0.88,
+          "s": 1.25,
+          "action": "walk",
+          "crown": true,
+          "to": {
+            "x": 0.76,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "dust",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.2
+        },
+        {
+          "what": "dust",
+          "x": 0.7,
+          "y": 0.89,
+          "s": 1.2
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "रास्ते में चूहों का गाँव था। ज़मीन हिलने लगी! भागो, भागो!",
+        "en": "The mouse village was right on their path. The ground began to shake! Run, run!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.02,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "walk",
+          "crown": true,
+          "to": {
+            "x": 0.16,
+            "y": 0.88
+          }
+        },
+        {
+          "who": "mouse",
+          "x": 0.46,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "run",
+          "tint": "#c9a27c",
+          "to": {
+            "x": 0.62,
+            "y": 0.86
+          }
+        },
+        {
+          "who": "mouse",
+          "x": 0.6,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "run",
+          "tint": "#d9d2c5",
+          "to": {
+            "x": 0.78,
+            "y": 0.84
+          }
+        },
+        {
+          "who": "mouse",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "run",
+          "tint": "#a58d7f",
+          "to": {
+            "x": 0.95,
+            "y": 0.86
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.5,
+          "y": 0.78,
+          "s": 0.9
+        },
+        {
+          "what": "burrow",
+          "x": 0.8,
+          "y": 0.77,
+          "s": 0.9
+        },
+        {
+          "what": "dust",
+          "x": 0.14,
+          "y": 0.89,
+          "s": 1.2
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "हाथियों के पैरों से चूहों के घर टूट गए। चूहे बहुत दुखी हुए।",
+        "en": "The elephants' feet broke the mice's homes. The mice were very sad."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.16,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "sad",
+          "tint": "#c9a27c"
+        },
+        {
+          "who": "mouse",
+          "x": 0.46,
+          "y": 0.86,
+          "s": 1.9,
+          "action": "sad",
+          "tint": "#b8bfc7",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.82,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "sad",
+          "tint": "#a58d7f",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "brokenburrow",
+          "x": 0.3,
+          "y": 0.8,
+          "s": 1.2
+        },
+        {
+          "what": "brokenburrow",
+          "x": 0.66,
+          "y": 0.79,
+          "s": 1.2
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.48,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "चुन्नू बोला, डरो मत! मैं गजराज से बात करूँगा।",
+        "en": "Chunnu said, Don't be afraid! I will talk to Gajraj."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.34,
+          "y": 0.86,
+          "s": 2.4,
+          "action": "idle",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.68,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "think",
+          "tint": "#c9a27c",
+          "flip": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.86,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "tint": "#d9d2c5",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bulb",
+          "x": 0.56,
+          "y": 0.42,
+          "s": 0.8,
+          "at": 0.3
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.03,
+          1.12
+        ],
+        "x": 0.4,
+        "y": 0.72
+      }
+    },
+    {
+      "text": {
+        "hi": "चुन्नू तालाब पर गया। नमस्ते गजराज! आपके पैरों से हमारे घर टूट गए।",
+        "en": "Chunnu went to the lake. Namaste, Gajraj! Your feet have broken our homes."
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.24,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "wave",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.68,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "think",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.4,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "कृपया दूसरे रास्ते से जाइए। एक दिन हम भी आपकी मदद करेंगे!",
+        "en": "Please take another path. One day, we will help you too!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.24,
+          "y": 0.86,
+          "s": 2.2,
+          "action": "happy",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.7,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "idle",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1.04,
+          1.12
+        ],
+        "x": 0.35,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "गजराज हँसा। इतना छोटा चूहा, मेरी मदद करेगा?",
+        "en": "Gajraj laughed. Such a tiny mouse will help me?"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.22,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "tint": "#b8bfc7",
+          "crown": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.64,
+          "y": 0.88,
+          "s": 1.45,
+          "action": "happy",
+          "crown": true,
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "फिर वह प्यार से बोला, माफ़ करना दोस्त! हम दूसरे रास्ते से जाएँगे।",
+        "en": "Then he said kindly, Sorry, my friend! We will take another path."
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.24,
+          "y": 0.86,
+          "s": 1.7,
+          "action": "happy",
+          "tint": "#b8bfc7",
+          "crown": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.64,
+          "y": 0.88,
+          "s": 1.45,
+          "action": "idle",
+          "crown": true,
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.55,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "चूहे खुशी से नाचने लगे। उन्होंने नए घर बनाए। वाह!",
+        "en": "The mice danced with joy. They built new homes. Hooray!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.2,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "tint": "#c9a27c"
+        },
+        {
+          "who": "mouse",
+          "x": 0.42,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "happy",
+          "tint": "#b8bfc7",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.62,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "wave",
+          "tint": "#d9d2c5"
+        },
+        {
+          "who": "mouse",
+          "x": 0.82,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "tint": "#aeb9cf"
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.3,
+          "y": 0.78,
+          "s": 1
+        },
+        {
+          "what": "burrow",
+          "x": 0.56,
+          "y": 0.77,
+          "s": 1
+        },
+        {
+          "what": "burrow",
+          "x": 0.84,
+          "y": 0.78,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कुछ दिन बाद, धप्प! गजराज शिकारी के जाल में फँस गया!",
+        "en": "A few days later, whoosh! Gajraj was caught in a hunter's net!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.48,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "scared",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bignet",
+          "x": 0.525,
+          "y": 0.89,
+          "s": 1.38,
+          "top": true
+        },
+        {
+          "what": "bush",
+          "x": 0.92,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "उसने बहुत ज़ोर लगाया। पर जाल नहीं टूटा।",
+        "en": "He pulled with all his strength. But the net did not break."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.48,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "struggle",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bignet",
+          "x": 0.525,
+          "y": 0.89,
+          "s": 1.38,
+          "top": true,
+          "kind": "shake"
+        },
+        {
+          "what": "dust",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.2,
+          "top": true
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.05,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "गजराज ने ज़ोर से पुकारा, बचाओ! कोई मेरी मदद करो!",
+        "en": "Gajraj called out loudly, Help! Somebody help me!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.48,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "trumpet",
+          "crown": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bignet",
+          "x": 0.525,
+          "y": 0.89,
+          "s": 1.38,
+          "top": true
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.02,
+          1.1
+        ],
+        "x": 0.55,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "चुन्नू ने आवाज़ सुनी। अरे! यह तो गजराज है! चलो दोस्तों, जल्दी!",
+        "en": "Chunnu heard the call. Oh! That is Gajraj! Come on friends, quickly!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.4,
+          "y": 0.86,
+          "s": 2.3,
+          "action": "happy",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "tint": "#c9a27c",
+          "flip": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.88,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "tint": "#d9d2c5",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.14,
+          "y": 0.8,
+          "s": 1.1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.45,
+        "y": 0.72
+      }
+    },
+    {
+      "text": {
+        "hi": "सारे चूहे दौड़कर गजराज के पास पहुँचे।",
+        "en": "All the mice ran to Gajraj."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": -0.02,
+          "y": 0.86,
+          "s": 1.5,
+          "action": "run",
+          "tint": "#c9a27c",
+          "to": {
+            "x": 0.22,
+            "y": 0.86
+          }
+        },
+        {
+          "who": "mouse",
+          "x": 0.14,
+          "y": 0.82,
+          "s": 1.5,
+          "action": "run",
+          "tint": "#d9d2c5",
+          "to": {
+            "x": 0.4,
+            "y": 0.82
+          }
+        },
+        {
+          "who": "mouse",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.5,
+          "action": "run",
+          "tint": "#a58d7f",
+          "to": {
+            "x": 0.58,
+            "y": 0.86
+          }
+        },
+        {
+          "who": "mouse",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.8,
+          "action": "run",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "to": {
+            "x": 0.82,
+            "y": 0.86
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "dust",
+          "x": 0.35,
+          "y": 0.87,
+          "s": 1
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "चूहों ने छोटे-छोटे दाँतों से जाल काटा। कुट कुट कुट!",
+        "en": "The mice cut the net with their tiny teeth. Nibble nibble nibble!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "idle",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.07,
+          "y": 0.8,
+          "s": 1.2,
+          "action": "nibble",
+          "tint": "#d9d2c5"
+        },
+        {
+          "who": "mouse",
+          "x": 0.17,
+          "y": 0.86,
+          "s": 1.5,
+          "action": "nibble",
+          "tint": "#b8bfc7",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.89,
+          "y": 0.86,
+          "s": 1.4,
+          "action": "nibble",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bignet",
+          "x": 0.525,
+          "y": 0.89,
+          "s": 1.3,
+          "top": true,
+          "at": 0.85
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "जाल कट गया! गजराज आज़ाद हो गया! वाह वाह!",
+        "en": "The net is cut! Gajraj is free! Hooray!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "happy",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.14,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "wave",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.86,
+          "y": 0.86,
+          "s": 1.5,
+          "action": "happy",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.5,
+          "kind": "torn"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिकारी आया और चौंक गया। अरे! मेरा जाल किसने काटा? और वह भाग गया!",
+        "en": "The hunter came and got a shock. Hey! Who cut my net? And he ran away!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.25,
+          "y": 0.88,
+          "s": 1.25,
+          "action": "happy",
+          "crown": true
+        },
+        {
+          "who": "hunter",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "surprised",
+          "flip": true,
+          "talk": true,
+          "vanishAt": 0.72
+        },
+        {
+          "who": "hunter",
+          "x": 0.5,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "run",
+          "appearAt": 0.72,
+          "to": {
+            "x": 1.15,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1.1,
+          "kind": "torn"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गजराज बोला, धन्यवाद चुन्नू! तुम छोटे हो, पर सबसे अच्छे दोस्त हो!",
+        "en": "Gajraj said, Thank you, Chunnu! You are small, but you are the best friend!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.45,
+          "y": 0.88,
+          "s": 1.4,
+          "action": "happy",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.4,
+          "y": 0.86,
+          "s": 1.15,
+          "action": "wave",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "on": 0,
+          "dx": -0.045,
+          "dy": -0.425
+        },
+        {
+          "who": "mouse",
+          "x": 0.84,
+          "y": 0.86,
+          "s": 1.5,
+          "action": "happy",
+          "tint": "#c9a27c",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.45,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? कोई दोस्त छोटा नहीं होता। छोटे दोस्त भी बड़ी मदद करते हैं!",
+        "en": "So children, what did we learn? No friend is too small. Small friends can be a big help!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 0.72,
+          "action": "idle",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.92,
+          "y": 0.88,
+          "s": 0.9,
+          "action": "happy",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "छोटे दोस्त, बड़ी मदद!",
+        "en": "Small friends, big help!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true,
+          "action": "wave"
+        },
+        {
+          "who": "elephant",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 0.72,
+          "action": "happy",
+          "crown": true
+        },
+        {
+          "who": "mouse",
+          "x": 0.92,
+          "y": 0.88,
+          "s": 0.9,
+          "action": "wave",
+          "tint": "#b8bfc7",
+          "crown": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep09-elephants-mice/hi/ep09-elephants-mice-hi.mp4",
+      "thumb": "kids/episodes/ep09-elephants-mice/hi/thumb.png",
+      "sheet": "kids/episodes/ep09-elephants-mice/hi/sheet.jpg",
+      "seconds": 127,
+      "status": "uploaded",
+      "url": "https://youtu.be/mRSo2TtEArE",
+      "visibility": "public"
+    }
+  }
+}

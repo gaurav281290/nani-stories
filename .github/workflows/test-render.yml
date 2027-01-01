@@ -1,0 +1,78 @@
+name: test render (one story, no upload)
+on:
+  workflow_dispatch:
+    inputs:
+      story:
+        description: bank file to test with (it is NOT moved or used up)
+        default: kids/bank/05-fox-goat-well.json
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: system tools
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-noto-core fonts-noto-color-emoji
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm, cache-dependency-path: studio/package-lock.json }
+      - name: cartoon maker (Remotion)
+        run: |
+          cd studio && npm ci --no-audit --no-fund
+          ln -s "$GITHUB_WORKSPACE/studio/node_modules" "$GITHUB_WORKSPACE/kids/studio/node_modules"
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with:
+          path: kids/.venv-tts
+          key: venv-tts-v3-${{ hashFiles('kids/requirements-tts.txt') }}
+      - name: voice program (Indic Parler-TTS)
+        run: |
+          [ -x kids/.venv-tts/bin/python ] && exit 0
+          python -m venv kids/.venv-tts
+          kids/.venv-tts/bin/pip install -q torch==2.15.0 torchaudio --index-url https://download.pytorch.org/whl/cpu
+          kids/.venv-tts/bin/pip install -q "git+https://github.com/huggingface/parler-tts.git@d108732cd57788ec86bc857d99a6cabd66663d68" \
+            -r kids/requirements-tts.txt "torch==2.15.0" --no-deps
+          kids/.venv-tts/bin/python -c "import torch; print(torch.__version__, hasattr(torch.jit, 'script'))"
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: hf-models-v1 }
+      - uses: actions/cache@v4
+        with: { path: "studio/whisper.cpp/main\nkids/models", key: whisper-small-v1 }
+      - name: word timings (whisper.cpp)
+        run: |
+          if [ ! -x studio/whisper.cpp/main ]; then
+            git clone -q https://github.com/ggml-org/whisper.cpp /tmp/wcpp && cd /tmp/wcpp && git checkout -q 7395c70a748753e3800b63e3422a2b558a097c80
+            make -j4 main >/dev/null && mkdir -p "$GITHUB_WORKSPACE/studio/whisper.cpp" && cp main "$GITHUB_WORKSPACE/studio/whisper.cpp/main"
+            cd "$GITHUB_WORKSPACE"
+          fi
+          mkdir -p kids/models
+          [ -s kids/models/ggml-small.bin ] || curl -sL -o kids/models/ggml-small.bin https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.bin
+      - name: voice check (one line)
+        run: |
+          s=$(date +%s)
+          kids/.venv-tts/bin/python -I kids/studio/scripts/human_voice.py --lang hi --text "नमस्ते बच्चों! आज नानी एक कहानी सुनाएगी।" --out /tmp/t.wav
+          echo "one line took $(( $(date +%s) - s )) s"; ls -la /tmp/t.wav
+      - name: make the test story and its Short
+        run: |
+          nproc; free -h | head -2
+          python3 kids/pipeline/compose.py "${{ inputs.story }}" --number 990 | tee dirs.txt
+          while IFS= read -r d; do
+            [ -d "$d" ] || continue
+            s=$(date +%s)
+            node kids/studio/scripts/make_story.mjs "$d/episode.json"
+            echo "TIME $(basename "$d") $(( ($(date +%s) - s) / 60 )) min" | tee -a times.txt
+          done < dirs.txt
+          cat times.txt
+          find kids/episodes -path "*990*" -name "*.mp4" -exec ls -la {} \;
+          [ -n "$(find kids/episodes -path '*990*' -name '*.mp4')" ]
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-videos
+          path: |
+            kids/episodes/*990*/**/*.mp4
+            kids/episodes/*990*/**/*.png
+            kids/episodes/*990*/episode.json
+            times.txt
+          retention-days: 7

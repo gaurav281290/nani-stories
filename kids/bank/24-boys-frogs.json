@@ -1,0 +1,31 @@
+{
+  "name": "boys-frogs",
+  "title": {"hi": "बच्चे और मेंढक", "en": "The Boys and the Frogs"},
+  "emoji": "🐸",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Boys and the Frogs (Aesop's Fables, public domain). Gentle version: nobody is hit; the boys say sorry and play kindly.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, फुदकू मेंढक और दो शरारती बच्चों की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Fudku the frog and two naughty boys."},
+  "scenes": [
+    {"hi": "एक तालाब में, फुदकू मेंढक और उसकी मछली दोस्त रहते थे। टर्र टर्र!", "en": "In a pond lived Fudku the frog and his fish friends. Croak croak!", "bg": "pond", "a": [["frog", "croak"], ["fish", "peekhappy"]]},
+    {"hi": "एक दिन, चिंटू और मिंटू, तालाब के किनारे खेलने आए।", "en": "One day, Chintu and Mintu came to play at the edge of the pond.", "bg": "pond", "a": [["akku", "walk"], ["bakku", "walk"]]},
+    {"hi": "उन्होंने कंकड़ उठाए। चलो, पानी में फेंकते हैं! कितना मज़ा!", "en": "They picked up pebbles. Come, let's throw them in the water! What fun!", "bg": "pond", "a": [["akku", "laugh"], ["bakku", "happy"]], "p": ["pebbles"]},
+    {"hi": "एक कंकड़ गिरा, छप! दूसरा कंकड़ गिरा, छपाक!", "en": "One pebble fell, splash! Another pebble fell, splosh!", "bg": "pond", "a": [["akku", "laugh"], ["bakku", "laugh"]], "p": ["splash"]},
+    {"hi": "पानी में फुदकू और मछलियाँ, डर गईं। ओह! यह क्या हो रहा है?", "en": "In the water, Fudku and the fish got scared. Oh! What is happening?", "bg": "pond", "a": [["frog", "idle"], ["fish", "peekscared"]], "zoom": true},
+    {"hi": "चिंटू हँसा: और फेंको! छप छप छप!", "en": "Chintu laughed: Throw more! Splash splash splash!", "bg": "pond", "a": [["akku", "laugh"], ["bakku", "laugh"]], "p": ["pebbles"]},
+    {"hi": "तभी फुदकू, एक पत्थर पर कूदा, और बोला: रुको बच्चों! रुको!", "en": "Just then Fudku jumped onto a rock and said: Stop, children! Stop!", "bg": "pond", "a": [["frog", "wave"]], "p": ["rock"], "zoom": true},
+    {"hi": "चिंटू और मिंटू चौंक गए: अरे! मेंढक बोला!", "en": "Chintu and Mintu were surprised: Oh! The frog talked!", "bg": "pond", "a": [["akku", "surprised"], ["bakku", "surprised"]]},
+    {"hi": "फुदकू बोला: तुम्हारे लिए यह खेल है, पर हम डर जाते हैं। यह हमारा घर है।", "en": "Fudku said: For you this is a game, but we get scared. This is our home.", "bg": "pond", "a": [["frog", "idle"], ["akku", "idle"]]},
+    {"hi": "एक मछली ने भी झाँका: हमें भी डर लगता है!", "en": "A fish peeked out too: We get scared too!", "bg": "pond", "a": [["fish", "peeksad"], ["frog", "idle"]]},
+    {"hi": "चिंटू ने सिर झुकाया: माफ़ करना फुदकू। हमें पता नहीं था।", "en": "Chintu bowed his head: Sorry, Fudku. We did not know.", "bg": "pond", "a": [["akku", "sorry"], ["bakku", "sorry"], ["frog", "idle"]]},
+    {"hi": "मिंटू बोला: अब हम, कभी कंकड़ नहीं फेंकेंगे। पक्का!", "en": "Mintu said: Now we will never throw pebbles. Promise!", "bg": "pond", "a": [["bakku", "sorry"], ["akku", "idle"]]},
+    {"hi": "फुदकू खुश हो गया: धन्यवाद दोस्तों! आओ, साथ में खेलें!", "en": "Fudku was happy: Thank you, friends! Come, let's play together!", "bg": "pond", "a": [["frog", "happy"], ["akku", "happy"], ["bakku", "happy"]], "zoom": true},
+    {"hi": "फिर बच्चे, मेंढक जैसे कूदे। फुदक फुदक! और फुदकू ने गाया। टर्र टर्र!", "en": "Then the boys jumped like frogs. Hop hop! And Fudku sang. Croak croak!", "bg": "pond", "a": [["akku", "run"], ["frog", "croak"], ["bakku", "happy"]], "say": 1},
+    {"hi": "उस दिन से, तालाब के सारे दोस्त, बहुत खुश रहने लगे।", "en": "From that day on, all the friends of the pond lived very happily.", "bg": "pond", "a": [["frog", "happy"], ["fish", "peekhappy"]]}
+  ],
+  "moral": {"hi": "जानवरों को कभी मत सताओ। जो हमारे लिए खेल है, वह उन्हें डरा सकता है।", "en": "Never trouble animals. What is a game for us can scare them."},
+  "card": {"hi": "जानवरों से प्यार करो!", "en": "Be kind to animals!"},
+  "describe": "चिंटू और मिंटू तालाब में कंकड़ फेंकते हैं, और मेंढक डर जाते हैं! फिर फुदकू मेंढक उन्हें क्या कहता है? देखो नानी की कहानी में।",
+  "tags": ["बच्चे और मेंढक", "boys and the frogs story hindi", "aesop fables hindi", "kindness to animals story", "mendhak ki kahani"],
+  "thumb": 12,
+  "short": {"host": "frog", "name": {"hi": "फुदकू मेंढक", "en": "Fudku the frog"}, "bg": "pond", "count": "lotuses", "upto": 4, "sound": "टर्र टर्र!", "end": {"hi": "फुदकू ने बच्चों को क्या सिखाया? पूरी कहानी नानी के साथ देखो!", "en": "What did Fudku teach the boys? Watch the full story with Nani!"}}
+}

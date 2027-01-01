@@ -1,0 +1,757 @@
+{
+  "slug": "ep21-golden-goose",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Golden Feathers",
+    "hi": "सोने के पंख"
+  },
+  "thumbTitle": {
+    "en": "The Golden Feathers",
+    "hi": "सोने के पंख"
+  },
+  "source": "Retold in our own words from the public-domain Suvannahamsa Jataka (Cowell 1895-1907). Softened: the swan is only sad for a while, the mother says sorry and they stay friends.",
+  "musicSeed": 211,
+  "thumbScene": "goldengoose",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी सोने के पंखों वाले हंस की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of the swan with golden feathers!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में गुड़िया अपनी माँ के साथ रहती थी। वे बहुत गरीब थे।",
+        "en": "Gudiya lived in a village with her mother. They were very poor."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.4,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "sad"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.6,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "idle"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "एक दिन एक हंस उड़कर आया। उसके पंख सोने के थे! चम चम!",
+        "en": "One day a swan came flying. His feathers were made of gold! Shine, shine!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "gudiya",
+          "x": 0.8,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "surprised"
+        },
+        {
+          "who": "swan",
+          "x": 0.08,
+          "y": 0.4,
+          "s": 1.5,
+          "action": "fly",
+          "to": {
+            "x": 0.42,
+            "y": 0.62
+          }
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "हंस बोला, मेरा नाम सुनहरा है। मैं तुम्हारी मदद करूँगा।",
+        "en": "The swan said, My name is Sunehra. I will help you."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "swan",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 2.1,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "gudiya",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "happy"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "उसने गुड़िया को सोने का एक पंख दिया। टिंग!",
+        "en": "He gave Gudiya one golden feather. Ting!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "swan",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.9,
+          "action": "give"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "feather",
+          "x": 0.52,
+          "y": 0.6,
+          "s": 1.3,
+          "at": 0.4,
+          "fallFrom": 0.25
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "माँ ने पंख बेचा, और घर में खाना आ गया। वाह!",
+        "en": "Mother sold the feather, and there was food at home. Wow!"
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.8,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "foodtable",
+          "x": 0.55,
+          "y": 0.85,
+          "s": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "हंस बार बार आता, और हर बार एक पंख दे जाता।",
+        "en": "The swan came again and again, and gave one feather each time."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "swan",
+          "x": 0.12,
+          "y": 0.36,
+          "s": 1.5,
+          "action": "fly",
+          "to": {
+            "x": 0.44,
+            "y": 0.5
+          }
+        },
+        {
+          "who": "kamla",
+          "x": 0.78,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "hold",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "अब माँ और गुड़िया बहुत खुश थे।",
+        "en": "Now Mother and Gudiya were very happy."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "happy"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.62,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "bunting",
+          "x": 0.5,
+          "y": 0.14,
+          "s": 1
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "पर एक दिन माँ के मन में लालच आ गया।",
+        "en": "But one day, greed came into Mother's mind."
+      },
+      "bg": "room",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.38,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "featherbubble",
+          "x": 0.68,
+          "y": 0.32,
+          "s": 1.25,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "माँ बोली, मुझे सारे पंख चाहिए! आज ही चाहिए!",
+        "en": "Mother said, I want all the feathers! I want them today!"
+      },
+      "bg": "room",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.4,
+          "y": 0.95,
+          "s": 1.65,
+          "action": "point",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "featherbubble",
+          "x": 0.76,
+          "y": 0.3,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गुड़िया बोली, नहीं माँ! हंस हमारा दोस्त है।",
+        "en": "Gudiya said, No, Mother! The swan is our friend."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "gudiya",
+          "x": 0.36,
+          "y": 0.94,
+          "s": 1.75,
+          "action": "stop",
+          "talk": true
+        },
+        {
+          "who": "kamla",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "पर माँ ने बात नहीं मानी। उसने हंस को पकड़ लिया!",
+        "en": "But Mother did not listen. She caught the swan!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.32,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "grab"
+        },
+        {
+          "who": "swan",
+          "x": 0.56,
+          "y": 0.9,
+          "s": 1.75,
+          "action": "scared"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.85,
+          "y": 0.93,
+          "s": 1.25,
+          "action": "surprised"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "उसने झट से बहुत सारे पंख ले लिए।",
+        "en": "Quickly she took a lot of feathers."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "grab"
+        },
+        {
+          "who": "swan",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "featherheap",
+          "x": 0.53,
+          "y": 0.87,
+          "s": 1
+        },
+        {
+          "what": "featherfall",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अरे! यह क्या? सोने के पंख सफ़ेद हो गए!",
+        "en": "Oh! What is this? The golden feathers turned white!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.26,
+          "y": 0.93,
+          "s": 1.45,
+          "action": "surprised"
+        },
+        {
+          "who": "swan",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "sad",
+          "vanishAt": 0.5
+        },
+        {
+          "who": "swan",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "white",
+          "appearAt": 0.5
+        }
+      ],
+      "props": [
+        {
+          "what": "featherheap",
+          "x": 0.5,
+          "y": 0.87,
+          "s": 1.25,
+          "kind": "gold>white",
+          "at": 0.5
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "हंस बोला, मेरे पंख प्यार से मिलते हैं, लालच से नहीं।",
+        "en": "The swan said, My feathers come from love, not from greed."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "swan",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 2.3,
+          "action": "sad",
+          "kind": "white",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "featherheap",
+          "x": 0.74,
+          "y": 0.87,
+          "s": 1.1,
+          "kind": "white"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "माँ को बहुत दुख हुआ। वह बोली, मुझे माफ़ कर दो।",
+        "en": "Mother felt very sad. She said, Please forgive me."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.32,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "sorry",
+          "talk": true
+        },
+        {
+          "who": "swan",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "idle",
+          "kind": "white",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "माँ और गुड़िया ने हंस को दाना खिलाया।",
+        "en": "Mother and Gudiya fed the swan some grain."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.22,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "swan",
+          "x": 0.48,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "give",
+          "kind": "white"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.82,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "grains",
+          "x": 0.64,
+          "y": 0.83,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "हंस बोला, अब तुम सच में मेरे दोस्त हो!",
+        "en": "The swan said, Now you are truly my friends!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "swan",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 2.1,
+          "action": "happy",
+          "kind": "white",
+          "talk": true
+        },
+        {
+          "who": "gudiya",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "happy"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "अब माँ रोज़ मेहनत करती, और सब मिलकर खाना खाते।",
+        "en": "Now Mother worked hard every day, and they all ate together."
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "kamla",
+          "x": 0.14,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "gudiya",
+          "x": 0.31,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "swan",
+          "x": 0.84,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "white",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "foodtable",
+          "x": 0.56,
+          "y": 0.85,
+          "s": 1.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? लालच मत करो। जो मिले, उसमें खुश रहो।",
+        "en": "So children, what did we learn? Don't be greedy. Be happy with what you get."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "swan",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "happy",
+          "flip": true,
+          "kind": "white"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "लालच मत करो, खुश रहो!",
+        "en": "Don't be greedy, be happy!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "swan",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "happy",
+          "flip": true,
+          "kind": "white"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep21-golden-goose/hi/ep21-golden-goose-hi.mp4",
+      "thumb": "kids/episodes/ep21-golden-goose/hi/thumb.png",
+      "sheet": "kids/episodes/ep21-golden-goose/hi/sheet.jpg",
+      "seconds": 97,
+      "status": "uploaded",
+      "url": "https://youtu.be/OTq93-OakRE",
+      "visibility": "public"
+    }
+  }
+}

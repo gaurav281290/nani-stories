@@ -1,0 +1,755 @@
+{
+  "slug": "ep44-ant-dove",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "चींटी और कबूतर",
+    "en": "The Ant and the Dove"
+  },
+  "thumbTitle": {
+    "hi": "चींटी और कबूतर",
+    "en": "The Ant and the Dove"
+  },
+  "source": "Retold in our own words from Aesop's fable The Ant and the Dove (Aesop's Fables, public domain). Gentle version: the hunter only says ouch and misses; nobody is hurt.",
+  "musicSeed": 544,
+  "thumbFrom": 12,
+  "bank": "03-ant-dove.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चिंकी चींटी और गुटरू कबूतर की कहानी।",
+        "en": "Namaste, children! Today Nani will tell the story of Chinki the ant and Gutru the dove."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.42,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "नदी के पास, चिंकी चींटी रहती थी। चिंकी दिन भर काम करती थी।",
+        "en": "Chinki the ant lived near a river. Chinki worked all day long."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "walk",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन बहुत गर्मी थी। चिंकी को प्यास लगी। चलो, पानी पीते हैं!",
+        "en": "One day it was very hot. Chinki was thirsty. Come, let's drink some water!"
+      },
+      "bg": "river",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी पानी पीने झुकी, और छप! वह नदी में गिर गई!",
+        "en": "Chinki bent down to drink, and splash! She fell into the river!"
+      },
+      "bg": "river",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.74,
+          "s": 1.3
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "बचाओ! बचाओ! पानी में चिंकी, गोल गोल घूमने लगी।",
+        "en": "Help! Help! Chinki began spinning round and round in the water."
+      },
+      "bg": "river",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.74,
+          "s": 1.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पेड़ पर बैठे गुटरू कबूतर ने देखा। ओहो! चींटी को मदद चाहिए!",
+        "en": "Gutru the dove, sitting in a tree, saw her. Oh! The ant needs help!"
+      },
+      "bg": "river",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "think",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गुटरू ने एक बड़ा पत्ता तोड़ा, और पानी में गिरा दिया। टप!",
+        "en": "Gutru picked a big leaf and dropped it into the water. Plop!"
+      },
+      "bg": "river",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "fly",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी पत्ते पर चढ़ गई। पत्ता तैरता तैरता, किनारे पहुँच गया। वाह!",
+        "en": "Chinki climbed onto the leaf. The leaf floated and floated to the bank. Wow!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी बोली: धन्यवाद गुटरू भैया! तुमने मुझे बचा लिया।",
+        "en": "Chinki said: Thank you, Brother Gutru! You saved me."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कुछ दिन बाद, एक शिकारी आया। उसके हाथ में एक बड़ा जाल था।",
+        "en": "A few days later a hunter came. He had a big net in his hands."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "sneak",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "net",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "spread"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिकारी चुपके चुपके, गुटरू की तरफ़ बढ़ा। श्श्श!",
+        "en": "The hunter crept quietly towards Gutru. Shhh!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "sneak",
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी ने देखा। अरे! मेरे दोस्त को बचाना होगा!",
+        "en": "Chinki saw it. Oh! I must save my friend!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "think",
+          "talk": true
+        },
+        {
+          "who": "hunter",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "sneak",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "चिंकी ने शिकारी के पैर पर, ज़ोर से काटा। चुट! शिकारी बोला: उई!",
+        "en": "Chinki bit the hunter hard on his foot. Nip! The hunter said: Ouch!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ant",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "point"
+        },
+        {
+          "who": "hunter",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "surprised",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.72,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "शिकारी उछल पड़ा, और जाल नीचे गिर गया। फुर्र! गुटरू उड़ गया!",
+        "en": "The hunter jumped up and the net fell down. Whoosh! Gutru flew away!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "surprised",
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "fly",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिकारी बड़बड़ाता हुआ, खाली हाथ घर चला गया।",
+        "en": "The hunter grumbled and went home empty-handed."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.5,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "tired",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "गुटरू बोला: धन्यवाद चिंकी! आज तुमने मुझे बचाया। दोनों पक्के दोस्त बन गए!",
+        "en": "Gutru said: Thank you, Chinki! Today you saved me. The two became best friends!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.2,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "hearts",
+          "x": 0.5,
+          "y": 0.36,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? जो हमारी मदद करे, हमें भी उसकी मदद करनी चाहिए।",
+        "en": "So children, what did we learn? When someone helps us, we should help them too."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.28,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "ant",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "card": {
+        "hi": "भलाई का बदला भलाई!",
+        "en": "One good turn deserves another!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+        "en": "Bye bye, children! Do come back for Nani's next story."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.5,
+          "x": 0.22,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "dove",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.6,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep44-ant-dove/hi/ep44-ant-dove-hi.mp4",
+      "thumb": "kids/episodes/ep44-ant-dove/hi/thumb.png",
+      "sheet": "kids/episodes/ep44-ant-dove/hi/sheet.jpg",
+      "seconds": 97,
+      "status": "uploaded",
+      "tries": 1,
+      "url": "https://youtu.be/XvdjPQgeTeo",
+      "visibility": "public",
+      "publishedAt": "2026-12-30T17:42"
+    }
+  }
+}

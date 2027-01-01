@@ -1,0 +1,274 @@
+{
+  "slug": "short42-frog-well",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "कमल गिनो!",
+    "en": "Count the lotuses!"
+  },
+  "thumbTitle": {
+    "hi": "कमल गिनो!",
+    "en": "Count the lotuses!"
+  },
+  "source": "Original counting Short for our retelling of The Frog in the Well (Retold in our own words from the old Indian saying of the frog in the well (Kupa-manduka, ancient Sanskrit tradition).",
+  "musicSeed": 642,
+  "thumbFrom": 4,
+  "bank": "01-frog-well.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ टर्रू मेंढक। चलो, मेरे साथ कमल गिनो!",
+        "en": "Namaste! I am Tarru the frog. Come, count the lotuses with me!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 2.25,
+          "flip": true,
+          "talk": true,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "lotuses",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.15,
+          "n": [
+            0,
+            0
+          ]
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टर्र टर्र! एक कमल! एक!",
+        "en": "One lotus! One!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 2.25,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "lotuses",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.15,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "दो कमल! एक, दो!",
+        "en": "Two lotuses! One, Two!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 2.25,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "lotuses",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.15,
+          "n": [
+            2,
+            2
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "तीन कमल! एक, दो, तीन!",
+        "en": "Three lotuses! One, Two, Three!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 2.25,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "lotuses",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.15,
+          "n": [
+            3,
+            3
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 3.1
+    },
+    {
+      "text": {
+        "hi": "चार कमल! एक, दो, तीन, चार! वाह!",
+        "en": "Four lotuses! One, Two, Three, Four! Wow!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 2.25,
+          "flip": true,
+          "talk": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "lotuses",
+          "x": 0.36,
+          "y": 0.86,
+          "s": 1.15,
+          "n": [
+            4,
+            4
+          ]
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.1,
+          "s": 1.2,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "sparkles",
+          "x": 0.5,
+          "y": 0.45,
+          "s": 1.2,
+          "at": 0.5
+        }
+      ],
+      "minSec": 4.6
+    },
+    {
+      "text": {
+        "hi": "टर्रू कुएँ से बाहर कैसे आया? पूरी कहानी नानी के साथ देखो!",
+        "en": "How did Tarru get out of the well? Watch the full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.3,
+          "y": 0.97,
+          "s": 1.3,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.58,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short42-frog-well/hi/short42-frog-well-hi.mp4",
+      "thumb": "kids/episodes/short42-frog-well/hi/thumb.png",
+      "sheet": "kids/episodes/short42-frog-well/hi/sheet.jpg",
+      "seconds": 28,
+      "status": "uploaded",
+      "tries": 1,
+      "url": "https://youtube.com/shorts/HVMwGuvhfUc",
+      "visibility": "public",
+      "publishedAt": "2026-12-30T17:40"
+    }
+  }
+}

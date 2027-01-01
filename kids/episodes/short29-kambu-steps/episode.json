@@ -1,0 +1,262 @@
+{
+  "slug": "short29-kambu-steps",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count the steps!",
+    "hi": "कदम गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count with Kambu!",
+    "hi": "कम्बू के साथ गिनो!"
+  },
+  "source": "Original counting Short based on our retelling of the ancient (public-domain) Aesop fable The Hare and the Tortoise.",
+  "musicSeed": 293,
+  "thumbScene": "tortoisecount",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ कम्बू कछुआ। चलो, लाल रिबन तक चलें। मेरे साथ गिनो!",
+        "en": "Namaste! I am Kambu the tortoise. Let's walk to the red ribbon. Count with me!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.22,
+          "y": 0.82,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टुक! एक कदम। एक!",
+        "en": "Step! One step. One!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.18,
+          "y": 0.82,
+          "s": 1.6,
+          "action": "walk",
+          "talk": true,
+          "to": {
+            "x": 0.26,
+            "y": 0.82
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.8
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.22,
+          "s": 1.3,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टुक! दो कदम। एक, दो!",
+        "en": "Step! Two steps. One, two!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.26,
+          "y": 0.82,
+          "s": 1.6,
+          "action": "walk",
+          "talk": true,
+          "to": {
+            "x": 0.34,
+            "y": 0.82
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.8
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.22,
+          "s": 1.3,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टुक! तीन कदम। एक, दो, तीन!",
+        "en": "Step! Three steps. One, two, three!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.34,
+          "y": 0.82,
+          "s": 1.6,
+          "action": "walk",
+          "talk": true,
+          "to": {
+            "x": 0.42,
+            "y": 0.82
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.8
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.22,
+          "s": 1.3,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "और चार! मैं पहुँच गया! मैं जीत गया!",
+        "en": "And four! I made it! I won!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.42,
+          "y": 0.82,
+          "s": 1.6,
+          "action": "walk",
+          "talk": true,
+          "to": {
+            "x": 0.5,
+            "y": 0.82
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "finishline",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.8,
+          "at": 0.35
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.22,
+          "s": 1.3,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.25
+        },
+        {
+          "what": "medal",
+          "x": 0.5,
+          "y": 0.52,
+          "s": 1.6,
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "धीरे धीरे, चलते रहो! कम्बू की पूरी कहानी नानी के साथ देखो!",
+        "en": "Slowly, slowly, keep going! Watch Kambu's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.27,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "tortoise",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1,
+          "action": "happy"
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short29-kambu-steps/hi/short29-kambu-steps-hi.mp4",
+      "thumb": "kids/episodes/short29-kambu-steps/hi/thumb.png",
+      "sheet": "kids/episodes/short29-kambu-steps/hi/sheet.jpg",
+      "seconds": 35,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/KAYfJRkZp3k",
+      "visibility": "public"
+    }
+  }
+}

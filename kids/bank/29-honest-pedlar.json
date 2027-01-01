@@ -1,0 +1,31 @@
+{
+  "name": "honest-pedlar",
+  "title": {"hi": "ईमानदार फेरीवाला", "en": "The Honest Pedlar"},
+  "emoji": "🏺",
+  "type": "जातक कथा",
+  "source": "Retold in our own words from the Serivanija Jataka (No. 3, The Jataka, ed. E. B. Cowell, 1895-1907; public domain). Gentle version: the golden bowl becomes an old brass-looking pot, and the greedy trader is simply sorry.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, ईमानदार दीनू की कहानी, और एक पुराने लोटे की।", "en": "Namaste, children! Today Nani will tell the story of honest Deenu, and an old water pot."},
+  "scenes": [
+    {"hi": "एक गाँव में, मुनिया और उसकी दादी रहती थीं। वे बहुत गरीब थीं।", "en": "In a village lived Muniya and her grandmother. They were very poor.", "bg": "village", "a": [["gudiya", "happy"], ["kamla", "idle"]]},
+    {"hi": "उनके घर में, एक पुराना, मैला सा लोटा था।", "en": "In their house there was an old, dirty water pot.", "bg": "village", "a": [["kamla", "hold"]], "p": ["pot"]},
+    {"hi": "एक दिन, लालची सेठ आया: चूड़ी लो! खिलौने लो!", "en": "One day, a greedy trader came: Buy bangles! Buy toys!", "bg": "village", "a": [["seth", "point"]]},
+    {"hi": "मुनिया बोली: दादी, मुझे एक चूड़ी चाहिए!", "en": "Muniya said: Grandma, I want a bangle!", "bg": "village", "a": [["gudiya", "point"], ["kamla", "idle"]]},
+    {"hi": "दादी बोली: सेठ जी, पैसे तो नहीं हैं। यह पुराना लोटा ले लो।", "en": "Grandma said: Seth ji, we have no money. Take this old pot.", "bg": "village", "a": [["kamla", "hold"], ["seth", "idle"]], "p": ["pot"]},
+    {"hi": "सेठ ने लोटा खुरचा। अरे! यह तो सोने का है! चमचम!", "en": "The trader scratched the pot. Oh! It is made of gold! Shiny shiny!", "bg": "village", "a": [["seth", "surprised"]], "p": ["pot"], "zoom": true},
+    {"hi": "पर सेठ ने झूठ बोला: यह तो बेकार है! और चला गया। सोचा, कल सस्ते में ले लूँगा।", "en": "But the trader lied: This is useless! And he left, thinking: I'll take it cheap tomorrow.", "bg": "village", "a": [["seth", "laugh"], ["kamla", "sad"]]},
+    {"hi": "थोड़ी देर बाद, ईमानदार दीनू आया: फल लो! खिलौने लो!", "en": "A little later, honest Deenu came: Buy fruit! Buy toys!", "bg": "village", "a": [["deenu", "walk"]]},
+    {"hi": "दादी ने वही लोटा दिखाया। दीनू ने देखा: अरे! यह तो सोने का है!", "en": "Grandma showed him the same pot. Deenu looked: Oh! This is made of gold!", "bg": "village", "a": [["deenu", "surprised"], ["kamla", "idle"]], "p": ["pot"], "zoom": true},
+    {"hi": "दीनू बोला: दादी, यह बहुत कीमती है। मेरा सब सामान भी, इसके बराबर नहीं।", "en": "Deenu said: Grandma, this is very precious. Even all my things are not worth as much.", "bg": "village", "a": [["deenu", "point"], ["kamla", "surprised"]]},
+    {"hi": "दीनू ने अपने सारे पैसे और खिलौने दे दिए। बस, घर जाने का किराया रखा।", "en": "Deenu gave all his money and toys. He kept only his fare to go home.", "bg": "village", "a": [["deenu", "happy"], ["kamla", "happy"]], "p": ["coinbag"]},
+    {"hi": "दादी बोली: तुम सच्चे हो बेटा। तुम्हारा भला हो!", "en": "Grandma said: You are truthful, my son. May good things come to you!", "bg": "village", "a": [["kamla", "happy"], ["deenu", "happy"]]},
+    {"hi": "मुनिया ने चूड़ी पहनी, और नाची। छन छन! वाह!", "en": "Muniya put on a bangle and danced. Jingle jingle! Wow!", "bg": "village", "a": [["gudiya", "happy"]], "p": ["sparkles"], "zoom": true},
+    {"hi": "अगले दिन, लालची सेठ आया: लाओ वह लोटा! पर लोटा तो जा चुका था।", "en": "The next day, the greedy trader came: Give me that pot! But the pot was already gone.", "bg": "village", "a": [["seth", "surprised"], ["kamla", "point"]]},
+    {"hi": "सेठ बहुत पछताया: काश, मैंने भी सच बोला होता! और उसने सिर झुका लिया।", "en": "The trader was very sorry: If only I had told the truth too! And he hung his head.", "bg": "village", "a": [["seth", "sorry"]]}
+  ],
+  "moral": {"hi": "हमेशा सच बोलो। सच्चाई से, सबका भला होता है।", "en": "Always tell the truth. Honesty brings good to everyone."},
+  "card": {"hi": "हमेशा सच बोलो!", "en": "Always tell the truth!"},
+  "describe": "दादी का पुराना लोटा असल में सोने का है! लालची सेठ झूठ बोलता है, पर ईमानदार दीनू सच बताता है। देखो नानी की कहानी में।",
+  "tags": ["ईमानदार फेरीवाला", "honest pedlar story hindi", "jataka tales hindi", "honesty story for kids", "imandari ki kahani"],
+  "thumb": 10,
+  "short": {"host": "deenu", "name": {"hi": "दीनू भैया", "en": "Brother Deenu"}, "bg": "village", "count": "potrow", "upto": 4, "sound": "छन छन!", "end": {"hi": "पुराने लोटे का क्या राज़ था? पूरी कहानी नानी के साथ देखो!", "en": "What was the secret of the old pot? Watch the full story with Nani!"}}
+}

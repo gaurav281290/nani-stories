@@ -1,0 +1,32 @@
+{
+  "name": "clever-goat",
+  "title": {"hi": "चतुर बकरी", "en": "The Clever Goat"},
+  "emoji": "🐐",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the Indian folk tale of the clever goat who frightened a tiger by boasting (traditional oral folk tale, many old Indian versions; public domain). Gentle version: the goat only boasts that she chased tigers away.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, नन्ही चुन्नी बकरी की कहानी, जो बहुत चतुर थी।", "en": "Namaste, children! Today Nani will tell the story of little Chunni the goat, who was very clever."},
+  "scenes": [
+    {"hi": "एक गाँव में चुन्नी बकरी रहती थी। वह छोटी थी, पर बहुत चतुर थी।", "en": "Chunni the goat lived in a village. She was small, but very clever.", "bg": "village", "a": [["goat", "happy"]]},
+    {"hi": "एक दिन चुन्नी, हरी हरी घास खाते खाते, जंगल में पहुँच गई।", "en": "One day, while eating green, green grass, Chunni wandered into the forest.", "bg": "forest", "a": [["goat", "happy"]], "p": ["grass"]},
+    {"hi": "शाम हो गई। चुन्नी ने देखा: अरे! घर तो बहुत दूर है!", "en": "Evening came. Chunni saw: Oh! Home is very far away!", "bg": "forest", "mood": "evening", "a": [["goat", "sad"]]},
+    {"hi": "तभी धम धम! गब्बू बाघ आया। गुर्र! छोटी बकरी, तुम कहाँ जा रही हो?", "en": "Just then, thump, thump! Gabbu the tiger came. Grr! Little goat, where are you going?", "bg": "forest", "mood": "evening", "a": [["tiger", "walk"], ["goat", "sad"]], "zoom": true},
+    {"hi": "चुन्नी थोड़ा डरी। पर फिर उसने सोचा: डरो मत, चुन्नी! सोचो!", "en": "Chunni felt a little scared. But then she thought: Don't be afraid, Chunni! Think!", "bg": "forest", "mood": "evening", "a": [["goat", "sad"]], "p": [["thinkbubble", "q"]], "zoom": true},
+    {"hi": "अहा! चुन्नी को एक तरकीब सूझी।", "en": "Aha! Chunni thought of a trick.", "bg": "forest", "mood": "evening", "a": [["goat", "happy"]], "p": ["bulb"]},
+    {"hi": "चुन्नी ज़ोर से बोली: मैं मैं! मैं जंगल की रानी हूँ! मुझसे सब डरते हैं!", "en": "Chunni said loudly: Maa, maa! I am the queen of the forest! Everyone is afraid of me!", "bg": "forest", "mood": "evening", "a": [["goat", "bleat"], ["tiger", "surprised"]]},
+    {"hi": "आज मैंने दस बाघ भगाए हैं! अब ग्यारहवाँ बाघ कहाँ है?", "en": "Today I chased away ten tigers! Now where is the eleventh tiger?", "bg": "forest", "mood": "evening", "a": [["goat", "bleat"], ["tiger", "surprised"]], "p": ["noisebubble"]},
+    {"hi": "गब्बू ने सोचा: दस बाघ? यह बकरी तो बहुत ताकतवर है!", "en": "Gabbu thought: Ten tigers? This goat must be very strong!", "bg": "forest", "mood": "evening", "a": [["tiger", "think"]], "p": [["thinkbubble", "q"]]},
+    {"hi": "चुन्नी ने पैर पटके: टप टप टप! मेरे सींग देखो, बहुत तेज़ हैं!", "en": "Chunni stamped her feet: Tap, tap, tap! Look at my horns, they are very sharp!", "bg": "forest", "mood": "evening", "a": [["goat", "bleat"], ["tiger", "surprised"]]},
+    {"hi": "गब्बू की पूँछ काँपने लगी। बाप रे बाप! यहाँ से चलो!", "en": "Gabbu's tail began to shake. Oh my, oh my! Let's get out of here!", "bg": "forest", "mood": "evening", "a": [["tiger", "surprised"]], "zoom": true},
+    {"hi": "और गब्बू बाघ, दुम दबाकर, दूर दूर भाग गया। सर्र!", "en": "And Gabbu the tiger tucked his tail and ran far, far away. Whoosh!", "bg": "forest", "mood": "evening", "a": [["tiger", "walk"]]},
+    {"hi": "चुन्नी हँसी: हि हि! मैं छोटी हूँ, पर मेरा दिमाग बड़ा है!", "en": "Chunni laughed: Hee hee! I am small, but my mind is big!", "bg": "forest", "mood": "evening", "a": [["goat", "happy"]], "p": ["sparkles"]},
+    {"hi": "चुन्नी चंदा मामा की रोशनी में, खुशी खुशी घर पहुँच गई।", "en": "Chunni happily reached home in Uncle Moon's light.", "bg": "village", "mood": "night", "a": [["goat", "happy"], ["chandamama", "happy"]]},
+    {"hi": "घर पर सबने कहा: वाह चुन्नी! तुम सचमुच चतुर हो!", "en": "At home everyone said: Wow, Chunni! You really are clever!", "bg": "village", "a": [["cow", "happy"], ["goat", "bleat"], ["sheep", "happy"]], "say": 0}
+  ],
+  "moral": {"hi": "डर से बड़ा, समझदार दिमाग होता है।", "en": "A clever mind is stronger than fear."},
+  "card": {"hi": "डरो मत, सोचो!", "en": "Don't fear, think!"},
+  "describe": "नन्ही चुन्नी बकरी जंगल में गब्बू बाघ से मिलती है। फिर वह अपनी चतुराई से बाघ को कैसे भगाती है? देखो नानी की कहानी में।",
+  "tags": ["चतुर बकरी", "clever goat story hindi", "bakri aur bagh", "brave kids story hindi", "moral stories for kids"],
+  "thumb": 6,
+  "short": {"host": "goat", "name": {"hi": "चुन्नी बकरी", "en": "Chunni the goat"}, "bg": "village", "count": "basket", "upto": 4,
+            "sound": "मैं मैं!", "end": {"hi": "चुन्नी ने बाघ को कैसे भगाया? पूरी कहानी नानी के साथ देखो!", "en": "How did Chunni chase the tiger away? Watch the full story with Nani!"}}
+}

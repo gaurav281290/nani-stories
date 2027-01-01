@@ -1,0 +1,31 @@
+{
+  "name": "monkey-gardeners",
+  "title": {"hi": "बंदर माली", "en": "The Monkey Gardener"},
+  "emoji": "🌱",
+  "type": "जातक कथा",
+  "source": "Retold in our own words from the Aramadusaka Jataka (No. 46, The Jataka, ed. E. B. Cowell, 1895-1907; public domain). Gentle version: the gardener kindly teaches the monkey and they plant the garden again.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, मीकू बंदर की कहानी, जो माली बनना चाहता था।", "en": "Namaste, children! Today Nani will tell the story of Miku the monkey, who wanted to be a gardener."},
+  "scenes": [
+    {"hi": "एक सुंदर बगीचे में, भोलू दादा, नन्हे नन्हे पौधे लगाते थे।", "en": "In a lovely garden, Grandpa Bholu planted tiny little plants.", "bg": "garden", "a": [["baba", "happy"]], "p": [["sapling", "small"]]},
+    {"hi": "बगीचे के पेड़ पर, मीकू बंदर रहता था। ची ची!", "en": "Miku the monkey lived in a tree in the garden. Chee chee!", "bg": "garden", "a": [["monkey", "wave"]], "p": ["tree"]},
+    {"hi": "एक दिन दादा बोले: मीकू, मैं मेले जा रहा हूँ। मेरे पौधों को पानी दोगे?", "en": "One day Grandpa said: Miku, I am going to the fair. Will you water my plants?", "bg": "garden", "a": [["baba", "walk"], ["monkey", "idle"]], "p": [["sapling", "small"]]},
+    {"hi": "मीकू बोला: हाँ दादा! मैं रोज़ पानी दूँगा। पक्का!", "en": "Miku said: Yes, Grandpa! I will water them every day. Promise!", "bg": "garden", "a": [["monkey", "happy"], ["baba", "happy"]]},
+    {"hi": "दादा मेले चले गए। मीकू ने घड़ा उठाया। छप छप!", "en": "Grandpa went to the fair. Miku picked up the water pot. Splash splash!", "bg": "garden", "a": [["monkey", "happy"]], "p": [["matka", "water"]]},
+    {"hi": "मीकू ने सोचा: किस पौधे को, कितना पानी चाहिए? जड़ देखकर पता चलेगा!", "en": "Miku thought: How much water does each plant need? I'll know by looking at the roots!", "bg": "garden", "a": [["monkey", "think"]], "p": [["thinkbubble", "q"]], "zoom": true},
+    {"hi": "मीकू ने एक पौधा खींचा। खिंच! छोटी जड़, तो थोड़ा पानी।", "en": "Miku pulled out one plant. Tug! Small roots, so a little water.", "bg": "garden", "a": [["monkey", "pull"]], "p": [["sapling", "small"]]},
+    {"hi": "फिर दूसरा पौधा खींचा। खिंच! लंबी जड़, तो ज़्यादा पानी।", "en": "Then he pulled out another plant. Tug! Long roots, so more water.", "bg": "garden", "a": [["monkey", "pull"]], "p": [["sapling", "small"]]},
+    {"hi": "पर अगले दिन, सारे पौधे, झुक गए, सूख गए। ओहो!", "en": "But the next day, all the plants drooped and dried up. Oh no!", "bg": "garden", "a": [["monkey", "sad"]], "p": [["tree", "dry"]]},
+    {"hi": "भोलू दादा मेले से लौटे। अरे! मेरे पौधों को क्या हुआ?", "en": "Grandpa Bholu came back from the fair. Oh! What happened to my plants?", "bg": "garden", "a": [["baba", "surprised"], ["monkey", "sad"]], "p": [["tree", "dry"]], "zoom": true},
+    {"hi": "मीकू बोला: दादा, मैंने जड़ देखने के लिए, पौधे खींच लिए। माफ़ करना!", "en": "Miku said: Grandpa, I pulled out the plants to see their roots. I'm sorry!", "bg": "garden", "a": [["monkey", "sad"], ["baba", "think"]]},
+    {"hi": "दादा प्यार से बोले: मीकू, जड़ें मिट्टी में रहती हैं। पौधे मत खींचो, बस धीरज रखो।", "en": "Grandpa said kindly: Miku, roots live in the soil. Don't pull the plants, just be patient.", "bg": "garden", "a": [["baba", "think"], ["monkey", "idle"]]},
+    {"hi": "दोनों ने मिलकर, नए बीज बोए, और रोज़ पानी दिया। छप छप!", "en": "Together they planted new seeds and gave them water every day. Splash splash!", "bg": "garden", "a": [["monkey", "happy"], ["baba", "happy"]], "p": [["sapling", "seed"]]},
+    {"hi": "मीकू रोज़ देखता, पर खींचता नहीं। और एक दिन, नन्हा अंकुर निकला! वाह!", "en": "Miku looked every day, but he did not pull. And one day, a tiny sprout came up! Wow!", "bg": "garden", "a": [["monkey", "surprised"]], "p": [["sapling", "sprout"]], "zoom": true},
+    {"hi": "कुछ दिनों में, बगीचा फिर हरा भरा हो गया। ची ची! मीकू बहुत खुश था।", "en": "In a few days, the garden was green again. Chee chee! Miku was very happy.", "bg": "garden", "a": [["monkey", "happy"], ["baba", "happy"]], "p": [["sapling", "bush"]]}
+  ],
+  "moral": {"hi": "अच्छी चीज़ों में समय लगता है। धीरज रखो।", "en": "Good things take time. Be patient."},
+  "card": {"hi": "धीरज रखो!", "en": "Be patient!"},
+  "describe": "मीकू बंदर पौधों की जड़ देखने के लिए, उन्हें खींच लेता है! फिर भोलू दादा उसे धीरज सिखाते हैं। देखो नानी की कहानी में।",
+  "tags": ["बंदर माली", "monkey gardener story hindi", "jataka tales hindi", "patience story for kids", "bandar ki kahani"],
+  "thumb": 12,
+  "short": {"host": "monkey", "name": {"hi": "मीकू बंदर", "en": "Miku the monkey"}, "bg": "garden", "count": "potrow", "upto": 4, "sound": "छप छप!", "end": {"hi": "मीकू ने बगीचे में क्या गड़बड़ की? पूरी कहानी नानी के साथ देखो!", "en": "What mix-up did Miku make in the garden? Watch the full story with Nani!"}}
+}

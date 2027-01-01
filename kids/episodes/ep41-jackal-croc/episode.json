@@ -1,0 +1,930 @@
+{
+  "slug": "ep41-jackal-croc",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Jackal and the Crocodile",
+    "hi": "चतुर सियार और मगरमच्छ"
+  },
+  "thumbTitle": {
+    "en": "The Jackal and the Crocodile",
+    "hi": "सियार और मगरमच्छ"
+  },
+  "source": "Retold in our own words from the Indian folk tale 'The Jackal and the Crocodile' (Flora Annie Steel, Tales of the Punjab, 1894; public domain): the root trick and the talking-house trick. Softened for small children: nobody is hurt, the crocodile only wants to catch the jackal, and at the end he gives up and goes back to the river.",
+  "musicSeed": 411,
+  "thumbScene": "jackalcroc",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चतुर सियार और मगरू मगरमच्छ की कहानी।",
+        "en": "Namaste, children! Today Nani will tell the story of Chatur the jackal and Magru the crocodile."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक नदी के किनारे, रहता था चतुर सियार। वह बहुत होशियार था।",
+        "en": "By a river lived Chatur the jackal. He was very clever."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.15,
+          "y": 0.8,
+          "s": 1.25,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नदी में रहता था, मगरू मगरमच्छ। मगरू बोला: मुझे भूख लगी है! आज मैं सियार को पकड़ूँगा!",
+        "en": "In the river lived Magru the crocodile. Magru said: I am hungry! Today I will catch the jackal!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 1.2,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "swim",
+          "talk": true,
+          "to": {
+            "x": 0.62,
+            "y": 0.81
+          }
+        },
+        {
+          "who": "jackal",
+          "x": 0.15,
+          "y": 0.8,
+          "s": 1.25,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन, चतुर पानी पीने आया। गट गट गट! पानी बड़ा ठंडा था।",
+        "en": "One day, Chatur came to drink water. Gulp, gulp, gulp! The water was nice and cold."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.25,
+          "action": "walk",
+          "to": {
+            "x": 0.24,
+            "y": 0.71
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        },
+        {
+          "what": "crocrow",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 0.9,
+          "n": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी, छपाक! मगरू ने चतुर की टांग पकड़ ली। मगरू बोला: पकड़ लिया! अब कहाँ जाओगे?",
+        "en": "Just then, splash! Magru caught Chatur's leg. Magru said: Got you! Where will you go now?"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crocbite",
+          "x": 0.46,
+          "y": 0.82,
+          "s": 1.45,
+          "flip": true,
+          "kind": "leg",
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.24,
+          "y": 0.71,
+          "s": 1.25,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        },
+        {
+          "what": "splash",
+          "x": 0.31,
+          "y": 0.83,
+          "s": 1.1,
+          "at": 0.05
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.35,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "चतुर डर गया। पर उसने सोचा: डरो मत। शांत रहो, और सोचो!",
+        "en": "Chatur got scared. But he thought: Don't be afraid. Stay calm, and think!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crocbite",
+          "x": 0.46,
+          "y": 0.82,
+          "s": 1.45,
+          "flip": true,
+          "kind": "leg",
+          "action": "idle"
+        },
+        {
+          "who": "jackal",
+          "x": 0.24,
+          "y": 0.71,
+          "s": 1.25,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        },
+        {
+          "what": "bulb",
+          "x": 0.24,
+          "y": 0.3,
+          "s": 1,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चतुर ज़ोर से हँसा: हा हा! बुद्धू मगरू! तुमने मेरी टांग नहीं, पेड़ की जड़ पकड़ी है!",
+        "en": "Chatur laughed loudly: Ha ha! Silly Magru! You have not caught my leg, you have caught a tree root!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crocbite",
+          "x": 0.46,
+          "y": 0.82,
+          "s": 1.45,
+          "flip": true,
+          "kind": "leg",
+          "action": "idle"
+        },
+        {
+          "who": "jackal",
+          "x": 0.24,
+          "y": 0.71,
+          "s": 1.25,
+          "action": "laugh",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मगरू ने सोचा: अरे, जड़? उसने झट से टांग छोड़ी, और जड़ पकड़ ली। कट!",
+        "en": "Magru thought: Oh, a root? He quickly let go of the leg and bit the root. Crunch!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crocbite",
+          "x": 0.46,
+          "y": 0.82,
+          "s": 1.45,
+          "flip": true,
+          "kind": "root",
+          "action": "idle"
+        },
+        {
+          "who": "jackal",
+          "x": 0.24,
+          "y": 0.71,
+          "s": 1.25,
+          "action": "jump",
+          "jumpTo": {
+            "x": 0.11,
+            "y": 0.6
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चतुर कूदकर, ऊपर किनारे पर पहुँचा। वह बोला: मेरी टांग तो यहाँ है! टाटा मगरू!",
+        "en": "Chatur jumped up onto the bank. He said: My leg is right here! Bye bye, Magru!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crocbite",
+          "x": 0.46,
+          "y": 0.82,
+          "s": 1.45,
+          "flip": true,
+          "kind": "root",
+          "action": "idle"
+        },
+        {
+          "who": "jackal",
+          "x": 0.11,
+          "y": 0.6,
+          "s": 1.25,
+          "action": "laugh",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मगरू को बहुत ग़ुस्सा आया। वह बोला: कोई बात नहीं! कल मैं तुम्हें पक्का पकड़ूँगा!",
+        "en": "Magru got very cross. He said: Never mind! Tomorrow I will surely catch you!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "flip": true,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "root",
+          "x": 0.26,
+          "y": 0.84,
+          "s": 0.75
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चतुर का घर, नदी के पास एक गुफ़ा में था। अगले दिन, चतुर खाना ढूँढने गया।",
+        "en": "Chatur's home was a little cave near the river. The next day, Chatur went to look for food."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "walk",
+          "to": {
+            "x": 1.2,
+            "y": 0.95
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6
+        },
+        {
+          "what": "tree",
+          "x": 0.12,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तब मगरू चुपके चुपके, पानी से बाहर आया, और चतुर की गुफ़ा में छिप गया।",
+        "en": "Then Magru quietly crept out of the water and hid in Chatur's cave."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crocland",
+          "x": -0.15,
+          "y": 0.8,
+          "s": 1.1,
+          "action": "walk",
+          "to": {
+            "x": 0.66,
+            "y": 0.8
+          },
+          "vanishAt": 0.9
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6,
+          "top": true
+        },
+        {
+          "what": "tree",
+          "x": 0.12,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शाम को चतुर घर लौटा। अरे! ज़मीन पर ये लंबे लंबे निशान, किसके हैं?",
+        "en": "In the evening, Chatur came home. Oh! Whose long marks are these on the ground?"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 1.15,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.88,
+            "y": 0.95
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6
+        },
+        {
+          "what": "dragmarks",
+          "x": 0.25,
+          "y": 0.82,
+          "s": 1.1
+        },
+        {
+          "what": "tree",
+          "x": 0.12,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चतुर ने सोचा: कहीं गुफ़ा में मगरू तो नहीं? मैं एक तरकीब करता हूँ!",
+        "en": "Chatur thought: Is Magru hiding in my cave? I will try a trick!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.88,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "think",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6
+        },
+        {
+          "what": "dragmarks",
+          "x": 0.25,
+          "y": 0.82,
+          "s": 1.1
+        },
+        {
+          "what": "bulb",
+          "x": 0.88,
+          "y": 0.5,
+          "s": 1,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चतुर ज़ोर से बोला: नमस्ते मेरी प्यारी गुफ़ा! रोज़ तुम मुझसे बात करती हो। आज चुप क्यों हो?",
+        "en": "Chatur called out loudly: Namaste, my dear cave! Every day you talk to me. Why are you quiet today?"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.88,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6
+        },
+        {
+          "what": "dragmarks",
+          "x": 0.25,
+          "y": 0.82,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अंदर मगरू ने सोचा: अच्छा, गुफ़ा बोलती है! और वह मोटी आवाज़ में बोला: नमस्ते चतुर!",
+        "en": "Inside, Magru thought: Oh, the cave talks! And he said in a deep voice: Namaste, Chatur!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.88,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "scared",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6,
+          "kind": "croc",
+          "at": 0.2
+        },
+        {
+          "what": "soundwaves",
+          "x": 0.66,
+          "y": 0.6,
+          "s": 1,
+          "at": 0.55
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.06
+        ],
+        "x": 0.66,
+        "y": 0.75
+      }
+    },
+    {
+      "text": {
+        "hi": "चतुर खूब हँसा: हा हा! गुफ़ा कभी बोलती है क्या? मगरू, मैं तुम्हें पहचान गया!",
+        "en": "Chatur laughed and laughed: Ha ha! Does a cave ever talk? Magru, I know it's you!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.88,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "laugh",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6,
+          "kind": "croc"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और चतुर, फुर्र से दूर भाग गया। मगरू बाहर आया, पर चतुर तो जा चुका था!",
+        "en": "And Chatur ran far away, whoosh! Magru came out, but Chatur was already gone!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.88,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "run",
+          "to": {
+            "x": 1.25,
+            "y": 0.95
+          }
+        },
+        {
+          "who": "crocland",
+          "x": 0.4,
+          "y": 0.84,
+          "s": 1.1,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "deneyes",
+          "x": 0.66,
+          "y": 0.8,
+          "s": 1.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मगरू बोला: यह सियार तो सच में चतुर है! और वह चुपचाप, वापस नदी में चला गया।",
+        "en": "Magru said: This jackal really is clever! And he quietly went back into the river."
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.55,
+          "y": 0.8,
+          "s": 1.45,
+          "action": "sad",
+          "talk": true,
+          "to": {
+            "x": 1.3,
+            "y": 0.81
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.62,
+          "y": 0.99,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? मुसीबत में घबराओ मत। शांत रहो और सोचो, रास्ता ज़रूर मिलेगा!",
+        "en": "So children, what did we learn? Don't panic when you are in trouble. Stay calm and think, and you will find a way!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.75,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "card": {
+        "hi": "घबराओ मत, सोचो!",
+        "en": "Don't panic, think!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+        "en": "Bye bye, children! Do come back for Nani's next story."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ]
+}

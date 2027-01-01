@@ -1,0 +1,32 @@
+{
+  "name": "farmer-sons",
+  "title": {"hi": "किसान का खज़ाना", "en": "The Farmer's Treasure"},
+  "emoji": "🌾",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Farmer and His Sons (Aesop's Fables, public domain). Gentle version: the old farmer is there at the end to see the harvest.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, भोला किसान और उसके खज़ाने की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Bhola the farmer and his treasure."},
+  "scenes": [
+    {"hi": "एक गाँव में भोला किसान रहता था। वह बहुत मेहनती था।", "en": "Bhola the farmer lived in a village. He worked very hard.", "bg": "village", "a": [["farmer", "happy"]]},
+    {"hi": "पर उसके बेटे, रामू और गोपाल, बड़े आलसी थे। बस खेलना, बस सोना!", "en": "But his sons, Ramu and Gopal, were very lazy. Just playing, just sleeping!", "bg": "village", "a": [["ramu", "idle"], ["gopal", "laugh"]]},
+    {"hi": "भोला बूढ़ा हो गया था। उसने सोचा: मेरे बेटे, मेहनत कब सीखेंगे?", "en": "Bhola had grown old. He thought: When will my sons learn to work hard?", "bg": "village", "a": [["farmer", "sad"]]},
+    {"hi": "भोला बोला: बेटो, हमारे खेत में, एक खज़ाना छिपा है!", "en": "Bhola said: My sons, there is a treasure hidden in our field!", "bg": "village", "a": [["farmer", "point"], ["ramu", "surprised"], ["gopal", "surprised"]], "zoom": true},
+    {"hi": "रामू की आँखें चमक उठीं। खज़ाना? सोना? चलो, खोदते हैं!", "en": "Ramu's eyes lit up. Treasure? Gold? Come, let's dig!", "bg": "village", "a": [["ramu", "happy"]], "p": ["coinbubble"]},
+    {"hi": "अगली सुबह, दोनों फावड़ा लेकर, खेत में पहुँचे।", "en": "The next morning, the two went to the field with their spades.", "bg": "field", "a": [["ramu", "walk"], ["gopal", "walk"]], "p": [["wheat", "bare"]]},
+    {"hi": "ठक ठक ठक! रामू ने खेत का यह कोना खोदा।", "en": "Thak, thak, thak! Ramu dug this corner of the field.", "bg": "field", "a": [["ramu", "reach"]], "p": ["dust"]},
+    {"hi": "ठक ठक ठक! गोपाल ने वह कोना खोदा। पर खज़ाना कहाँ है?", "en": "Thak, thak, thak! Gopal dug that corner. But where is the treasure?", "bg": "field", "a": [["gopal", "surprised"]], "p": ["dust"]},
+    {"hi": "पूरा खेत खुद गया, पर कोई खज़ाना नहीं मिला!", "en": "The whole field was dug up, but they found no treasure!", "bg": "field", "mood": "hot", "a": [["ramu", "think"], ["gopal", "think"]], "p": [["wheat", "bare"]], "zoom": true},
+    {"hi": "भोला बोला: अब खेत तैयार है। चलो, इसमें बीज बो दो!", "en": "Bhola said: Now the field is ready. Come, sow seeds in it!", "bg": "field", "a": [["farmer", "point"], ["ramu", "idle"]], "p": [["sapling", "seed"]]},
+    {"hi": "दोनों ने बीज बोए, और रोज़ पानी दिया। छप छप छप!", "en": "The two sowed the seeds and watered them every day. Splish, splash, splash!", "bg": "field", "a": [["ramu", "walk"], ["gopal", "happy"]], "p": [["sapling", "sprout"]]},
+    {"hi": "नन्हे नन्हे पौधे निकले। फिर बड़े हुए, और सुनहरे हो गए!", "en": "Tiny little plants came up. Then they grew tall and turned golden!", "bg": "field", "a": [["ramu", "surprised"], ["gopal", "surprised"]], "p": ["wheat"], "zoom": true},
+    {"hi": "भोला हँसा: देखो बेटो, यह रहा तुम्हारा खज़ाना! ढेर सारा गेहूँ!", "en": "Bhola laughed: Look, my sons, here is your treasure! Lots and lots of wheat!", "bg": "field", "a": [["farmer", "laugh"], ["ramu", "happy"]], "p": ["grainpile"]},
+    {"hi": "रामू और गोपाल समझ गए। मेहनत ही, असली खज़ाना है!", "en": "Ramu and Gopal understood. Hard work is the real treasure!", "bg": "field", "a": [["ramu", "happy"], ["gopal", "laugh"]], "p": ["grainpile"]},
+    {"hi": "अब तीनों रोज़ खुशी खुशी, खेत में काम करते थे। वाह!", "en": "Now all three happily worked in the field every day. Wow!", "bg": "field", "a": [["ramu", "happy"], ["farmer", "happy"], ["gopal", "laugh"]], "p": [], "say": 1}
+  ],
+  "moral": {"hi": "मेहनत ही सबसे बड़ा खज़ाना है।", "en": "Hard work is the greatest treasure."},
+  "card": {"hi": "मेहनत ही असली खज़ाना!", "en": "Hard work is the real treasure!"},
+  "describe": "भोला किसान अपने आलसी बेटों से कहता है कि खेत में खज़ाना छिपा है। बेटे खोदते हैं, और क्या मिलता है? देखो नानी की कहानी में।",
+  "tags": ["किसान का खज़ाना", "farmer and his sons story hindi", "hard work story for kids", "mehnat ka phal", "aesop fables hindi"],
+  "thumb": 12,
+  "short": {"host": "ramu", "name": {"hi": "रामू", "en": "Ramu"}, "bg": "field", "count": "grainpile", "upto": 5,
+            "sound": "ठक ठक!", "end": {"hi": "खेत में कौन सा खज़ाना मिला? पूरी कहानी नानी के साथ देखो!", "en": "What treasure was in the field? Watch the full story with Nani!"}}
+}

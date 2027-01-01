@@ -1,0 +1,312 @@
+{
+ "slug": "short35-pawan-clouds",
+ "format": "short",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Count the clouds!",
+  "hi": "बादल गिनो!"
+ },
+ "thumbTitle": {
+  "en": "Count with Pawan!",
+  "hi": "पवन के साथ गिनो!"
+ },
+ "source": "Original counting Short based on our retelling of the ancient (public-domain) Aesop fable The North Wind and the Sun.",
+ "musicSeed": 353,
+ "thumbScene": "cloudcount",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते! मैं हूँ पवन, यानी हवा। मैं फूँक मारकर, छोटे बादल बनाता हूँ। मेरे साथ गिनो!",
+    "en": "Namaste! I am Pawan, the wind. I blow and make little clouds. Count with me!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "laugh",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "cloudrow",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.5,
+     "n": [
+      0,
+      0
+     ]
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "फ़ूँ! देखो, एक बादल! एक!",
+    "en": "Whoo! Look, one cloud! One!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "blow",
+     "vanishAt": 0.35
+    },
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "laugh",
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "cloudrow",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.5,
+     "n": [
+      0,
+      1
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      1,
+      1
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "फ़ूँ! अब दो बादल हो गए! एक, दो!",
+    "en": "Whoo! Now there are two clouds! One, two!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "blow",
+     "vanishAt": 0.35
+    },
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "laugh",
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "cloudrow",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.5,
+     "n": [
+      1,
+      2
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      2,
+      2
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "फ़ूँ! तीन बादल! एक, दो, तीन!",
+    "en": "Whoo! Three clouds! One, two, three!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "blow",
+     "vanishAt": 0.35
+    },
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "laugh",
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "cloudrow",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.5,
+     "n": [
+      2,
+      3
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      3,
+      3
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "और चार! वाह, कितने सारे बादल!",
+    "en": "And four! Wow, so many clouds!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "blow",
+     "vanishAt": 0.35
+    },
+    {
+     "who": "pawan",
+     "x": 0.5,
+     "y": 0.85,
+     "s": 0.95,
+     "action": "laugh",
+     "talk": true,
+     "appearAt": 0.35
+    }
+   ],
+   "props": [
+    {
+     "what": "cloudrow",
+     "x": 0.5,
+     "y": 0.64,
+     "s": 1.5,
+     "n": [
+      3,
+      4
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      4,
+      4
+     ],
+     "at": 0.35
+    },
+    {
+     "what": "sparkles",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 1,
+     "at": 0.4
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "पवन और सूरज दादा में, कौन जीता? पूरी कहानी नानी के साथ देखो!",
+    "en": "Who won, Pawan or Grandpa Sun? Watch the full story with Nani!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.27,
+     "y": 0.9,
+     "s": 1.4,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "pawan",
+     "x": 0.75,
+     "y": 0.47,
+     "s": 0.55,
+     "action": "idle"
+    },
+    {
+     "who": "suraj",
+     "x": 0.8,
+     "y": 0.22,
+     "s": 0.45,
+     "action": "happy"
+    }
+   ],
+   "props": [],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/short35-pawan-clouds/hi/short35-pawan-clouds-hi.mp4",
+   "thumb": "kids/episodes/short35-pawan-clouds/hi/thumb.png",
+   "sheet": "kids/episodes/short35-pawan-clouds/hi/sheet.jpg",
+   "seconds": 36,
+   "status": "uploaded",
+   "url": "https://youtube.com/shorts/gzpqoaziF00",
+   "visibility": "public"
+  }
+ }
+}

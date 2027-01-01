@@ -1,0 +1,943 @@
+{
+  "slug": "ep14-monkey-wedge",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Monkey and the Wedge",
+    "hi": "बंदर और कील"
+  },
+  "thumbTitle": {
+    "en": "The Monkey and the Wedge",
+    "hi": "बंदर और कील"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), the monkey and the wedge. Softened: the tail is only caught, the carpenter frees him, and Chiku learns to ask first.",
+  "musicSeed": 141,
+  "thumbScene": "wedge",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी चीकू बंदर और लकड़ी की कील की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of Chiku the monkey and the wooden wedge!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में बंसी बढ़ई रहता था। वह लकड़ी का काम करता था।",
+        "en": "In a village lived Bansi the carpenter. He made things out of wood."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.4,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "planks",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.2
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "वह बच्चों के लिए एक झूला बना रहा था। ठक! ठक! ठक!",
+        "en": "He was making a swing for the children. Knock! Knock! Knock!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.34,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "thump"
+        }
+      ],
+      "props": [
+        {
+          "what": "planks",
+          "x": 0.6,
+          "y": 0.92,
+          "s": 1.5
+        },
+        {
+          "what": "planks",
+          "x": 0.86,
+          "y": 0.84,
+          "s": 1
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "उसने एक मोटी लकड़ी को आरी से काटा। खर्र! खर्र!",
+        "en": "He cut a thick log with a saw. Khrr! Khrr!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.27,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "saw"
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.66,
+          "y": 0.92,
+          "s": 1.2,
+          "kind": "whole"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर उसने लकड़ी के बीच में एक कील फँसा दी, ताकि लकड़ी खुली रहे।",
+        "en": "Then he pushed a wedge into the middle of the log, so that the split would stay open."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "point"
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.22
+        ],
+        "x": 0.52,
+        "y": 0.68
+      }
+    },
+    {
+      "text": {
+        "hi": "दोपहर हो गई। बंसी बोला, अब मैं खाना खाने जाता हूँ।",
+        "en": "It was noon. Bansi said, Now I am going to eat my lunch."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.34,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "walk",
+          "flip": true,
+          "talk": true,
+          "to": {
+            "x": 0.1,
+            "y": 0.95
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी वहाँ चीकू बंदर आया। उसे हर चीज़ छूने का शौक था।",
+        "en": "Just then Chiku the monkey came along. He loved to touch everything."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.06,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "happy",
+          "to": {
+            "x": 0.25,
+            "y": 0.92
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीकू बोला, अरे वाह! यह क्या है?",
+        "en": "Chiku said, Oh wow! What is this?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.24,
+          "y": 0.92,
+          "s": 1.55,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.4,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "कालू कौआ बोला, चीकू! इसे मत छुओ! यह तुम्हारा काम नहीं है।",
+        "en": "Kalu the crow said, Chiku! Do not touch it! This is not your work."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.2,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "idle"
+        },
+        {
+          "who": "crow",
+          "x": 0.62,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीकू बोला, मैं तो बस देख रहा हूँ! और वह लकड़ी पर बैठ गया।",
+        "en": "Chiku said, I am only looking! And he sat down on the log."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "sit",
+          "flip": true,
+          "tail": "log",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उसकी लंबी पूँछ, लकड़ी के बीच में लटक गई।",
+        "en": "His long tail hung down into the split in the log."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "think"
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "sit",
+          "flip": true,
+          "tail": "log"
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.05,
+          1.4
+        ],
+        "x": 0.62,
+        "y": 0.66
+      }
+    },
+    {
+      "text": {
+        "hi": "चीकू कील को खींचने लगा। ज़ोर लगाओ! और ज़ोर लगाओ!",
+        "en": "Chiku began to pull the wedge. Pull hard! Pull harder!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "sad"
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "pull",
+          "flip": true,
+          "tail": "log",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "wedge"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.05,
+          1.2
+        ],
+        "x": 0.56,
+        "y": 0.62
+      }
+    },
+    {
+      "text": {
+        "hi": "टक! कील बाहर निकल गई, और लकड़ी बंद हो गई!",
+        "en": "Tuk! The wedge came out, and the log snapped shut!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "pop",
+          "flip": true,
+          "tail": "log"
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "shut"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अरे! चीकू की पूँछ फँस गई! बचाओ! बचाओ!",
+        "en": "Oh no! Chiku's tail was stuck! Help! Help!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "sad"
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "stuck",
+          "flip": true,
+          "tail": "log"
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "shut"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.05,
+          1.22
+        ],
+        "x": 0.6,
+        "y": 0.62
+      }
+    },
+    {
+      "text": {
+        "hi": "कालू उड़कर गया, और बंसी को बुला लाया।",
+        "en": "Kalu flew off, and brought Bansi back."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.03,
+          "y": 0.42,
+          "s": 1.2,
+          "action": "fly",
+          "to": {
+            "x": 0.36,
+            "y": 0.36
+          }
+        },
+        {
+          "who": "carpenter",
+          "x": 0,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "run",
+          "to": {
+            "x": 0.24,
+            "y": 0.95
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "stuck",
+          "flip": true,
+          "tail": "log"
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "shut"
+        },
+        {
+          "what": "planks",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बंसी ने कील फिर से लगाई। लकड़ी खुली, और पूँछ बाहर आ गई!",
+        "en": "Bansi put the wedge back in. The log opened, and out came the tail!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.27,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "thump"
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "stuck",
+          "flip": true,
+          "tail": "log",
+          "vanishAt": 0.6
+        },
+        {
+          "who": "monkey",
+          "x": 0.5955729166666667,
+          "y": 0.6687314814814815,
+          "s": 1.25,
+          "action": "happy",
+          "flip": true,
+          "appearAt": 0.6
+        }
+      ],
+      "props": [
+        {
+          "what": "woodlog",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.25,
+          "kind": "fix",
+          "at": 0.4
+        },
+        {
+          "what": "planks",
+          "x": 0.93,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीकू बोला, माफ़ कर दो! मैंने बिना पूछे आपकी चीज़ छुई।",
+        "en": "Chiku said, Please forgive me! I touched your things without asking."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.26,
+          "y": 0.95,
+          "s": 1.25,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.6,
+          "y": 0.92,
+          "s": 1.45,
+          "action": "idle",
+          "flip": true,
+          "talk": true,
+          "tail": "patch"
+        },
+        {
+          "who": "crow",
+          "x": 0.86,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "बंसी हँसकर बोला, कोई बात नहीं! अगली बार पहले पूछ लेना।",
+        "en": "Bansi laughed and said, That is all right! Next time, ask first."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.28,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "laugh",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.62,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true,
+          "tail": "patch"
+        },
+        {
+          "who": "crow",
+          "x": 0.86,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "फिर चीकू ने पूछा, क्या मैं मदद करूँ? और दोनों ने मिलकर काम किया।",
+        "en": "Then Chiku asked, May I help you? And the two of them worked together."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.24,
+          "y": 0.94,
+          "s": 1.2,
+          "action": "thump"
+        },
+        {
+          "who": "monkey",
+          "x": 0.8,
+          "y": 0.92,
+          "s": 1.35,
+          "action": "happy",
+          "flip": true,
+          "tail": "patch",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "planks",
+          "x": 0.5,
+          "y": 0.93,
+          "s": 1.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "झूला तैयार हो गया! चीकू खूब झूला। वाह! कितना मज़ा आया!",
+        "en": "The swing was ready! Chiku swung and swung. Wow! What fun!"
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "carpenter",
+          "x": 0.14,
+          "y": 0.94,
+          "s": 1.15,
+          "action": "happy"
+        },
+        {
+          "who": "crow",
+          "x": 0.88,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "swing",
+          "x": 0.5,
+          "y": 0.93,
+          "s": 1.35,
+          "kind": "chiku"
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? दूसरों की चीज़ छूने से पहले, हमेशा पूछो।",
+        "en": "So children, what did we learn? Always ask before you touch other people's things."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.4,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "idle",
+          "tail": "patch"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "छूने से पहले, पूछो!",
+        "en": "Ask before you touch!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.4,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "wave",
+          "tail": "patch"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep14-monkey-wedge/hi/ep14-monkey-wedge-hi.mp4",
+      "thumb": "kids/episodes/ep14-monkey-wedge/hi/thumb.png",
+      "sheet": "kids/episodes/ep14-monkey-wedge/hi/sheet.jpg",
+      "seconds": 110,
+      "status": "uploaded",
+      "url": "https://youtu.be/Uwx_s5MiZ1Y",
+      "visibility": "public"
+    }
+  }
+}

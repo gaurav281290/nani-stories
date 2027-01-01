@@ -1,0 +1,998 @@
+{
+  "slug": "ep15-sparrow-elephant",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Sparrow and the Elephant",
+    "hi": "गौरैया और हाथी"
+  },
+  "thumbTitle": {
+    "en": "The Sparrow and the Elephant",
+    "hi": "गौरैया और हाथी"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), the sparrow and the elephant. Softened: no eggs are lost, the elephant is only stuck in mud, says sorry, is helped out and puts the nest back.",
+  "musicSeed": 151,
+  "thumbScene": "sparrowelephant",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी छोटी गौरैया और बड़े हाथी की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of the little sparrow and the big elephant!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक पेड़ पर चिंकी गौरैया का घोंसला था। उसमें तीन अंडे थे।",
+        "en": "In a tree was the nest of Chinky the sparrow. There were three eggs in it."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.55,
+          "y": 0.468,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.15,
+          1.45
+        ],
+        "x": 0.48,
+        "y": 0.4
+      }
+    },
+    {
+      "text": {
+        "hi": "एक दिन वहाँ भोलू हाथी आया। धम! धम! धम!",
+        "en": "One day Bholu the elephant came there. Thump! Thump! Thump!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.55,
+          "y": 0.468,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "elephant",
+          "x": 1.05,
+          "y": 0.9,
+          "s": 1.05,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.76,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        },
+        {
+          "what": "dust",
+          "x": 0.85,
+          "y": 0.9,
+          "s": 0.8
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "भोलू पेड़ से अपनी पीठ रगड़ने लगा। पेड़ ज़ोर से हिलने लगा!",
+        "en": "Bholu began to rub his back on the tree. The tree began to shake hard!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.475,
+          "y": 0.9,
+          "s": 0.92,
+          "action": "happy"
+        },
+        {
+          "who": "sparrow",
+          "x": 0.72,
+          "y": 0.36,
+          "s": 1.6,
+          "action": "fly",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs",
+          "shake": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चिंकी बोली, रुको भाई! मेरा घर गिर जाएगा!",
+        "en": "Chinky said, Stop, brother! My home will fall down!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.475,
+          "y": 0.9,
+          "s": 0.92,
+          "action": "idle"
+        },
+        {
+          "who": "sparrow",
+          "x": 0.75,
+          "y": 0.52,
+          "s": 2,
+          "action": "fly",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs",
+          "shake": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर भोलू नहीं रुका। घोंसला नीचे घास पर गिर गया!",
+        "en": "But Bholu did not stop. The nest fell down onto the grass!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.78,
+          "y": 0.9,
+          "s": 0.95,
+          "action": "walk",
+          "to": {
+            "x": 1.02,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "sparrow",
+          "x": 0.62,
+          "y": 0.38,
+          "s": 1.6,
+          "action": "fly",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "none"
+        },
+        {
+          "what": "nest",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 0.95,
+          "kind": "eggs",
+          "fallFrom": 0.47,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अंडे तो बच गए, पर चिंकी रोने लगी।",
+        "en": "The eggs were safe, but Chinky began to cry."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.7,
+          "y": 0.84,
+          "s": 2.2,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "none"
+        },
+        {
+          "what": "nest",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1.1,
+          "kind": "eggs"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.05,
+          1.25
+        ],
+        "x": 0.58,
+        "y": 0.8
+      }
+    },
+    {
+      "text": {
+        "hi": "तभी उसका दोस्त कठफोड़वा आया। बोला, मत रो! हम मदद करेंगे।",
+        "en": "Then her friend the woodpecker came. He said, Do not cry! We will help you."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.3,
+          "y": 0.87,
+          "s": 2.1,
+          "action": "idle"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.75,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nest",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1,
+          "kind": "eggs"
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उन्होंने मक्खी और मेंढक को भी बुलाया। चार छोटे दोस्त!",
+        "en": "They called the fly and the frog too. Four little friends!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.15,
+          "y": 0.87,
+          "s": 2,
+          "action": "happy"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.37,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "happy"
+        },
+        {
+          "who": "fly",
+          "x": 0.58,
+          "y": 0.6,
+          "s": 1.7,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "frog",
+          "x": 0.8,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "मेंढक बोला, मेरे पास एक तरकीब है!",
+        "en": "The frog said, I have an idea!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.17,
+          "y": 0.87,
+          "s": 1.9,
+          "action": "idle"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.83,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "idle",
+          "flip": true
+        },
+        {
+          "who": "fly",
+          "x": 0.68,
+          "y": 0.5,
+          "s": 1.5,
+          "action": "idle",
+          "flip": true
+        },
+        {
+          "who": "frog",
+          "x": 0.48,
+          "y": 0.88,
+          "s": 2,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bulb",
+          "x": 0.48,
+          "y": 0.4,
+          "s": 1.1,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मक्खी ने भोलू के कान में गाना गाया। भिन! भिन! भिन!",
+        "en": "The fly sang a song in Bholu's ear. Bhin! Bhin! Bhin!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.56,
+          "y": 0.92,
+          "s": 1.25,
+          "action": "doze"
+        },
+        {
+          "who": "fly",
+          "x": 0.47,
+          "y": 0.42,
+          "s": 1.7,
+          "action": "sing"
+        }
+      ],
+      "props": [
+        {
+          "what": "notes",
+          "x": 0.36,
+          "y": 0.34,
+          "s": 1.1
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "कठफोड़वा ने ताल दी। ठक! ठक! ठक! भोलू आँखें बंद करके नाचने लगा।",
+        "en": "The woodpecker kept the beat. Tuk! Tuk! Tuk! Bholu shut his eyes and began to dance."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "woodpecker",
+          "x": 0.415,
+          "y": 0.75,
+          "s": 1.4,
+          "action": "peck",
+          "flip": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1,
+          "action": "doze",
+          "to": {
+            "x": 0.74,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "fly",
+          "x": 0.6,
+          "y": 0.47,
+          "s": 1.2,
+          "action": "sing"
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "none"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कीचड़ के पास बैठा मेंढक बोला, भोलू भाई, इधर आओ!",
+        "en": "The frog, sitting beside the mud, said, Brother Bholu, come this way!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.17,
+          "y": 0.88,
+          "s": 0.95,
+          "action": "doze"
+        },
+        {
+          "who": "frog",
+          "x": 0.88,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "croak",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mudpit",
+          "x": 0.6,
+          "y": 0.84,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू समझा, वहाँ ठंडा पानी है। वह आगे चला।",
+        "en": "Bholu thought there was cool water. He walked on."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.12,
+          "y": 0.88,
+          "s": 0.95,
+          "action": "doze",
+          "to": {
+            "x": 0.3,
+            "y": 0.88
+          }
+        },
+        {
+          "who": "frog",
+          "x": 0.88,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "croak"
+        }
+      ],
+      "props": [
+        {
+          "what": "mudpit",
+          "x": 0.6,
+          "y": 0.84,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "छपाक! भोलू कीचड़ में फँस गया!",
+        "en": "Splash! Bholu got stuck in the mud!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1,
+          "action": "scared"
+        },
+        {
+          "who": "frog",
+          "x": 0.14,
+          "y": 0.92,
+          "s": 1.4,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05,
+          "kind": "front",
+          "top": true
+        },
+        {
+          "what": "mudsplash",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.1,
+          "at": 0.08,
+          "top": true
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "चिंकी बोली, हम छोटे हैं, पर हमारा घर हमें बहुत प्यारा है।",
+        "en": "Chinky said, We are small, but we love our home very much."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1,
+          "action": "sad",
+          "flip": true
+        },
+        {
+          "who": "sparrow",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 2.4,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05,
+          "kind": "front",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू बोला, माफ़ कर दो! अब मैं पेड़ नहीं हिलाऊँगा।",
+        "en": "Bholu said, Please forgive me! I will not shake the tree any more."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1,
+          "action": "sad",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "sparrow",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 2.2,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05,
+          "kind": "front",
+          "top": true
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.15
+        ],
+        "x": 0.45,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "दोस्तों ने डालियाँ बिछाईं, और भोलू बाहर आ गया!",
+        "en": "The friends laid down branches, and Bholu came out!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.6,
+          "y": 0.86,
+          "s": 1,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.36,
+            "y": 0.88
+          }
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.9,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "sparrow",
+          "x": 0.12,
+          "y": 0.9,
+          "s": 1.8,
+          "action": "happy"
+        },
+        {
+          "who": "fly",
+          "x": 0.62,
+          "y": 0.4,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "mudpit",
+          "x": 0.62,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "branches",
+          "x": 0.66,
+          "y": 0.76,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू ने अपनी सूँड से घोंसला वापस पेड़ पर रख दिया।",
+        "en": "With his trunk, Bholu put the nest back in the tree."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.63,
+          "y": 0.9,
+          "s": 1,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "sparrow",
+          "x": 0.83,
+          "y": 0.36,
+          "s": 1.6,
+          "action": "fly",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "eggs"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर अंडों से तीन नन्हे बच्चे निकले। चीं! चीं! चीं!",
+        "en": "Then three tiny chicks came out of the eggs. Cheep! Cheep! Cheep!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.55,
+          "y": 0.468,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "elephant",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 0.95,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 0.98,
+          "kind": "sparrowchicks"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.05,
+          1.25
+        ],
+        "x": 0.5,
+        "y": 0.45
+      },
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? छोटे दोस्त मिलकर बड़ा काम कर सकते हैं।",
+        "en": "So children, what did we learn? Little friends can do big things together."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "sparrow",
+          "x": 0.64,
+          "y": 0.83,
+          "s": 1.7,
+          "action": "idle",
+          "flip": true
+        },
+        {
+          "who": "frog",
+          "x": 0.82,
+          "y": 0.83,
+          "s": 1.1,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "मिलकर काम, मुश्किल आसान!",
+        "en": "Together we can!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.36,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "sparrow",
+          "x": 0.64,
+          "y": 0.83,
+          "s": 1.7,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "frog",
+          "x": 0.82,
+          "y": 0.83,
+          "s": 1.1,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep15-sparrow-elephant/hi/ep15-sparrow-elephant-hi.mp4",
+      "thumb": "kids/episodes/ep15-sparrow-elephant/hi/thumb.png",
+      "sheet": "kids/episodes/ep15-sparrow-elephant/hi/sheet.jpg",
+      "seconds": 110,
+      "status": "uploaded",
+      "url": "https://youtu.be/IFgo7yO8huU",
+      "visibility": "public"
+    }
+  }
+}

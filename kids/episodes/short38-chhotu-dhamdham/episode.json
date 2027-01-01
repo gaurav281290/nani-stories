@@ -1,0 +1,288 @@
+{
+ "slug": "short38-chhotu-dhamdham",
+ "format": "short",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Count the drum beats!",
+  "hi": "ढोलक की ढम ढम गिनो!"
+ },
+ "thumbTitle": {
+  "en": "Count with Chhotu!",
+  "hi": "छोटू के साथ गिनो!"
+ },
+ "source": "Original counting Short based on our retelling of the Indian folk tale Lambikin (Jacobs 1892, public domain).",
+ "musicSeed": 383,
+ "thumbScene": "drumcount",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते! मैं हूँ छोटू मेमना। यह है मेरी ढोलक! चलो, ढम ढम गिनें!",
+    "en": "Namaste! I am Chhotu the lamb. This is my drum! Let's count the dums!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.5,
+     "y": 0.96,
+     "s": 2.66,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.7
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "ढम! एक बार! एक!",
+    "en": "Dum! One time! One!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.5,
+     "y": 0.96,
+     "s": 2.66,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.7,
+     "beatsEnd": [
+      0.2
+     ],
+     "beats": [
+      2.24
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      1,
+      1
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 3.1
+  },
+  {
+   "text": {
+    "hi": "ढम ढम! दो बार! एक, दो!",
+    "en": "Dum dum! Two times! One, two!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.5,
+     "y": 0.96,
+     "s": 2.66,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.7,
+     "beatsEnd": [
+      0.2,
+      0.7
+     ],
+     "beats": [
+      2.19,
+      2.69
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      2,
+      2
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 3.6
+  },
+  {
+   "text": {
+    "hi": "ढम ढम ढम! तीन बार! एक, दो, तीन!",
+    "en": "Dum dum dum! Three times! One, two, three!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.5,
+     "y": 0.96,
+     "s": 2.66,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.7,
+     "beatsEnd": [
+      0.2,
+      0.7,
+      1.2
+     ],
+     "beats": [
+      4.17,
+      4.67,
+      5.17
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      3,
+      3
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 4.1
+  },
+  {
+   "text": {
+    "hi": "और चार! एक, दो, तीन, चार! वाह!",
+    "en": "And four! One, two, three, four! Wow!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sheep",
+     "x": 0.5,
+     "y": 0.96,
+     "s": 2.66,
+     "action": "happy",
+     "kind": "lamb",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "drum",
+     "x": 0.5,
+     "y": 0.68,
+     "s": 1.7,
+     "beatsEnd": [
+      0.2,
+      0.7,
+      1.2,
+      1.7
+     ],
+     "beats": [
+      3.77,
+      4.27,
+      4.77,
+      5.27
+     ]
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.2,
+     "n": [
+      4,
+      4
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "sparkles",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 1.2,
+     "at": 0.5
+    }
+   ],
+   "minSec": 4.6
+  },
+  {
+   "text": {
+    "hi": "छोटू ढोलक में बैठकर, घर कैसे पहुँचा? पूरी कहानी नानी के साथ देखो!",
+    "en": "How did Chhotu get home sitting in a drum? Watch the full story with Nani!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.3,
+     "y": 0.97,
+     "s": 1.3,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "sheep",
+     "x": 0.72,
+     "y": 0.9,
+     "s": 1.8,
+     "action": "happy",
+     "kind": "lamb",
+     "flip": true
+    }
+   ],
+   "props": [],
+   "minSec": 5
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/short38-chhotu-dhamdham/hi/short38-chhotu-dhamdham-hi.mp4",
+   "thumb": "kids/episodes/short38-chhotu-dhamdham/hi/thumb.png",
+   "sheet": "kids/episodes/short38-chhotu-dhamdham/hi/sheet.jpg",
+   "seconds": 33,
+   "status": "uploaded",
+   "url": "https://youtube.com/shorts/GM8kDYuulxM",
+   "visibility": "public"
+  }
+ }
+}

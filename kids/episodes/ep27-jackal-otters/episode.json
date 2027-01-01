@@ -1,0 +1,1001 @@
+{
+  "slug": "ep27-jackal-otters",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Jackal and the Otters",
+    "hi": "सियार और ऊदबिलाव"
+  },
+  "thumbTitle": {
+    "en": "Whose watermelon?",
+    "hi": "तरबूज़ किसका?"
+  },
+  "source": "Retold in our own words from the public-domain Dabbhapuppha Jataka (Cowell 1895-1907), no. 400. Softened: the otters find a floating watermelon instead of catching a fish; the jackal keeps the juicy middle and runs off, and next time the otters share fairly.",
+  "musicSeed": 271,
+  "thumbScene": "otters",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी दो ऊदबिलाव भाइयों की कहानी। छपक और डुबकी!",
+        "en": "Namaste, children! Today Nani will tell a story of two otter brothers: Chhapak and Dubki!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक नदी में छपक और डुबकी रहते थे। दिन भर पानी में खेलते थे। छप छप!",
+        "en": "Chhapak and Dubki lived in a river. They played in the water all day. Splash splash!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.5,
+          "y": 0.76,
+          "s": 1.38,
+          "action": "swim",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.78,
+          "y": 0.88,
+          "s": 1.38,
+          "action": "swim",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन नदी में एक बड़ा सा तरबूज़ बहता हुआ आया। वाह, कितना बड़ा!",
+        "en": "One day a big watermelon came floating down the river. Wow, so big!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.48,
+          "y": 0.78,
+          "s": 1.38,
+          "action": "swim",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "swim",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "melon",
+          "x": 0.68,
+          "y": 0.86,
+          "s": 1.1,
+          "kind": "float"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दोनों ने मिलकर उसे धक्का दिया, और किनारे पर ले आए। हैया हो!",
+        "en": "Together they pushed it and brought it to the bank. Heave ho!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.31,
+          "y": 0.84,
+          "s": 1.2,
+          "action": "push",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.69,
+          "y": 0.84,
+          "s": 1.2,
+          "action": "push",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1.1,
+          "kind": "whole"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पर फिर झगड़ा शुरू हो गया। छपक बोला, मैंने इसे पहले देखा, यह मेरा है!",
+        "en": "But then a quarrel began. Chhapak said, I saw it first, it is mine!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "angry",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.8,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "angry",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1,
+          "kind": "whole"
+        },
+        {
+          "what": "squabble",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "डुबकी बोला, नहीं! मैंने ज़्यादा धक्का दिया, यह मेरा है!",
+        "en": "Dubki said, No! I pushed harder, it is mine!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.2,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "angry",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.8,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "angry",
+          "kind": "b",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 1,
+          "kind": "whole"
+        },
+        {
+          "what": "squabble",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी वहाँ एक चालाक सियार आया। उसने पूछा, क्या हुआ, बच्चों?",
+        "en": "Just then a clever jackal came by. He asked, What happened, children?"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "b",
+          "flip": true
+        },
+        {
+          "who": "jackal",
+          "x": 1.15,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.5,
+            "y": 0.8
+          },
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "whole",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दोनों बोले, सियार मामा, आप ही बताओ, यह तरबूज़ किसका है?",
+        "en": "Both said, Uncle Jackal, you tell us, whose watermelon is this?"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "point",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "point",
+          "kind": "b",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "whole",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सियार ने सोचा, हम्म! फिर मुस्कुराकर बोला, मैं तुम्हारा फ़ैसला करूँगा।",
+        "en": "The jackal thought, Hmm! Then he smiled and said, I will settle it for you."
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "b",
+          "flip": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "think",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "whole",
+          "top": true
+        },
+        {
+          "what": "bulb",
+          "x": 0.6,
+          "y": 0.38,
+          "s": 1.1,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उसने तरबूज़ के तीन टुकड़े किए। खट! खट!",
+        "en": "He cut the watermelon into three pieces. Chop! Chop!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "think",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "think",
+          "kind": "b",
+          "flip": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "cut",
+          "top": true,
+          "at": 0.3
+        },
+        {
+          "what": "chop",
+          "x": 0.42,
+          "y": 0.72,
+          "s": 1,
+          "at": 0.3,
+          "top": true
+        },
+        {
+          "what": "chop",
+          "x": 0.58,
+          "y": 0.72,
+          "s": 1,
+          "at": 0.5,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक छोटा सा सिरा, उसने छपक को दिया।",
+        "en": "He gave one small end piece to Chhapak."
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "a",
+          "hold": "end"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "b",
+          "flip": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "middle",
+          "top": true
+        },
+        {
+          "what": "melon",
+          "x": 0.64,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "end",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दूसरा छोटा सिरा, उसने डुबकी को दिया।",
+        "en": "He gave the other small end piece to Dubki."
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "a",
+          "hold": "end"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "b",
+          "flip": true,
+          "hold": "end"
+        },
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 0.9,
+          "kind": "middle",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और बीच का बड़ा, मीठा, रसीला टुकड़ा? सियार बोला, यह मेरी फ़ीस है!",
+        "en": "And the big, sweet, juicy middle piece? The jackal said, This is my fee!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "a",
+          "hold": "end"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "b",
+          "flip": true,
+          "hold": "end"
+        },
+        {
+          "who": "jackal",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "laugh",
+          "flip": true,
+          "hold": "middle",
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "और सियार हँसता हुआ भाग गया। हा हा हा!",
+        "en": "And the jackal ran away laughing. Ha ha ha!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "a",
+          "hold": "end"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "b",
+          "flip": true,
+          "hold": "end"
+        },
+        {
+          "who": "jackal",
+          "x": 0.42,
+          "y": 0.8,
+          "s": 1.3,
+          "action": "run",
+          "hold": "middle",
+          "to": {
+            "x": 1.12,
+            "y": 0.8
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "छपक और डुबकी ने अपने टुकड़े देखे। अरे! हमें तो बस छिलका मिला।",
+        "en": "Chhapak and Dubki looked at their pieces. Oh! We only got the peel."
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.34,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "a",
+          "hold": "end",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.66,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "b",
+          "flip": true,
+          "hold": "end"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "डुबकी बोला, अगर हम झगड़ते नहीं, तो पूरा तरबूज़ हमारा होता।",
+        "en": "Dubki said, If we had not quarrelled, the whole watermelon would have been ours."
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.34,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.66,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "think",
+          "kind": "b",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bulb",
+          "x": 0.74,
+          "y": 0.3,
+          "s": 1.1,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अगले दिन नदी में फिर एक तरबूज़ आया। इस बार दोनों मुस्कुराए।",
+        "en": "The next day another watermelon came down the river. This time they both smiled."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.48,
+          "y": 0.78,
+          "s": 1.38,
+          "action": "swim",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.9,
+          "s": 1.25,
+          "action": "swim",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.33,
+          "y": 0.97,
+          "s": 0.9
+        },
+        {
+          "what": "reeds",
+          "x": 0.95,
+          "y": 0.99,
+          "s": 1
+        },
+        {
+          "what": "melon",
+          "x": 0.68,
+          "y": 0.86,
+          "s": 1.1,
+          "kind": "float"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उन्होंने उसे बीच से आधा आधा बाँटा। एक तुम्हारा, एक मेरा। बराबर!",
+        "en": "They shared it half and half, right down the middle. One for you, one for me. Equal!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.14,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "happy",
+          "kind": "a",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.86,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "happy",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "melon",
+          "x": 0.37,
+          "y": 0.8,
+          "s": 1,
+          "kind": "half"
+        },
+        {
+          "what": "melon",
+          "x": 0.63,
+          "y": 0.8,
+          "s": 1,
+          "kind": "half"
+        },
+        {
+          "what": "chop",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1,
+          "at": 0.1
+        },
+        {
+          "what": "fairbadge",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 1.2,
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और दोनों ने मिलकर खाया। मीठा मीठा! चप चप!",
+        "en": "And they ate it together. Sweet, sweet! Munch munch!"
+      },
+      "bg": "bank",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "otter",
+          "x": 0.36,
+          "y": 0.95,
+          "s": 1.5,
+          "action": "eat",
+          "kind": "a",
+          "hold": "half"
+        },
+        {
+          "who": "otter",
+          "x": 0.64,
+          "y": 0.95,
+          "s": 1.5,
+          "action": "eat",
+          "kind": "b",
+          "flip": true,
+          "hold": "half"
+        }
+      ],
+      "props": [
+        {
+          "what": "hearts",
+          "x": 0.5,
+          "y": 0.35,
+          "s": 1.2,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? झगड़ा मत करो, मिलकर बराबर बाँटो!",
+        "en": "So children, what did we learn? Don't quarrel, share fairly together!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.2,
+          "action": "happy",
+          "kind": "a",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "मिलकर बाँटो!",
+        "en": "Share fairly!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज अपनी चीज़ें दोस्तों के साथ बाँटना।",
+        "en": "Bye-bye, children! Share your things with your friends today."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "otter",
+          "x": 0.56,
+          "y": 0.95,
+          "s": 1,
+          "action": "happy",
+          "kind": "a"
+        },
+        {
+          "who": "otter",
+          "x": 0.82,
+          "y": 0.95,
+          "s": 1,
+          "action": "happy",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep27-jackal-otters/hi/ep27-jackal-otters-hi.mp4",
+      "thumb": "kids/episodes/ep27-jackal-otters/hi/thumb.png",
+      "sheet": "kids/episodes/ep27-jackal-otters/hi/sheet.jpg",
+      "seconds": 113,
+      "status": "uploaded",
+      "url": "https://youtu.be/YxeAzQmkBQI",
+      "visibility": "public"
+    }
+  }
+}

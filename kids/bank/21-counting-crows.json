@@ -1,0 +1,32 @@
+{
+  "name": "counting-crows",
+  "title": {"hi": "कितने कौए?", "en": "How Many Crows?"},
+  "emoji": "🐦‍⬛",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the Indian folk riddle of counting the crows, told in the Akbar-Birbal and Gopal Bhand tales (traditional oral folklore, public domain), here with an unnamed raja and clever Gopal.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चतुर गोपाल और कौओं की गिनती की मज़ेदार कहानी।", "en": "Namaste, children! Today Nani will tell a funny story about clever Gopal and counting crows."},
+  "scenes": [
+    {"hi": "एक राज्य में, एक हँसमुख राजा रहते थे। उनके दरबार में था, चतुर गोपाल।", "en": "In a kingdom lived a cheerful king. In his court was clever Gopal.", "bg": "garden", "a": [["raja", "happy"], ["gopal", "happy"]], "p": ["palace"]},
+    {"hi": "एक दिन राजा बाग़ में घूम रहे थे। ऊपर बहुत सारे कौए उड़ रहे थे। काँव काँव!", "en": "One day the king was walking in the garden. Lots of crows were flying above. Caw caw!", "bg": "garden", "a": [["raja", "walk"], ["crow", "fly"]]},
+    {"hi": "राजा ने सोचा: हमारे शहर में, कितने कौए होंगे?", "en": "The king wondered: How many crows are there in our city?", "bg": "garden", "a": [["raja", "think"]], "p": [["thinkbubble", "q"]], "zoom": true},
+    {"hi": "राजा ने पूछा: गोपाल! बताओ, हमारे शहर में कितने कौए हैं?", "en": "The king asked: Gopal! Tell me, how many crows are there in our city?", "bg": "room", "a": [["raja", "point"], ["gopal", "surprised"]]},
+    {"hi": "मंत्री जी बोले: इतने सारे कौए, कोई कैसे गिन सकता है?", "en": "The minister said: How can anyone count so many crows?", "bg": "room", "a": [["mantri", "point"], ["raja", "think"]]},
+    {"hi": "गोपाल ने थोड़ा सोचा। हम्म! फिर बोला: महाराज, मुझे एक दिन दीजिए।", "en": "Gopal thought for a bit. Hmm! Then he said: Your Majesty, please give me one day.", "bg": "room", "a": [["gopal", "think"], ["raja", "happy"]]},
+    {"hi": "गोपाल पूरे दिन घूमता रहा। छत पर कौए, पेड़ पर कौए! काँव काँव!", "en": "Gopal walked about all day. Crows on the roofs, crows in the trees! Caw caw!", "bg": "village", "a": [["gopal", "walk"], ["crow", "hop"]]},
+    {"hi": "अगले दिन गोपाल बोला: महाराज, शहर में नौ हज़ार नौ सौ निन्यानवे कौए हैं!", "en": "The next day Gopal said: Your Majesty, there are nine thousand nine hundred and ninety-nine crows in the city!", "bg": "room", "a": [["gopal", "happy"], ["raja", "surprised"]], "zoom": true},
+    {"hi": "राजा बोले: अगर गिनती में कम निकले, तो?", "en": "The king said: And if we count fewer, then what?", "bg": "room", "a": [["raja", "think"], ["gopal", "happy"]]},
+    {"hi": "गोपाल बोला: तो समझिए, कुछ कौए अपनी नानी के घर गए हैं! काँव काँव!", "en": "Gopal said: Then some crows have gone to visit their grandma! Caw caw!", "bg": "room", "a": [["gopal", "laugh"], ["raja", "surprised"]]},
+    {"hi": "राजा बोले: और अगर ज़्यादा निकले, तो?", "en": "The king said: And if we count more, then what?", "bg": "room", "a": [["raja", "think"], ["gopal", "happy"]]},
+    {"hi": "गोपाल बोला: तो समझिए, कुछ कौओं के मेहमान, दूसरे शहर से आए हैं!", "en": "Gopal said: Then some crows have guests visiting from another city!", "bg": "room", "a": [["gopal", "laugh"], ["crow", "happy"]], "zoom": true},
+    {"hi": "राजा ज़ोर से हँस पड़े। हा हा हा! वाह गोपाल, वाह!", "en": "The king burst out laughing. Ha ha ha! Well done, Gopal, well done!", "bg": "room", "a": [["raja", "happy"], ["gopal", "laugh"]]},
+    {"hi": "बाहर पेड़ पर, कालू कौआ भी बोला: काँव काँव! चतुर गोपाल!", "en": "Outside, in the tree, Kalu the crow called too: Caw caw! Clever Gopal!", "bg": "garden", "a": [["crow", "happy"], ["gopal", "laugh"]]},
+    {"hi": "राजा ने गोपाल को, इनाम में सिक्कों की थैली दी। चतुर गोपाल, सबका प्यारा!", "en": "The king gave Gopal a bag of coins as a reward. Clever Gopal, everyone's favourite!", "bg": "garden", "a": [["raja", "happy"], ["gopal", "happy"]], "p": ["coinbag"]}
+  ],
+  "moral": {"hi": "तेज़ दिमाग़ और मीठी बात से, सबके चेहरे पर मुस्कान आती है।", "en": "A quick mind and kind words make everyone smile."},
+  "card": {"hi": "सोचो, और मुस्कुराओ!", "en": "Think, and smile!"},
+  "describe": "राजा पूछते हैं: हमारे शहर में कितने कौए हैं? चतुर गोपाल का मज़ेदार जवाब सुनकर सब हँस पड़ते हैं! देखो नानी की कहानी में।",
+  "tags": ["कितने कौए", "how many crows story hindi", "chatur gopal ki kahani", "akbar birbal style story", "funny riddle story for kids"],
+  "thumb": 9,
+  "short": {"host": "gopal", "name": {"hi": "गोपाल", "en": "Gopal"}, "bg": "garden", "count": "doverow", "upto": 4,
+            "sound": "वाह वाह!", "end": {"hi": "शहर में कितने कौए हैं? गोपाल का जवाब, पूरी कहानी में नानी के साथ देखो!", "en": "How many crows are in the city? Hear Gopal's answer in the full story with Nani!"}}
+}

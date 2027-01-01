@@ -1,0 +1,204 @@
+# Art kit for bank stories (made by kids/pipeline/kit_list.py, do not edit by hand)
+
+Places (bg): bank, field, forest, garden, pond, river, room, sky, village  ·  moods: cold, day, evening, hot, night
+
+## Characters: who → actions (kinds)
+
+- **akku**: dangle, happy, idle, laugh, magic, read, run, sorry, surprised, walk
+- **ant**: give, happy, idle, point, sad, think, walk, wave
+- **baba**: happy, sorry, surprised, think, walk
+- **bakku**: dangle, happy, idle, laugh, magic, read, run, sorry, surprised, walk
+- **camel**: eat, happy, idle, roll, run, sad, sly, think, wade
+- **carpenter**: happy, idle, laugh, point, run, saw, thump, walk
+- **carttrain**: idle, roll
+- **chandamama**: happy, idle
+- **cotpandit**: kick, lie, sleep
+- **cow**: eat, happy, idle, moo, sad, walk
+- **crab**: happy, idle, scared, snip, think, wave
+- **croc**: eat, idle, laugh, sad, swim
+- **crocwife**: idle
+- **crow**: drink, fly, happy, hop, idle, sad, think  (kinds: dirty)
+- **deenu**: happy, idle, laugh, point, surprised, think, walk
+- **deer**: happy, idle, kind, run, sad, scared, walk  (kinds: herd, doe, king, fawn)
+- **dholak**: bump, idle, roll  (kinds: closed, lamb)
+- **dog**: happy, idle, sad, walk
+- **donkey**: eat, happy, idle, proud, sad, scared, sing, sleep, walk
+- **dove**: fly, happy, idle, peck, sad, scared, talk, think
+- **elephant**: doze, feed, happy, idle, nap, sad, scared, struggle, swing, think, trumpet, walk
+- **farmer**: happy, idle, laugh, point, run, sad, sorry, surprised, think, walk
+- **fish**: jump, peek, peekhappy, peeksad, peekscared, swim
+- **flight**: angry, carry, empty, oops
+- **flock**: carry, free
+- **fly**: happy, idle, sing
+- **fox**: angry, happy, idle, laugh, proud, sad, think, walk, wave
+- **frog**: croak, happy, idle, wave
+- **goat**: bleat, happy, sad
+- **goose**: fly, happy, idle, sad, talk, think, walk, worried
+- **gopal**: happy, laugh, sorry, surprised, think, walk
+- **grasshopper**: bow, cold, dance, happy, idle, knock, laugh, sad, sing, think, wave
+- **guard**: idle, point, run, surprised, thump, walk
+- **guard2**: run, surprised, thump
+- **gudiya**: happy, idle, point, stop, surprised
+- **hare**: bow, happy, hop, idle, laugh, offer, run, sad, scared, sit, sleep, think, throw, walk, wave
+- **heron**: cry, fly, flylaugh, flyscared, happy, idle, sad, sly
+- **hunter**: happy, run, sneak, surprised, tired, walk
+- **jackal**: angry, drum, happy, howl, idle, laugh, proud, run, sad, scared, think, walk  (kinds: wet)
+- **jackalswim**: swim
+- **kajri**: fly, happy, idle, sad
+- **kamla**: grab, happy, hold, idle, point, sad, sorry, stop, surprised, think
+- **kumhar**: happy, idle, point
+- **lion**: angry, idle, look, roar, sad, sleep, up, walk, wet, yawn
+- **liongape**: gape, happy, ok
+- **mantri**: point
+- **monkey**: happy, idle, jump, laugh, point, pop, pull, ride, sad, scared, sit, stuck, surprised, think, throw, walk, wave
+- **moti**: eat, happy, idle, led, run, sad, sleep, walk
+- **mouse**: happy, idle, nibble, run, sad, think, walk, wave
+- **musafir**: happy, idle, sorry, walk  (kinds: wrap, flap, tight, hot, off)
+- **nandi**: eat, happy, idle, proud, pull, refuse, sad, walk
+- **otter**: angry, eat, happy, idle, point, push, sad, swim, think  (kinds: a, b)
+- **pandit**: dance, happy, hug, idle, laugh, point, reach, read, run, sad, sorry, surprised, think, walk  (kinds: flour)
+- **pawan**: blow, huff, idle, laugh, proud, sad, think, tired
+- **quail**: angry, fly, happy, idle, peck, sad, scared, think, walk  (kinds: chinu, a, minu, b, king, titar)
+- **quailflock**: carry, free
+- **raja**: happy, point, sorry, surprised, think, walk
+- **ramu**: happy, idle, point, reach, run, sorry, surprised, think, walk
+- **rani**: happy, idle, point, surprised
+- **seth**: happy, idle, laugh, point, sorry, surprised, think
+- **sheep**: eat, happy, idle, run, scared, think, walk  (kinds: lamb, granny)
+- **snake**: angry, flee, idle, laugh, scared, slither, tall
+- **sonu**: dangle, danglepoint, happy, idle, reach, surprised, think, walk
+- **sparrow**: fly, happy, idle, sad
+- **suraj**: happy, idle, proud, shine
+- **swan**: fly, give, happy, idle, sad, scared  (kinds: white)
+- **thug**: happy, laugh, point, run, sneak, sorry, surprised  (kinds: a, b, c)
+- **tiger**: angry, beg, happy, idle, laugh, roar, sad, sorry, surprised, think, walk
+- **tikku**: dangle, happy, idle, laugh, magic, point, read, run, sorry, surprised, walk
+- **tortoise**: fall, happy, idle, nod, sad, swim, talk, walk
+- **wolf**: angry, howl, run, scared, think, walk
+- **woodpecker**: fly, happy, idle, peck
+
+## Story props (at most one per scene): what (kinds)
+
+- anthill (closed)
+- antler
+- banyan
+- basket
+- bigbubble (bird, cow, mice, scale)
+- bignet (shake)
+- bone
+- bonebowl
+- bonewish
+- branches
+- brokenburrow
+- bubble (both, dog, goat)
+- bulb
+- bunting
+- burrow
+- cage (closed, closing, open, opening)
+- carrot
+- chop
+- clay
+- cleanbadge
+- coinbag
+- coinbubble
+- coldwind
+- cucumber
+- cucumbers
+- dinnerrock
+- dogreflect (bone, drop, none)
+- dreamframe
+- drum
+- drumtree (wind)
+- dust
+- eggbubble
+- eggnest (empty)
+- fairbadge (fair, unfair)
+- farbank
+- feather
+- featherbubble
+- featherfall
+- featherheap (gold>white, white)
+- finishline
+- flourpot (broken, empty, fall, full, hang)
+- foodtable
+- goldegg
+- grainpile
+- grains
+- grapes
+- grapevine
+- grapewish
+- grass
+- grassbed
+- haremoon (plain)
+- hearts
+- hundredsign
+- jamuntree
+- jeweltable (necklace)
+- khichdi (full)
+- leafplates
+- logbridge
+- mango (float)
+- mangotree
+- matka (water)
+- medal
+- melon (cut, end, float, half, middle, whole)
+- miniroti
+- monkeybridge (tired)
+- mudpit (front)
+- mudsplash
+- necklace
+- nest (eggs, none)
+- nesttree (chicks, eggs, empty, none, none|loot, sparrowchicks)
+- net (over, spread, torn)
+- netbush
+- noisebubble
+- notes
+- palace
+- pebbles
+- pen (open)
+- planks
+- pot
+- potterwheel (clay>pot, empty, pot)
+- ricetub (spill)
+- rock
+- sapling (bush, seed, small, sprout)
+- scale (cow|sparrow, feather|pot, mango|weight, stone|leaf, watermelon|flower)
+- seed
+- shawl
+- sheepfold
+- shoutbubble (wolf)
+- soundwaves
+- sparkles
+- speedbadge (fast, slow)
+- splash
+- squabble
+- stable
+- stick
+- stonelion (broken, broken>stone, colour, plinth, stone, stone>colour)
+- sugarcane
+- swing (chiku)
+- thinkbubble (dry, lake, q)
+- tree (dry)
+- vat
+- well
+- wellview (reflect, roar, wet)
+- wheat (bare)
+- woodlog (fix, shut, wedge, whole)
+
+## Things a Short can count (short.count)
+
+- potrow: घड़ा / घड़े (pot / pots)
+- canerow: गन्ना / गन्ने (sugarcane / sugarcanes)
+- cloudrow: बादल / बादल (cloud / clouds)
+- rotiplate: रोटी / रोटियाँ (roti / rotis)
+- bonebowl: हड्डी / हड्डियाँ (bone / bones)
+- eggnest: अंडा / अंडे (egg / eggs)
+- grainpile: दाना / दाने (grain / grains)
+- grapevine: अंगूर / अंगूर (grape / grapes)
+- sliceplate: टुकड़ा / टुकड़े (slice / slices)
+- mouserow: चूहा / चूहे (mouse / mice)
+- doverow: कबूतर / कबूतर (dove / doves)
+- lotuses: कमल / कमल (lotus / lotuses)
+- basket: आम / आम (mango / mangoes)
+- pebbles: कंकड़ / कंकड़ (pebble / pebbles)
+- sheepfold: भेड़ / भेड़ें (sheep / sheep)

@@ -1,0 +1,272 @@
+{
+ "slug": "short34-kalu-rotis",
+ "format": "short",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "Count the rotis!",
+  "hi": "रोटियाँ गिनो!"
+ },
+ "thumbTitle": {
+  "en": "Count with Kalu!",
+  "hi": "कालू के साथ गिनो!"
+ },
+ "source": "Original counting Short based on our retelling of the ancient (public-domain) Aesop fable The Fox and the Crow.",
+ "musicSeed": 343,
+ "thumbScene": "roticount",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते! मैं हूँ कालू कौआ। मेरी थाली में रोटियाँ आ रही हैं। मेरे साथ गिनो!",
+    "en": "Namaste! I am Kalu the crow. Rotis are coming onto my plate. Count with me!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.28,
+     "y": 0.8,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "rotiplate",
+     "x": 0.72,
+     "y": 0.83,
+     "s": 1.5,
+     "n": [
+      0,
+      0
+     ],
+     "at": 0.3
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "देखो, एक रोटी! एक!",
+    "en": "Look, one roti! One!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.28,
+     "y": 0.8,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "rotiplate",
+     "x": 0.72,
+     "y": 0.83,
+     "s": 1.5,
+     "n": [
+      0,
+      1
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      1,
+      1
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "दो रोटियाँ! एक, दो!",
+    "en": "Two rotis! One, two!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.28,
+     "y": 0.8,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "rotiplate",
+     "x": 0.72,
+     "y": 0.83,
+     "s": 1.5,
+     "n": [
+      1,
+      2
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      2,
+      2
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "तीन रोटियाँ! एक, दो, तीन!",
+    "en": "Three rotis! One, two, three!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.28,
+     "y": 0.8,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "rotiplate",
+     "x": 0.72,
+     "y": 0.83,
+     "s": 1.5,
+     "n": [
+      2,
+      3
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      3,
+      3
+     ],
+     "at": 0.35
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "और चार! वाह, कितनी सारी रोटियाँ!",
+    "en": "And four! Wow, so many rotis!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.28,
+     "y": 0.8,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "rotiplate",
+     "x": 0.72,
+     "y": 0.83,
+     "s": 1.5,
+     "n": [
+      3,
+      4
+     ],
+     "at": 0.3
+    },
+    {
+     "what": "stepbadge",
+     "x": 0.5,
+     "y": 0.12,
+     "s": 1.1,
+     "n": [
+      4,
+      4
+     ],
+     "at": 0.35
+    },
+    {
+     "what": "sparkles",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 1,
+     "at": 0.4
+    }
+   ],
+   "minSec": 5
+  },
+  {
+   "text": {
+    "hi": "पर लाली लोमड़ी आ रही है! कालू की पूरी कहानी नानी के साथ देखो!",
+    "en": "But Lali the fox is coming! Watch Kalu's full story with Nani!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.27,
+     "y": 0.9,
+     "s": 1.4,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.74,
+     "y": 0.8,
+     "s": 0.9,
+     "action": "happy",
+     "roti": true,
+     "flip": true
+    }
+   ],
+   "props": [],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/short34-kalu-rotis/hi/short34-kalu-rotis-hi.mp4",
+   "thumb": "kids/episodes/short34-kalu-rotis/hi/thumb.png",
+   "sheet": "kids/episodes/short34-kalu-rotis/hi/sheet.jpg",
+   "seconds": 34,
+   "status": "uploaded",
+   "url": "https://youtube.com/shorts/NVTLPeiDE_c",
+   "visibility": "public"
+  }
+ }
+}

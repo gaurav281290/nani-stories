@@ -1,0 +1,223 @@
+{
+  "slug": "short06-doves-count",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count the doves with Hiru!",
+    "hi": "हीरू के साथ कबूतर गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count the doves!",
+    "hi": "कबूतर गिनो!"
+  },
+  "source": "Original counting short based on our retelling of the public-domain Hitopadesa tale 'The Doves, the Crow and the Mouse' (Arnold 1861).",
+  "musicSeed": 63,
+  "thumbScene": "doves",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste! I am Hiru the mouse. My dove friends are coming today!",
+        "hi": "नमस्ते! मैं हूँ हीरू चूहा। आज मेरे कबूतर दोस्त आ रहे हैं!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 4.5,
+      "cam": {
+        "zoom": [
+          1.12,
+          1
+        ],
+        "x": 0.45,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.42,
+          "y": 0.8,
+          "s": 2.2,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Come on, count with me, how many doves will come!",
+        "hi": "चलो, मेरे साथ गिनो, कितने कबूतर आते हैं!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.42,
+          "y": 0.8,
+          "s": 2,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "burrow",
+          "x": 0.8,
+          "y": 0.82,
+          "s": 0.9
+        },
+        {
+          "what": "bulb",
+          "x": 0.6,
+          "y": 0.5,
+          "s": 1.1,
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One, coo coo! Two, coo coo! Three, coo coo! Four, coo coo! Five, coo coo!",
+        "hi": "एक, गुटर गूँ! दो, गुटर गूँ! तीन, गुटर गूँ! चार, गुटर गूँ! पाँच, गुटर गूँ!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 11,
+      "count": true,
+      "drops": {
+        "n": 5,
+        "from": {
+          "x": 1.05,
+          "y": 0.3
+        },
+        "to": {
+          "x": 0.5,
+          "y": 0.66
+        },
+        "fruit": "dove"
+      },
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.9,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "doverow",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.3,
+          "n": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many doves came? Five! Well done!",
+        "hi": "कितने कबूतर आए? पाँच! शाबाश!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.75
+      },
+      "actors": [
+        {
+          "who": "mouse",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.9,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "doverow",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 1.3,
+          "n": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One day, these doves flew away with a hunter's net! How?",
+        "hi": "एक दिन ये कबूतर शिकारी का जाल लेकर उड़ गए! कैसे?"
+      },
+      "bg": "sky",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "flock",
+          "x": 0.5,
+          "y": 0.55,
+          "s": 1.1,
+          "action": "carry",
+          "to": {
+            "x": 0.5,
+            "y": 0.42
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Watch the full story of the doves and the net with Nani!",
+        "hi": "कबूतर और जाल की पूरी कहानी नानी के साथ देखो!"
+      },
+      "bg": "sky",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "flock",
+          "x": 0.5,
+          "y": 0.42,
+          "s": 1.1,
+          "action": "carry"
+        }
+      ],
+      "props": []
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short06-doves-count/hi/short06-doves-count-hi.mp4",
+      "thumb": "kids/episodes/short06-doves-count/hi/thumb.png",
+      "sheet": "kids/episodes/short06-doves-count/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/vMuv97hrrFE",
+      "visibility": "public"
+    }
+  }
+}

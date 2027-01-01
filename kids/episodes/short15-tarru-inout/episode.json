@@ -1,0 +1,235 @@
+{
+  "slug": "short15-tarru-inout",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "In or out?",
+    "hi": "अंदर या बाहर?"
+  },
+  "thumbTitle": {
+    "en": "In or out?",
+    "hi": "अंदर या बाहर?"
+  },
+  "source": "Original in/out game Short based on our retelling of the public-domain Panchatantra tale of the sparrow and the elephant (Ryder 1925).",
+  "musicSeed": 153,
+  "thumbScene": "inout",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ टर्रू मेंढक। चलो खेलें, अंदर या बाहर!",
+        "en": "Namaste! I am Tarru the frog. Let's play in or out!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टर्रू टोकरी में बैठा है। अंदर या बाहर? अंदर!",
+        "en": "Tarru is sitting in the basket. In or out? In!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.5,
+          "y": 0.735,
+          "s": 2.4,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 3,
+          "n": [
+            0,
+            0
+          ],
+          "top": true
+        },
+        {
+          "what": "inout",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "in",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टर्रू कूद गया! अंदर या बाहर? बाहर!",
+        "en": "Tarru jumped! In or out? Out!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.28,
+          "y": 0.84,
+          "s": 2.1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.72,
+          "y": 0.84,
+          "s": 2.3,
+          "n": [
+            0,
+            0
+          ]
+        },
+        {
+          "what": "inout",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "out",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "चिंकी घोंसले में है। अंदर या बाहर? अंदर!",
+        "en": "Chinky is in the nest. In or out? In!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.5,
+          "y": 0.77,
+          "s": 4.2,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "nest",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.6,
+          "kind": "none",
+          "n": [
+            0,
+            0
+          ],
+          "top": true
+        },
+        {
+          "what": "inout",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "in",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "चिंकी उड़ गई! अंदर या बाहर? बाहर!",
+        "en": "Chinky flew away! In or out? Out!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "sparrow",
+          "x": 0.36,
+          "y": 0.6,
+          "s": 3.6,
+          "action": "fly"
+        }
+      ],
+      "props": [
+        {
+          "what": "nest",
+          "x": 0.66,
+          "y": 0.84,
+          "s": 2,
+          "kind": "none",
+          "n": [
+            0,
+            0
+          ]
+        },
+        {
+          "what": "inout",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "out",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "गौरैया और हाथी की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the sparrow and the elephant with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.9,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "frog",
+          "x": 0.78,
+          "y": 0.87,
+          "s": 1.5,
+          "action": "happy"
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short15-tarru-inout/hi/short15-tarru-inout-hi.mp4",
+      "thumb": "kids/episodes/short15-tarru-inout/hi/thumb.png",
+      "sheet": "kids/episodes/short15-tarru-inout/hi/sheet.jpg",
+      "seconds": 32,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/jzP7OUNhmgY",
+      "visibility": "public"
+    }
+  }
+}

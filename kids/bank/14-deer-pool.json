@@ -1,0 +1,32 @@
+{
+  "name": "deer-pool",
+  "title": {"hi": "हिरण और परछाई", "en": "The Deer and His Reflection"},
+  "emoji": "🦌",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Stag at the Pool (public domain). Gentle version: a loud drum noise (only the monkey playing) makes the deer run; his antlers catch in a bush and he wriggles free by himself.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, रूपू हिरण और उसके सुंदर सींगों की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Roopu the deer and his beautiful antlers."},
+  "scenes": [
+    {"hi": "एक जंगल में, रूपू हिरण रहता था। उसके सिर पर, बड़े बड़े सुंदर सींग थे।", "en": "In a forest lived Roopu the deer. On his head he had big, beautiful antlers.", "bg": "forest", "a": [["deer", "happy", "king"]]},
+    {"hi": "एक दिन रूपू को प्यास लगी। वह तालाब पर पानी पीने आया। छप छप!", "en": "One day Roopu felt thirsty. He came to the pond to drink water. Splash splash!", "bg": "pond", "a": [["deer", "walk", "king"]], "p": ["splash"]},
+    {"hi": "पानी में उसे अपनी परछाई दिखी। वाह! मेरे सींग कितने सुंदर हैं!", "en": "In the water he saw his reflection. Wow! How beautiful my antlers are!", "bg": "pond", "a": [["deer", "happy", "king"]], "zoom": true},
+    {"hi": "रूपू बोला: देखो मछली रानी, मेरे सींग तो राजा के मुकुट जैसे हैं!", "en": "Roopu said: Look, Queen Fish, my antlers are like a king's crown!", "bg": "pond", "a": [["deer", "happy", "king"], ["fish", "peekhappy"]]},
+    {"hi": "फिर उसने अपनी टाँगें देखीं। पतली पतली, लंबी लंबी।", "en": "Then he looked at his legs. Thin, thin, long, long.", "bg": "pond", "a": [["deer", "sad", "king"]]},
+    {"hi": "रूपू उदास हो गया। छी! मेरी टाँगें तो बिल्कुल अच्छी नहीं हैं।", "en": "Roopu became sad. Yuck! My legs are not nice at all.", "bg": "pond", "a": [["deer", "sad", "king"], ["fish", "peeksad"]], "zoom": true},
+    {"hi": "मछली बोली: रूपू भैया, तुम्हारी टाँगें भी बहुत अच्छी हैं!", "en": "The fish said: Brother Roopu, your legs are very good too!", "bg": "pond", "a": [["fish", "peekhappy"], ["deer", "sad", "king"]]},
+    {"hi": "तभी जंगल में, ज़ोर की आवाज़ आई। ढम! ढम! ढम! रूपू घबरा गया।", "en": "Just then a loud sound came from the forest. Dhum! Dhum! Dhum! Roopu got scared.", "bg": "forest", "a": [["deer", "scared", "king"]], "p": ["noisebubble"]},
+    {"hi": "रूपू भागा! उसकी पतली टाँगें, सर्र सर्र, बहुत तेज़ दौड़ीं!", "en": "Roopu ran! His thin legs ran very, very fast. Whoosh, whoosh!", "bg": "forest", "a": [["deer", "run", "king"]]},
+    {"hi": "पर, ओह! उसके बड़े बड़े सींग, एक झाड़ी में फँस गए!", "en": "But oh! His big antlers got stuck in a bush!", "bg": "forest", "a": [["deer", "scared", "king"]], "p": [["sapling", "bush"]], "zoom": true},
+    {"hi": "रूपू ने खींचा, और खींचा। हिलाओ, हिलाओ, हिलाओ!", "en": "Roopu pulled, and pulled. Wiggle, wiggle, wiggle!", "bg": "forest", "a": [["deer", "sad", "king"]], "p": [["sapling", "bush"]]},
+    {"hi": "और फिर, टप! सींग निकल गए। रूपू आज़ाद हो गया!", "en": "And then, pop! The antlers came out. Roopu was free!", "bg": "forest", "a": [["deer", "happy", "king"]]},
+    {"hi": "और वह आवाज़? वह तो बंदर भाई का ढोल था! बंदर हँसा: ढम ढम, मैं तो बस बजा रहा था!", "en": "And that sound? It was only Brother Monkey's drum! The monkey laughed: Dhum dhum, I was just playing!", "bg": "forest", "a": [["monkey", "laugh"], ["deer", "idle", "king"]], "p": ["drum"]},
+    {"hi": "रूपू ने तालाब में, फिर से अपनी परछाई देखी, और मुस्कुराया।", "en": "Roopu looked at his reflection in the pond again, and smiled.", "bg": "pond", "a": [["deer", "happy", "king"], ["fish", "peekhappy"]]},
+    {"hi": "रूपू बोला: इन पतली टाँगों ने मुझे भगाया, और सींगों ने फँसाया। टाँगें तो सबसे काम की हैं!", "en": "Roopu said: My thin legs helped me run, and my antlers got me stuck. My legs are the most useful!", "bg": "pond", "a": [["deer", "kind", "king"], ["fish", "peekhappy"]]}
+  ],
+  "moral": {"hi": "जो काम आए, वह सुंदर दिखने से ज़्यादा अच्छा है।", "en": "What is useful matters more than how it looks."},
+  "card": {"hi": "काम की चीज़ सबसे अच्छी!", "en": "Useful is best!"},
+  "describe": "रूपू हिरण को अपने सुंदर सींग बहुत पसंद हैं, पर अपनी पतली टाँगें नहीं। फिर एक दिन पता चलता है कि कौन ज़्यादा काम आता है! देखो नानी की कहानी में।",
+  "tags": ["हिरण और परछाई", "deer and reflection story hindi", "hiran ki kahani", "aesop fables in hindi", "stag at the pool kids story"],
+  "thumb": 3,
+  "short": {"host": "deer", "kind": "king", "name": {"hi": "रूपू हिरण", "en": "Roopu the deer"}, "bg": "pond", "count": "lotuses", "upto": 4,
+            "sound": "छप छप!", "end": {"hi": "रूपू के सींग झाड़ी में फँस गए, फिर क्या हुआ? पूरी कहानी नानी के साथ देखो!", "en": "Roopu's antlers got stuck in a bush. What happened next? Watch the full story with Nani!"}}
+}

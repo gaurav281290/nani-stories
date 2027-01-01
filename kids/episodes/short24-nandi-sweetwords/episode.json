@@ -1,0 +1,229 @@
+{
+  "slug": "short24-nandi-sweetwords",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Sweet or bitter words?",
+    "hi": "मीठे या कड़वे बोल?"
+  },
+  "thumbTitle": {
+    "en": "Sweet or bitter words?",
+    "hi": "मीठे या कड़वे बोल?"
+  },
+  "source": "Original kind-words game Short based on our retelling of the public-domain Nandivisala Jataka (Cowell 1895-1907).",
+  "musicSeed": 243,
+  "thumbScene": "sweetbitter",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ नंदी। चलो खेलें, मीठे बोल या कड़वे बोल!",
+        "en": "Namaste! I am Nandi. Let's play sweet words or bitter words!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.44,
+          "y": 0.86,
+          "s": 2.35,
+          "action": "happy",
+          "talk": true,
+          "garland": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "शाबाश, मेरे दोस्त! मीठे बोल या कड़वे बोल? मीठे!",
+        "en": "Well done, my friend! Sweet words or bitter words? Sweet!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "ramu",
+          "x": 0.24,
+          "y": 0.86,
+          "s": 1.75,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "nandi",
+          "x": 0.7,
+          "y": 0.86,
+          "s": 1.25,
+          "action": "happy",
+          "garland": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wordsbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "sweet",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "जाओ, मैं नहीं खेलूँगा! मीठे बोल या कड़वे बोल? कड़वे!",
+        "en": "Go away, I won't play! Sweet words or bitter words? Bitter!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.24,
+          "y": 0.86,
+          "s": 1.9,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "nandi",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 1.15,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "wordsbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "bitter",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "क्या मैं आपकी मदद करूँ? मीठे बोल या कड़वे बोल? मीठे!",
+        "en": "May I help you? Sweet words or bitter words? Sweet!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nandi",
+          "x": 0.26,
+          "y": 0.86,
+          "s": 1.15,
+          "action": "happy",
+          "talk": true,
+          "garland": true
+        },
+        {
+          "who": "nani",
+          "x": 0.78,
+          "y": 0.9,
+          "s": 1.35,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "wordsbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "sweet",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह मेरा है, मत छुओ! मीठे बोल या कड़वे बोल? कड़वे!",
+        "en": "This is mine, don't touch! Sweet words or bitter words? Bitter!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "seth",
+          "x": 0.3,
+          "y": 0.86,
+          "s": 1.75,
+          "action": "surprised",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "coinbag",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.35
+        },
+        {
+          "what": "wordsbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "bitter",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "नंदी बैल की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch Nandi the bull's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.25,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "nandi",
+          "x": 0.77,
+          "y": 0.9,
+          "s": 1.05,
+          "action": "happy",
+          "garland": true,
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short24-nandi-sweetwords/hi/short24-nandi-sweetwords-hi.mp4",
+      "thumb": "kids/episodes/short24-nandi-sweetwords/hi/thumb.png",
+      "sheet": "kids/episodes/short24-nandi-sweetwords/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/0XE30xr3UnI",
+      "visibility": "public"
+    }
+  }
+}

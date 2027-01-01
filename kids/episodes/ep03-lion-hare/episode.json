@@ -1,0 +1,791 @@
+{
+  "slug": "ep03-lion-hare",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Lion and the Clever Hare",
+    "hi": "शेर और चतुर खरगोश"
+  },
+  "thumbTitle": {
+    "en": "The Lion and the Clever Hare",
+    "hi": "शेर और चतुर खरगोश"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), 'The Lion and the Hare'.",
+  "musicSeed": 31,
+  "thumbScene": "lion",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste, children! Today Nani has a story about a clever little hare and a big lion.",
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक छोटे से चतुर खरगोश और एक बड़े शेर की कहानी।"
+      },
+      "minSec": 5,
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In a thick forest lived a big lion named Sheru. ROAR! All the animals were afraid of him.",
+        "hi": "एक घने जंगल में शेरू नाम का एक बड़ा शेर रहता था। दहाड़! सब जानवर उससे डरते थे।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.45,
+        "y": 0.65
+      },
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "roar"
+        },
+        {
+          "who": "monkey",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.1,
+          "flip": true,
+          "action": "scared"
+        },
+        {
+          "who": "hare",
+          "x": 0.9,
+          "y": 0.88,
+          "s": 1.23,
+          "flip": true,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sheru was very proud. He said, I am the king of the forest! Every day, one animal must come to be my dinner!",
+        "hi": "शेरू बहुत घमंडी था। वह कहता, मैं जंगल का राजा हूँ! मुझे रोज़ एक जानवर खाने को चाहिए!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.2
+        ],
+        "x": 0.5,
+        "y": 0.6
+      },
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "angry",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "All the animals were very scared. The monkey, the hare and the crow sat together and wondered, what can we do now?",
+        "hi": "सब जानवर बहुत डर गए। बंदर, खरगोश और कौआ मिलकर सोचने लगे, अब क्या करें?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.25,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "sad"
+        },
+        {
+          "who": "hare",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.38,
+          "action": "think"
+        },
+        {
+          "who": "crow",
+          "x": 0.75,
+          "y": 0.86,
+          "s": 1.05,
+          "flip": true,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One day, it was little Golu the hare's turn. But Golu was not afraid. He thought, and ting! He had an idea.",
+        "hi": "एक दिन, छोटे खरगोश गोलू की बारी आई। पर गोलू डरा नहीं। उसने सोचा, और टिंग! उसे एक तरकीब सूझी।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.1,
+          1.25
+        ],
+        "x": 0.5,
+        "y": 0.7
+      },
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.52,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bulb",
+          "x": 0.52,
+          "y": 0.45,
+          "s": 0.8,
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Golu went slowly, very very slowly. Hop, hop, then a rest! He was in no hurry at all.",
+        "hi": "गोलू धीरे-धीरे, बहुत धीरे-धीरे चला। उछल, उछल, फिर आराम! उसे कोई जल्दी नहीं थी।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.15,
+          "y": 0.88,
+          "s": 1.38,
+          "action": "hop",
+          "to": {
+            "x": 0.6,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "It was evening. Hungry Sheru roared angrily, ROAR! Why are you so late? And why are you so small?",
+        "hi": "शाम हो गई। भूखा शेरू गुस्से से दहाड़ा, दहाड़! इतनी देर क्यों हुई? और तुम इतने छोटे क्यों हो?"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "roar",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.75,
+          "y": 0.88,
+          "s": 1.38,
+          "flip": true,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Golu folded his paws and said, Your Majesty! On the way I met another lion. He says HE is the king of the forest!",
+        "hi": "गोलू ने हाथ जोड़कर कहा, महाराज! रास्ते में एक दूसरा शेर मिला। वह कहता है, वही जंगल का राजा है!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.6,
+        "y": 0.7
+      },
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "idle"
+        },
+        {
+          "who": "hare",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.38,
+          "flip": true,
+          "action": "bow",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "What? Another lion? I am the king of this forest! Come, show me where he is!",
+        "hi": "क्या? दूसरा शेर? इस जंगल का राजा तो मैं हूँ! चलो, मुझे दिखाओ वह कहाँ है!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "cam": {
+        "zoom": [
+          1.1,
+          1.25
+        ],
+        "x": 0.38,
+        "y": 0.6
+      },
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "angry",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.38,
+          "flip": true,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Golu led Sheru to an old well. He lives inside this well, Your Majesty!",
+        "hi": "गोलू शेरू को एक पुराने कुएँ के पास ले गया। वह इसी कुएँ में रहता है, महाराज!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.1,
+          "y": 0.88,
+          "s": 1.38,
+          "flip": false,
+          "action": "hop",
+          "to": {
+            "x": 0.9,
+            "y": 0.88
+          }
+        },
+        {
+          "who": "lion",
+          "x": -0.2,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "walk",
+          "to": {
+            "x": 0.28,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "well",
+          "x": 0.66,
+          "y": 0.9,
+          "s": 1.9
+        },
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sheru looked into the well. Oh! A big lion in the water was staring right back at him!",
+        "hi": "शेरू ने कुएँ में झाँका। अरे! पानी में एक बड़ा शेर उसे घूर रहा था!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "props": [
+        {
+          "what": "wellview",
+          "x": 0.5,
+          "y": 0.52,
+          "s": 1.35,
+          "kind": "reflect"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sheru roared loudly, ROAR! And from the well came a roar too, ROAR!",
+        "hi": "शेरू ज़ोर से दहाड़ा, दहाड़! और कुएँ से भी आवाज़ आई, दहाड़!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.55
+      },
+      "props": [
+        {
+          "what": "wellview",
+          "x": 0.5,
+          "y": 0.52,
+          "s": 1.35,
+          "kind": "roar"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In a rage, Sheru jumped into the well! SPLASH!",
+        "hi": "गुस्से में शेरू कुएँ में कूद गया! छपाक!"
+      },
+      "minSec": 4,
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "angry",
+          "jumpTo": {
+            "x": 0.66,
+            "y": 0.78
+          },
+          "vanishAt": 0.56
+        },
+        {
+          "who": "hare",
+          "x": 0.92,
+          "y": 0.88,
+          "s": 1.38,
+          "flip": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "well",
+          "x": 0.66,
+          "y": 0.9,
+          "s": 1.9
+        },
+        {
+          "what": "splash",
+          "x": 0.66,
+          "y": 0.72,
+          "s": 1.5,
+          "at": 0.55
+        },
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But there was no other lion in the well! It was only Sheru's own reflection. Sheru got soaking wet.",
+        "hi": "पर कुएँ में कोई दूसरा शेर नहीं था! वह तो शेरू की अपनी परछाई थी। शेरू पूरा भीग गया।"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "props": [
+        {
+          "what": "wellview",
+          "x": 0.5,
+          "y": 0.52,
+          "s": 1.35,
+          "kind": "wet"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Sheru climbed out with great trouble, and walked far away from the forest, feeling silly. He never came back!",
+        "hi": "शेरू मुश्किल से बाहर निकला, और शर्मिंदा होकर जंगल से दूर चला गया। फिर कभी नहीं लौटा!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "wet",
+          "to": {
+            "x": 1.2,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "hare",
+          "x": 0.15,
+          "y": 0.88,
+          "s": 1.38,
+          "action": "laugh"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "All the animals danced with joy. Hooray Golu, hooray! Little Golu saved everyone!",
+        "hi": "सब जानवर खुशी से नाचने लगे। वाह गोलू, वाह! छोटे से गोलू ने सबको बचा लिया!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.25,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "happy"
+        },
+        {
+          "who": "hare",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.52,
+          "action": "happy"
+        },
+        {
+          "who": "crow",
+          "x": 0.76,
+          "y": 0.86,
+          "s": 1.05,
+          "flip": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "So children, what did we learn? Brains are bigger than strength. Even if you are small, stay calm and think!",
+        "hi": "तो बच्चों, हमने क्या सीखा? बुद्धि ताक़त से बड़ी होती है। छोटे हो तो क्या, शांत रहकर सोचो!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "card": {
+        "en": "Brains beat strength!",
+        "hi": "बुद्धि सबसे बड़ी!"
+      },
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.76,
+          "y": 0.96,
+          "s": 1.25,
+          "flip": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bye-bye, children! See you again in Nani's stories.",
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।"
+      },
+      "minSec": 4,
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.76,
+          "y": 0.96,
+          "s": 1.25,
+          "flip": true,
+          "action": "wave"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.97,
+          "s": 0.5
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep03-lion-hare/hi/ep03-lion-hare-hi.mp4",
+      "thumb": "kids/episodes/ep03-lion-hare/hi/thumb.png",
+      "sheet": "kids/episodes/ep03-lion-hare/hi/sheet.jpg",
+      "seconds": 129,
+      "status": "uploaded",
+      "url": "https://youtu.be/IshGpT_vvB0",
+      "warning": "thumbnail ok, subtitles fail - redo with finish_video.py",
+      "visibility": "public"
+    }
+  }
+}

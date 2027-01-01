@@ -1,0 +1,31 @@
+{
+  "name": "cow-tiger",
+  "title": {"hi": "गाय और बाघ", "en": "The Honest Cow"},
+  "emoji": "🐄",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the Kannada folk song of Punyakoti, the honest cow (traditional Indian oral folk tale; public domain). Gentle version: the tiger lets the cow go and becomes kind.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, गौरी गाय की कहानी, जिसने अपना वादा निभाया।", "en": "Namaste, children! Today Nani will tell the story of Gauri the cow, who kept her promise."},
+  "scenes": [
+    {"hi": "एक गाँव में गौरी गाय रहती थी। गौरी का एक छोटा सा बछड़ा था।", "en": "Gauri the cow lived in a village. Gauri had a little calf.", "bg": "village", "a": [["cow", "happy"]], "p": ["grass"]},
+    {"hi": "रोज़ सुबह गौरी गाती: मूँ मूँ! चलो, हरी हरी घास खाने!", "en": "Every morning Gauri sang: Moo, moo! Let's go and eat green, green grass!", "bg": "field", "a": [["cow", "moo"]], "zoom": true},
+    {"hi": "एक दिन गौरी घास खाते खाते, दूर जंगल में पहुँच गई।", "en": "One day, while eating grass, Gauri went far into the forest.", "bg": "forest", "a": [["cow", "eat"]], "p": ["grass"]},
+    {"hi": "तभी झाड़ी से धारी बाघ निकला। गुर्र! मुझे बहुत भूख लगी है!", "en": "Just then Dhaari the tiger came out of the bushes. Grr! I am very hungry!", "bg": "forest", "a": [["tiger", "roar"], ["cow", "sad"]], "zoom": true},
+    {"hi": "गौरी बोली: बाघ भैया, घर पर मेरा बछड़ा भूखा है। मुझे उसे दूध पिलाने दो।", "en": "Gauri said: Brother Tiger, my calf is hungry at home. Let me go and give him milk.", "bg": "forest", "a": [["cow", "sad"], ["tiger", "idle"]]},
+    {"hi": "मैं वादा करती हूँ, दूध पिलाकर, मैं ज़रूर वापस आऊँगी।", "en": "I promise, after giving him milk, I will surely come back.", "bg": "forest", "a": [["cow", "moo"], ["tiger", "think"]]},
+    {"hi": "बाघ ने सोचा: क्या गाय सच में वापस आएगी? ठीक है, जाओ!", "en": "The tiger thought: Will the cow really come back? All right, go!", "bg": "forest", "a": [["tiger", "think"]], "p": [["thinkbubble", "q"]], "zoom": true},
+    {"hi": "गौरी जल्दी जल्दी घर आई। टन टन टन, उसकी घंटी बजी!", "en": "Gauri hurried home. Ding, ding, ding, went her bell!", "bg": "village", "mood": "evening", "a": [["cow", "walk"]]},
+    {"hi": "गौरी ने बछड़े को प्यार से दूध पिलाया। बेटा, हमेशा सच बोलना।", "en": "Gauri lovingly gave her calf milk. My child, always tell the truth.", "bg": "village", "mood": "evening", "a": [["cow", "happy"]], "p": ["hearts"]},
+    {"hi": "फिर गौरी बोली: मैंने बाघ से वादा किया है। मुझे जाना होगा।", "en": "Then Gauri said: I made a promise to the tiger. I must go.", "bg": "village", "mood": "evening", "a": [["cow", "moo"]]},
+    {"hi": "बाघ ने देखा: गौरी सच में वापस आ गई! अरे वाह!", "en": "The tiger saw: Gauri really came back! Oh, wow!", "bg": "forest", "mood": "evening", "a": [["cow", "walk"], ["tiger", "surprised"]], "say": 1, "zoom": true},
+    {"hi": "बाघ बोला: गौरी, तुम कितनी सच्ची हो! मैं तुम्हें कुछ नहीं कहूँगा।", "en": "The tiger said: Gauri, how honest you are! I will not touch you.", "bg": "forest", "mood": "evening", "a": [["tiger", "sorry"], ["cow", "idle"]]},
+    {"hi": "आज से मैं भी, सबसे प्यार करूँगा। जाओ गौरी, घर जाओ!", "en": "From today, I will also be kind to everyone. Go, Gauri, go home!", "bg": "forest", "mood": "evening", "a": [["tiger", "happy"], ["cow", "happy"]], "p": ["hearts"]},
+    {"hi": "गौरी खुशी खुशी घर लौटी। मूँ मूँ! बछड़ा उछल पड़ा। वाह!", "en": "Gauri went home happily. Moo, moo! The calf jumped with joy. Wow!", "bg": "village", "a": [["cow", "moo"]], "p": ["grass"]}
+  ],
+  "moral": {"hi": "जो वादा करो, उसे हमेशा निभाओ।", "en": "Always keep the promises you make."},
+  "card": {"hi": "हमेशा वादा निभाओ!", "en": "Always keep your promise!"},
+  "describe": "गौरी गाय बाघ से वादा करती है कि बछड़े को दूध पिलाकर वापस आएगी। क्या गौरी अपना वादा निभाएगी? देखो नानी की कहानी में।",
+  "tags": ["गाय और बाघ", "punyakoti story hindi", "honest cow story", "वादा निभाओ कहानी", "moral stories for kids hindi"],
+  "thumb": 12,
+  "short": {"host": "cow", "name": {"hi": "गौरी गाय", "en": "Gauri the cow"}, "bg": "village", "count": "potrow", "upto": 4,
+            "sound": "मूँ मूँ!", "end": {"hi": "गौरी ने बाघ से क्या वादा किया? पूरी कहानी नानी के साथ देखो!", "en": "What did Gauri promise the tiger? Watch the full story with Nani!"}}
+}

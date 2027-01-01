@@ -1,0 +1,989 @@
+{
+  "slug": "ep25-woodpecker-lion",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Woodpecker and the Lion",
+    "hi": "कठफोड़वा और शेर"
+  },
+  "thumbTitle": {
+    "en": "The Woodpecker and the Lion",
+    "hi": "कठफोड़वा और शेर"
+  },
+  "source": "Retold in our own words from the public-domain Javasakuna Jataka (Cowell 1895-1907), no. 308. Softened: the lion is not threatening; Kalu the crow reminds him, and he says thank you and sorry.",
+  "musicSeed": 251,
+  "thumbScene": "woodpeckerlion",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी ठकठक कठफोड़वे और शेरू शेर की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of Thakthak the woodpecker and Sheru the lion!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में ठकठक नाम का कठफोड़वा रहता था। ठक ठक ठक!",
+        "en": "In a forest lived a woodpecker named Thakthak. Tap tap tap!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "woodpecker",
+          "x": 0.415,
+          "y": 0.75,
+          "s": 1.4,
+          "action": "peck",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "nesttree",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उसी जंगल में शेरू शेर रहता था। एक दिन वह जल्दी जल्दी खाना खा रहा था।",
+        "en": "In the same forest lived Sheru the lion. One day he was eating his food very fast."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bone",
+          "x": 0.78,
+          "y": 0.86,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अरे! एक हड्डी उसके गले में अटक गई!",
+        "en": "Oh no! A bone got stuck in his throat!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 1.45,
+          "action": "gape",
+          "bone": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.45
+      }
+    },
+    {
+      "text": {
+        "hi": "शेरू को बहुत दर्द हुआ। वह न खा सका, न पानी पी सका। ऊँ ऊँ!",
+        "en": "It hurt Sheru a lot. He could not eat, he could not drink water. Ooh ooh!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 1.45,
+          "action": "gape",
+          "bone": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ठकठक उड़ता हुआ आया। उसने पूछा, शेरू भैया, क्या हुआ?",
+        "en": "Thakthak came flying. He asked, Brother Sheru, what happened?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.34,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "sad"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.95,
+          "y": 0.4,
+          "s": 1.2,
+          "action": "fly",
+          "flip": true,
+          "to": {
+            "x": 0.8,
+            "y": 0.5
+          },
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू ने मुँह खोला। देखो, गले में हड्डी फँसी है!",
+        "en": "Sheru opened his mouth. Look, a bone is stuck in his throat!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.4,
+          "y": 0.95,
+          "s": 1.4,
+          "action": "gape",
+          "bone": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.8,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ठकठक ने सोचा, अगर शेरू ने मुँह बंद कर दिया, तो?",
+        "en": "Thakthak thought, What if Sheru shuts his mouth?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "woodpecker",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bulb",
+          "x": 0.6,
+          "y": 0.42,
+          "s": 0.8,
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ठकठक ने एक लकड़ी ली, और शेरू के मुँह में खड़ी कर दी।",
+        "en": "Thakthak took a twig and stood it up inside Sheru's mouth."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "ok",
+          "bone": true,
+          "stick": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "अब मुँह बंद नहीं होगा! ठकठक अंदर गया, ठक ठक ठक!",
+        "en": "Now the mouth can't shut! Thakthak went inside, tap tap tap!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "ok",
+          "bone": true,
+          "stick": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.51,
+          "y": 0.725,
+          "s": 0.9,
+          "action": "peck",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.15
+        ],
+        "x": 0.46,
+        "y": 0.6
+      }
+    },
+    {
+      "text": {
+        "hi": "वाह! हड्डी बाहर निकल आई! फिर ठकठक ने लकड़ी भी हटा दी।",
+        "en": "Wow! The bone came out! Then Thakthak took away the twig too."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "ok"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bone",
+          "x": 0.3,
+          "y": 0.92,
+          "s": 0.9,
+          "fallFrom": 0.6,
+          "at": 0.1
+        },
+        {
+          "what": "stick",
+          "x": 0.22,
+          "y": 0.95,
+          "s": 0.35,
+          "fallFrom": 0.6,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू का दर्द चला गया। वह खुश हो गया!",
+        "en": "Sheru's pain went away. He became happy!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.46,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "happy"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bone",
+          "x": 0.25,
+          "y": 0.92,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कुछ दिन बाद, ठकठक को बहुत भूख लगी। उसे एक भी कीड़ा नहीं मिला।",
+        "en": "A few days later, Thakthak was very hungry. He could not find even one bug."
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "woodpecker",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.6,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "tree",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1,
+          "kind": "dry"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ठकठक ने कहा, शेरू भैया, मुझे भूख लगी है। थोड़ा खाना दोगे?",
+        "en": "Thakthak said, Brother Sheru, I am hungry. Will you give me a little food?"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.78,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "mango",
+          "x": 0.15,
+          "y": 0.86,
+          "s": 0.9
+        },
+        {
+          "what": "mango",
+          "x": 0.2,
+          "y": 0.87,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू ने मुँह फेर लिया। जाओ, अभी मेरे पास समय नहीं है!",
+        "en": "Sheru turned his face away. Go away, I have no time now!"
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "look",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.8,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "mango",
+          "x": 0.15,
+          "y": 0.86,
+          "s": 0.9
+        },
+        {
+          "what": "mango",
+          "x": 0.2,
+          "y": 0.87,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "ठकठक ने लड़ाई नहीं की। वह चुपचाप उड़ गया।",
+        "en": "Thakthak did not fight. He quietly flew away."
+      },
+      "bg": "forest",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle",
+          "flip": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.2,
+          "action": "fly",
+          "to": {
+            "x": 1.1,
+            "y": 0.25
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तब कालू कौआ बोला, शेरू, ठकठक ने तुम्हारी मदद की थी। तुमने धन्यवाद भी नहीं कहा?",
+        "en": "Then Kalu the crow said, Sheru, Thakthak helped you. Didn't you even say thank you?"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "crow",
+          "x": 0.75,
+          "y": 0.86,
+          "s": 1.1,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू को अपनी गलती समझ आई। वह शर्मिंदा हो गया।",
+        "en": "Sheru understood his mistake. He felt ashamed."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू ठकठक के पास गया। बोला, धन्यवाद, ठकठक! मुझे माफ़ कर दो।",
+        "en": "Sheru went to Thakthak. He said, Thank you, Thakthak! Please forgive me."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "liongape",
+          "x": 0.34,
+          "y": 0.95,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "hearts",
+          "x": 0.55,
+          "y": 0.35,
+          "s": 1.2,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शेरू ने ठकठक को मीठे आम दिए। दोनों फिर से दोस्त बन गए!",
+        "en": "Sheru gave Thakthak sweet mangoes. They became friends again!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "mango",
+          "x": 0.55,
+          "y": 0.86,
+          "s": 0.9
+        },
+        {
+          "what": "mango",
+          "x": 0.6,
+          "y": 0.87,
+          "s": 0.8
+        },
+        {
+          "what": "mango",
+          "x": 0.5,
+          "y": 0.87,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? कोई मदद करे, तो हमेशा धन्यवाद कहो!",
+        "en": "So children, what did we learn? When someone helps you, always say thank you!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "हमेशा धन्यवाद कहो!",
+        "en": "Always say thank you!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज किसी को प्यार से धन्यवाद कहना।",
+        "en": "Bye-bye, children! Say a loving thank you to someone today."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "liongape",
+          "x": 0.55,
+          "y": 0.97,
+          "s": 0.95,
+          "action": "happy"
+        },
+        {
+          "who": "woodpecker",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep25-woodpecker-lion/hi/ep25-woodpecker-lion-hi.mp4",
+      "thumb": "kids/episodes/ep25-woodpecker-lion/hi/thumb.png",
+      "sheet": "kids/episodes/ep25-woodpecker-lion/hi/sheet.jpg",
+      "seconds": 117,
+      "status": "uploaded",
+      "url": "https://youtu.be/ymqfVK9fFvQ",
+      "visibility": "public"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "frog-well",
+  "title": {"hi": "कुएँ का मेंढक", "en": "The Frog in the Well"},
+  "emoji": "🐸",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the old Indian saying of the frog in the well (Kupa-manduka, ancient Sanskrit tradition; public domain). Gentle version: the goose invites the frog out and he happily sees the big pond.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, टर्रू मेंढक की कहानी, जो एक कुएँ में रहता था।", "en": "Namaste, children! Today Nani will tell the story of Tarru the frog, who lived in a well."},
+  "scenes": [
+    {"hi": "एक गाँव में, एक पुराना कुआँ था। उस कुएँ में, टर्रू मेंढक रहता था।", "en": "In a village there was an old well. Tarru the frog lived in that well.", "bg": "village", "a": [["frog", "happy"]], "p": ["well"]},
+    {"hi": "टर्रू रोज़ गाता था: टर्र टर्र! मेरा कुआँ, सबसे बड़ा!", "en": "Every day Tarru sang: Croak, croak! My well is the biggest!", "bg": "village", "a": [["frog", "croak"]], "p": ["well"], "zoom": true},
+    {"hi": "एक दिन, एक हंसी उड़ती उड़ती आई, और कुएँ के पास बैठ गई।", "en": "One day a goose came flying and sat down near the well.", "bg": "village", "a": [["goose", "fly"], ["frog", "idle"]], "say": 1},
+    {"hi": "टर्रू बोला: नमस्ते! तुम कहाँ से आई हो?", "en": "Tarru said: Namaste! Where have you come from?", "bg": "village", "a": [["frog", "wave"], ["goose", "happy"]], "p": ["well"]},
+    {"hi": "हंसी बोली: मैं बड़े तालाब से आई हूँ। वह बहुत बहुत बड़ा है!", "en": "The goose said: I have come from the big pond. It is very, very big!", "bg": "village", "a": [["frog", "idle"], ["goose", "talk"]], "say": 1},
+    {"hi": "टर्रू ने एक छलाँग लगाई। छप! क्या तालाब इतना बड़ा है?", "en": "Tarru took one jump. Splash! Is the pond this big?", "bg": "village", "a": [["frog", "happy"], ["goose", "happy"]], "p": ["splash"]},
+    {"hi": "हंसी हँसी: नहीं टर्रू, उससे भी बहुत बड़ा!", "en": "The goose laughed: No, Tarru, much bigger than that!", "bg": "village", "a": [["frog", "idle"], ["goose", "happy"]], "say": 1},
+    {"hi": "टर्रू ने सोचा: मेरे कुएँ से बड़ा? ऐसा कैसे हो सकता है?", "en": "Tarru thought: Bigger than my well? How can that be?", "bg": "village", "a": [["frog", "idle"]], "p": [["thinkbubble", "q"]], "zoom": true},
+    {"hi": "हंसी बोली: चलो, मेरे साथ चलो। मैं तुम्हें दिखाती हूँ!", "en": "The goose said: Come, come with me. I will show you!", "bg": "field", "a": [["goose", "walk"], ["frog", "happy"]]},
+    {"hi": "टर्रू हंसी के पीछे पीछे, फुदकता गया। फुदक, फुदक, फुदक!", "en": "Tarru hopped along behind the goose. Hop, hop, hop!", "bg": "field", "a": [["goose", "walk"], ["frog", "happy"]], "say": 1},
+    {"hi": "और फिर, टर्रू ने देखा, एक बड़ा, चमकता तालाब! कमल, मछलियाँ, और ढेर सारा पानी!", "en": "And then Tarru saw a big, shining pond! Lotuses, fish and lots of water!", "bg": "pond", "a": [["frog", "happy"], ["fish", "peekhappy"]], "zoom": true},
+    {"hi": "टर्रू बोला: वाह! दुनिया तो मेरे कुएँ से, बहुत बहुत बड़ी है!", "en": "Tarru said: Wow! The world is much, much bigger than my well!", "bg": "pond", "a": [["frog", "happy"], ["goose", "happy"]]},
+    {"hi": "टर्रू ने नए दोस्त बनाए, और रोज़ कुछ नया सीखने लगा। टर्र टर्र!", "en": "Tarru made new friends and learned something new every day. Croak, croak!", "bg": "pond", "a": [["frog", "croak"], ["fish", "peekhappy"], ["goose", "happy"]]}
+  ],
+  "moral": {"hi": "दुनिया बहुत बड़ी है। हमेशा कुछ नया सीखते रहो।", "en": "The world is very big. Always keep learning something new."},
+  "card": {"hi": "हमेशा कुछ नया सीखो!", "en": "Always learn something new!"},
+  "describe": "टर्रू मेंढक सोचता है कि उसका कुआँ ही सबसे बड़ा है। फिर एक हंसी उसे बड़ा तालाब दिखाती है! देखो नानी की कहानी में।",
+  "tags": ["कुएँ का मेंढक", "frog in the well story hindi", "kuen ka mendhak", "frog cartoon hindi", "learning stories for kids"],
+  "thumb": 10,
+  "short": {"host": "frog", "name": {"hi": "टर्रू मेंढक", "en": "Tarru the frog"}, "bg": "pond", "count": "lotuses", "upto": 4,
+            "sound": "टर्र टर्र!", "end": {"hi": "टर्रू कुएँ से बाहर कैसे आया? पूरी कहानी नानी के साथ देखो!", "en": "How did Tarru get out of the well? Watch the full story with Nani!"}}
+}

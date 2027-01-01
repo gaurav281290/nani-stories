@@ -1,0 +1,210 @@
+{
+  "slug": "short17-pandit-fullempty",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Full or empty?",
+    "hi": "भरा या खाली?"
+  },
+  "thumbTitle": {
+    "en": "Full or empty?",
+    "hi": "भरा या खाली?"
+  },
+  "source": "Original full/empty game Short based on our retelling of the public-domain Panchatantra tale of the Brahmin's dream (Ryder 1925).",
+  "musicSeed": 173,
+  "thumbScene": "fullempty",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ भोला पंडित। चलो खेलें, भरा या खाली!",
+        "en": "Namaste! I am Bhola Pandit. Let's play full or empty!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 2,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "इस घड़े में बहुत सारा आटा है। भरा या खाली? भरा!",
+        "en": "There is lots of flour in this pot. Full or empty? Full!"
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.5,
+          "kind": "full"
+        },
+        {
+          "what": "fullbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "full",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "इस घड़े में कुछ नहीं है। भरा या खाली? खाली!",
+        "en": "There is nothing in this pot. Full or empty? Empty!"
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.5,
+          "kind": "empty"
+        },
+        {
+          "what": "fullbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "empty",
+          "at": 0.56
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "टोकरी में बहुत सारी गाजर हैं। भरी या खाली? भरी!",
+        "en": "There are lots of carrots in the basket. Full or empty? Full!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.62,
+          "y": 0.84,
+          "s": 3,
+          "n": [
+            8,
+            8
+          ]
+        },
+        {
+          "what": "fullbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "full",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "गोलू ने सारी गाजर खा लीं। भरी या खाली? खाली!",
+        "en": "Golu ate up all the carrots. Full or empty? Empty!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "basket",
+          "x": 0.62,
+          "y": 0.84,
+          "s": 3,
+          "n": [
+            0,
+            0
+          ]
+        },
+        {
+          "what": "fullbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "empty",
+          "at": 0.68
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "सपनों के घड़े की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch the full story of the pot of dreams with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "pandit",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short17-pandit-fullempty/hi/short17-pandit-fullempty-hi.mp4",
+      "thumb": "kids/episodes/short17-pandit-fullempty/hi/thumb.png",
+      "sheet": "kids/episodes/short17-pandit-fullempty/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/msxnE24ZlYQ",
+      "visibility": "public"
+    }
+  }
+}

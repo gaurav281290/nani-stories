@@ -1,0 +1,819 @@
+{
+ "slug": "ep40-sparrow-crow",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "The Sparrow and the Crow",
+  "hi": "चिड़िया और कौआ"
+ },
+ "thumbTitle": {
+  "en": "The Sparrow and the Crow",
+  "hi": "चिड़िया और कौआ"
+ },
+ "source": "Retold in our own words from 'The Sparrow and the Crow' (Flora Annie Steel, Tales of the Punjab, 1894; public domain). Softened for small children: the chain is shortened (river, potter, earth, deer) and nobody is hurt; the deer gives an old shed horn, and the crow washes his beak and shares the khichdi with the sparrow.",
+ "musicSeed": 401,
+ "thumbScene": "sparrowcrow",
+ "scenes": [
+  {
+   "text": {
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चिंकी चिड़िया और कालू कौए की कहानी।",
+    "en": "Namaste, children! Today Nani will tell the story of Chinki the sparrow and Kalu the crow."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ],
+   "minSec": 6
+  },
+  {
+   "text": {
+    "hi": "एक पेड़ के पास, चिंकी चिड़िया ने, गरम गरम खिचड़ी बनाई। बुद बुद बुद! कितनी अच्छी खुशबू!",
+    "en": "Near a tree, Chinki the sparrow made hot, hot khichdi. Bud bud bud! What a lovely smell!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "sparrow",
+     "x": 0.78,
+     "y": 0.92,
+     "s": 3,
+     "action": "happy",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "khichdi",
+     "x": 0.53,
+     "y": 0.78,
+     "s": 1.3,
+     "kind": "full"
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तभी कालू कौआ उड़ता हुआ आया। काँव काँव! चिंकी बहन, मुझे भी खिचड़ी खिलाओ!",
+    "en": "Just then Kalu the crow came flying. Caw caw! Sister Chinki, give me some khichdi too!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.2,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "fly",
+     "kind": "dirty",
+     "to": {
+      "x": 0.27,
+      "y": 0.9
+     },
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "khichdi",
+     "x": 0.53,
+     "y": 0.78,
+     "s": 1.3,
+     "kind": "full"
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "चिंकी ने देखा, कालू की चोंच पर, कीचड़ ही कीचड़ लगा था!",
+    "en": "Chinki looked. Kalu's beak was covered in mud!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.27,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "think",
+     "kind": "dirty"
+    },
+    {
+     "who": "sparrow",
+     "x": 0.78,
+     "y": 0.92,
+     "s": 3,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "khichdi",
+     "x": 0.53,
+     "y": 0.78,
+     "s": 1.3,
+     "kind": "full"
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ],
+   "cam": {
+    "zoom": [
+     1,
+     1.3
+    ],
+    "x": 0.3,
+    "y": 0.7
+   }
+  },
+  {
+   "text": {
+    "hi": "चिंकी बोली: कालू भैया, पहले अपनी चोंच धोकर आओ। फिर साथ में खाएँगे!",
+    "en": "Chinki said: Brother Kalu, first go and wash your beak. Then we will eat together!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.27,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "sad",
+     "kind": "dirty"
+    },
+    {
+     "who": "sparrow",
+     "x": 0.78,
+     "y": 0.92,
+     "s": 3,
+     "action": "idle",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "khichdi",
+     "x": 0.53,
+     "y": 0.78,
+     "s": 1.3,
+     "kind": "full"
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू उड़ा, फर्र फर्र, नदी के पास। नदी बहन, मुझे थोड़ा पानी दो, मुझे चोंच धोनी है!",
+    "en": "Kalu flew, flap flap, to the river. Sister River, give me some water, I must wash my beak!"
+   },
+   "bg": "river",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.25,
+     "y": 0.62,
+     "s": 1.6,
+     "action": "idle",
+     "kind": "dirty",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "rock",
+     "x": 0.25,
+     "y": 0.66,
+     "s": 1
+    },
+    {
+     "what": "reeds",
+     "x": 0.85,
+     "y": 0.7,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "नदी कल कल करके बोली: अपनी गंदी चोंच मुझमें मत डालो। एक घड़ा लाओ, उसमें पानी ले जाओ!",
+    "en": "The river gurgled: Don't put your dirty beak in me. Bring a pot and take water in it!"
+   },
+   "bg": "river",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.25,
+     "y": 0.62,
+     "s": 1.6,
+     "action": "think",
+     "kind": "dirty"
+    }
+   ],
+   "props": [
+    {
+     "what": "rock",
+     "x": 0.25,
+     "y": 0.66,
+     "s": 1
+    },
+    {
+     "what": "reeds",
+     "x": 0.85,
+     "y": 0.7,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू गया कुम्हार काका के पास। कुम्हार काका, मुझे एक घड़ा दो!",
+    "en": "Kalu went to Uncle Potter. Uncle Potter, please give me a pot!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.18,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "idle",
+     "kind": "dirty",
+     "talk": true
+    },
+    {
+     "who": "kumhar",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1.45,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "potterwheel",
+     "x": 0.45,
+     "y": 0.78,
+     "s": 1.2,
+     "kind": "empty"
+    },
+    {
+     "what": "hut",
+     "x": 0.9,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कुम्हार काका बोले: घड़ा तो बना दूँगा, पर मेरी मिट्टी खत्म हो गई। जाओ, थोड़ी मिट्टी लाओ!",
+    "en": "Uncle Potter said: I will make a pot, but my clay is finished. Go and bring some clay!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.18,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "think",
+     "kind": "dirty"
+    },
+    {
+     "who": "kumhar",
+     "x": 0.72,
+     "y": 0.95,
+     "s": 1.45,
+     "action": "point",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "potterwheel",
+     "x": 0.45,
+     "y": 0.78,
+     "s": 1.2,
+     "kind": "empty"
+    },
+    {
+     "what": "hut",
+     "x": 0.9,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू गया खेत में। धरती माँ, मुझे थोड़ी मिट्टी दो! धरती बोली: मुझे खोदने के लिए, एक सींग लाओ!",
+    "en": "Kalu went to the field. Mother Earth, give me some clay! The earth said: Bring a horn to dig me with!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.25,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "idle",
+     "kind": "dirty",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "tree",
+     "x": 0.9,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू गया हिरण भैया के पास। हिरण भैया, मुझे एक सींग दो, मिट्टी खोदनी है!",
+    "en": "Kalu went to Brother Deer. Brother Deer, give me a horn, I must dig some clay!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.2,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "idle",
+     "kind": "dirty",
+     "talk": true
+    },
+    {
+     "who": "deer",
+     "x": 0.68,
+     "y": 0.94,
+     "s": 1.2,
+     "action": "idle",
+     "flip": true,
+     "kind": "herd"
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "hi": "हिरण हँसा: मेरा पुराना सींग, वहाँ घास में गिरा पड़ा है। ले जाओ, कालू!",
+    "en": "The deer laughed: My old horn fell off over there in the grass. Take it, Kalu!"
+   },
+   "bg": "forest",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.2,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "happy",
+     "kind": "dirty"
+    },
+    {
+     "who": "deer",
+     "x": 0.68,
+     "y": 0.94,
+     "s": 1.2,
+     "action": "happy",
+     "flip": true,
+     "kind": "herd",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "antler",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.3
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू सींग लेकर खेत में आया, और खोदने लगा। खुद खुद खुद! मिट्टी निकल आई!",
+    "en": "Kalu brought the horn to the field and started digging. Dig dig dig! Out came the clay!"
+   },
+   "bg": "field",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.22,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "drink",
+     "kind": "dirty",
+     "hold": "antler"
+    }
+   ],
+   "props": [
+    {
+     "what": "clay",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.3,
+     "at": 0.55
+    },
+    {
+     "what": "mudsplash",
+     "x": 0.4,
+     "y": 0.8,
+     "s": 1,
+     "at": 0.3
+    },
+    {
+     "what": "tree",
+     "x": 0.9,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कुम्हार काका ने चाक घुमाया। घूम घूम घूम! और बन गया, एक सुंदर घड़ा!",
+    "en": "Uncle Potter spun his wheel. Round round round! And there was a beautiful pot!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.18,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "happy",
+     "kind": "dirty"
+    },
+    {
+     "who": "kumhar",
+     "x": 0.75,
+     "y": 0.95,
+     "s": 1.45,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "potterwheel",
+     "x": 0.45,
+     "y": 0.78,
+     "s": 1.2,
+     "kind": "clay>pot",
+     "at": 0.55
+    },
+    {
+     "what": "hut",
+     "x": 0.9,
+     "y": 0.8,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू घड़ा लेकर नदी पर गया। नदी ने घड़े में, ठंडा ठंडा पानी भर दिया। छप छप!",
+    "en": "Kalu took the pot to the river. The river filled the pot with cool, cool water. Splash splash!"
+   },
+   "bg": "river",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.2,
+     "y": 0.62,
+     "s": 1.6,
+     "action": "happy",
+     "kind": "dirty"
+    }
+   ],
+   "props": [
+    {
+     "what": "matka",
+     "x": 0.36,
+     "y": 0.67,
+     "s": 1.2,
+     "kind": "water"
+    },
+    {
+     "what": "rock",
+     "x": 0.22,
+     "y": 0.66,
+     "s": 1
+    },
+    {
+     "what": "reeds",
+     "x": 0.85,
+     "y": 0.7,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू ने घड़े के पानी से, अपनी चोंच धोई। छपाक! वाह, चोंच चमक गई!",
+    "en": "Kalu washed his beak with the water from the pot. Splash! Wow, his beak was shining!"
+   },
+   "bg": "river",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.2,
+     "y": 0.62,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "matka",
+     "x": 0.36,
+     "y": 0.67,
+     "s": 1.2,
+     "kind": "water"
+    },
+    {
+     "what": "splash",
+     "x": 0.32,
+     "y": 0.56,
+     "s": 0.8,
+     "at": 0.1
+    },
+    {
+     "what": "cleanbadge",
+     "x": 0.3,
+     "y": 0.42,
+     "s": 1,
+     "at": 0.4
+    },
+    {
+     "what": "rock",
+     "x": 0.22,
+     "y": 0.66,
+     "s": 1
+    },
+    {
+     "what": "reeds",
+     "x": 0.85,
+     "y": 0.7,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "कालू उड़ कर चिंकी के पास आया। देखो चिंकी बहन, मेरी चोंच, बिल्कुल साफ़!",
+    "en": "Kalu flew back to Chinki. Look, Sister Chinki, my beak is all clean!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.27,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "sparrow",
+     "x": 0.78,
+     "y": 0.92,
+     "s": 3,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "khichdi",
+     "x": 0.53,
+     "y": 0.78,
+     "s": 1.3,
+     "kind": "full"
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "चिंकी बोली: शाबाश कालू भैया! आओ, साथ में खिचड़ी खाते हैं। और दोनों ने, मज़े से खिचड़ी खाई।",
+    "en": "Chinki said: Well done, Brother Kalu! Come, let's eat khichdi together. And they both happily ate the khichdi."
+   },
+   "bg": "village",
+   "mood": "evening",
+   "actors": [
+    {
+     "who": "crow",
+     "x": 0.3,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "happy"
+    },
+    {
+     "who": "sparrow",
+     "x": 0.72,
+     "y": 0.92,
+     "s": 3,
+     "action": "happy",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "leafplates",
+     "x": 0.5,
+     "y": 0.8,
+     "s": 1.8
+    },
+    {
+     "what": "tree",
+     "x": 0.92,
+     "y": 0.72,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "hi": "तो बच्चों, हमने क्या सीखा? खाना खाने से पहले, हमेशा हाथ और मुँह धोओ।",
+    "en": "So children, what did we learn? Before eating, always wash your hands and face."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.28,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "idle",
+     "talk": true
+    },
+    {
+     "who": "sparrow",
+     "x": 0.75,
+     "y": 0.9,
+     "s": 3,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "card": {
+    "hi": "पहले हाथ धोओ, फिर खाना खाओ!",
+    "en": "First wash your hands, then eat!"
+   }
+  },
+  {
+   "text": {
+    "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+    "en": "Bye bye, children! Do come back for Nani's next story."
+   },
+   "bg": "garden",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.22,
+     "y": 0.98,
+     "s": 1.5,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "crow",
+     "x": 0.72,
+     "y": 0.9,
+     "s": 1.6,
+     "action": "happy"
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    }
+   ],
+   "minSec": 4
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep40-sparrow-crow/hi/ep40-sparrow-crow-hi.mp4",
+   "thumb": "kids/episodes/ep40-sparrow-crow/hi/thumb.png",
+   "sheet": "kids/episodes/ep40-sparrow-crow/hi/sheet.jpg",
+   "seconds": 134,
+   "status": "uploaded",
+   "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"#title-textarea #textbox\")\n    - locator resolved to <div id=\"textbox\" slot=\"input\" tabindex=\"0\" role=\"textbox\" aria-required=\"true\" aria-invalid=\"false\" aria-disabled=\"false\" contenteditable=\"true\" class=\"style-scope ytcp-s (screenshot kids/logs/upload-shots/ep40-sparrow-crow-hi-190939.png)",
+   "url": "https://youtu.be/6lCswCPadYM",
+   "visibility": "public"
+  }
+ }
+}

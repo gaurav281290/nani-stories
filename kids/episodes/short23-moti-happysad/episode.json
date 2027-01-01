@@ -1,0 +1,202 @@
+{
+  "slug": "short23-moti-happysad",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Happy or sad?",
+    "hi": "खुश या उदास?"
+  },
+  "thumbTitle": {
+    "en": "Happy or sad?",
+    "hi": "खुश या उदास?"
+  },
+  "source": "Original feelings game Short based on our retelling of the public-domain Abhinha Jataka (Cowell 1895-1907).",
+  "musicSeed": 233,
+  "thumbScene": "happysad",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ मोती। चलो खेलें, खुश या उदास!",
+        "en": "Namaste! I am Moti. Let's play happy or sad!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.45,
+          "y": 0.86,
+          "s": 3.6,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मोती को चावल मिला। खुश या उदास? खुश!",
+        "en": "Moti got some rice. Happy or sad? Happy!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.22,
+          "y": 0.86,
+          "s": 2,
+          "action": "eat"
+        }
+      ],
+      "props": [
+        {
+          "what": "ricetub",
+          "x": 0.8,
+          "y": 0.86,
+          "s": 1.2,
+          "kind": "spill"
+        },
+        {
+          "what": "moodbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "happy",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मंगल हाथी अकेला है। खुश या उदास? उदास!",
+        "en": "Mangal the elephant is alone. Happy or sad? Sad!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.42,
+          "y": 0.86,
+          "s": 1.75,
+          "action": "sad",
+          "royal": true
+        }
+      ],
+      "props": [
+        {
+          "what": "moodbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "sad",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मोती झूला झूल रहा है। खुश या उदास? खुश!",
+        "en": "Moti is swinging. Happy or sad? Happy!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.33,
+          "y": 0.86,
+          "s": 1.3,
+          "action": "swing",
+          "royal": true,
+          "rider": "moti"
+        }
+      ],
+      "props": [
+        {
+          "what": "moodbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "happy",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मोती का दोस्त दूर है। खुश या उदास? उदास!",
+        "en": "Moti's friend is far away. Happy or sad? Sad!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "moti",
+          "x": 0.45,
+          "y": 0.86,
+          "s": 3.4,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "moodbadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "sad",
+          "at": 0.72
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "मोती और मंगल की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch Moti and Mangal's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "moti",
+          "x": 0.74,
+          "y": 0.9,
+          "s": 2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short23-moti-happysad/hi/short23-moti-happysad-hi.mp4",
+      "thumb": "kids/episodes/short23-moti-happysad/hi/thumb.png",
+      "sheet": "kids/episodes/short23-moti-happysad/hi/sheet.jpg",
+      "seconds": 32,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/NBJWcbkIXDw",
+      "visibility": "public"
+    }
+  }
+}

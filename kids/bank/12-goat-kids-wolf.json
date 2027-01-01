@@ -1,0 +1,32 @@
+{
+  "name": "goat-kids-wolf",
+  "title": {"hi": "बकरी के बच्चे और भेड़िया", "en": "The Little Goats and the Wolf"},
+  "emoji": "🐐",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Wolf and the Kid, also told as an Indian village folk tale of the mother goat's song (public domain). Gentle version: the wolf cannot sing the song sweetly, the kids keep the door shut and the wolf simply goes away.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, मीनू बकरी और उसके दो बच्चों की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Meenu the goat and her two little kids."},
+  "scenes": [
+    {"hi": "जंगल के पास, एक छोटे से घर में, मीनू बकरी रहती थी। साथ में थे उसके बच्चे, टिन्नी और मिन्नी।", "en": "Near the forest, in a little house, lived Meenu the goat. With her were her kids, Tinni and Minni.", "bg": "forest", "a": [["goat", "happy"], ["goat", "bleat"], ["goat", "happy"]]},
+    {"hi": "एक दिन मीनू अम्मा बोली: बच्चो, मैं घास और आम लाने जा रही हूँ।", "en": "One day Mother Meenu said: Children, I am going to bring grass and mangoes.", "bg": "room", "a": [["goat", "bleat"], ["goat", "happy"]], "p": ["basket"]},
+    {"hi": "जब मैं आऊँगी, तो हमारा गाना गाऊँगी: टिन टिन टिन, अम्मा आई, घास और आम लाई!", "en": "When I come back, I will sing our song: Ting ting ting, Mother is here, she brought grass and mangoes!", "bg": "room", "a": [["goat", "happy"], ["goat", "happy"]], "zoom": true},
+    {"hi": "अम्मा बोली: इस गाने के बिना, किसी के लिए भी दरवाज़ा मत खोलना!", "en": "Mother said: Without this song, don't open the door for anyone!", "bg": "room", "a": [["goat", "bleat"], ["goat", "happy"], ["goat", "happy"]]},
+    {"hi": "टिन्नी और मिन्नी बोलीं: ठीक है अम्मा! में में!", "en": "Tinni and Minni said: All right, Mother! Meh meh!", "bg": "room", "a": [["goat", "bleat"], ["goat", "bleat"]]},
+    {"hi": "पेड़ के पीछे, भूरा भेड़िया खड़ा था। उसने सब सुन लिया। अहा! मैं भी गाना गाऊँगा!", "en": "Behind a tree stood Bhura the wolf. He heard everything. Aha! I will sing the song too!", "bg": "forest", "a": [["wolf", "think"]]},
+    {"hi": "भेड़िया दरवाज़े पर आया। ठक ठक ठक!", "en": "The wolf came to the door. Knock knock knock!", "bg": "forest", "a": [["wolf", "walk"]]},
+    {"hi": "उसने गाया: टिन टिन टिन, अम्मा आई! पर उसकी आवाज़ थी मोटी मोटी: हुआँ हुआँ!", "en": "He sang: Ting ting ting, Mother is here! But his voice was big and rough: Howl, howl!", "bg": "forest", "a": [["wolf", "howl"]], "p": ["noisebubble"], "zoom": true},
+    {"hi": "टिन्नी बोली: यह अम्मा की आवाज़ नहीं है! अम्मा की आवाज़ तो मीठी है।", "en": "Tinni said: That is not Mother's voice! Mother's voice is sweet.", "bg": "room", "a": [["goat", "bleat"], ["goat", "sad"]]},
+    {"hi": "मिन्नी बोली: हम दरवाज़ा नहीं खोलेंगे! में में!", "en": "Minni said: We will not open the door! Meh meh!", "bg": "room", "a": [["goat", "sad"], ["goat", "bleat"]], "say": 1, "zoom": true},
+    {"hi": "भेड़िये ने फिर गाया, और फिर गाया। हुआँ हुआँ! पर दरवाज़ा नहीं खुला।", "en": "The wolf sang again, and again. Howl, howl! But the door did not open.", "bg": "forest", "a": [["wolf", "howl"]]},
+    {"hi": "भेड़िया बोला: ये बच्चे तो बहुत समझदार हैं! और वह जंगल में चला गया।", "en": "The wolf said: These kids are very clever! And he went away into the forest.", "bg": "forest", "a": [["wolf", "walk"]]},
+    {"hi": "शाम को मीनू अम्मा आई, और मीठी आवाज़ में गाया: टिन टिन टिन, अम्मा आई, घास और आम लाई!", "en": "In the evening Mother Meenu came and sang sweetly: Ting ting ting, Mother is here, she brought grass and mangoes!", "bg": "forest", "mood": "evening", "a": [["goat", "happy"]], "p": ["basket"]},
+    {"hi": "बच्चों ने झट से दरवाज़ा खोला। अम्मा! अम्मा! और अम्मा को गले लगा लिया।", "en": "The kids quickly opened the door. Mother! Mother! And they hugged her.", "bg": "room", "mood": "evening", "a": [["goat", "happy"], ["goat", "happy"]], "p": ["hearts"]},
+    {"hi": "बच्चों ने भेड़िये की बात बताई। अम्मा बोली: शाबाश! तुमने मेरी बात मानी। चलो, आम खाएँ! यम यम!", "en": "The kids told her about the wolf. Mother said: Well done! You listened to me. Come, let's eat mangoes! Yum yum!", "bg": "room", "mood": "evening", "a": [["goat", "bleat"], ["goat", "happy"], ["goat", "happy"]]}
+  ],
+  "moral": {"hi": "हमेशा अम्मा की बात मानो। अनजान के लिए दरवाज़ा मत खोलो।", "en": "Always listen to your mother. Don't open the door to strangers."},
+  "card": {"hi": "अनजान के लिए दरवाज़ा मत खोलो!", "en": "Don't open the door to strangers!"},
+  "describe": "मीनू अम्मा अपने बच्चों को एक मीठा गाना सिखाती है। भूरा भेड़िया गाना गाता है, पर क्या टिन्नी और मिन्नी दरवाज़ा खोलेंगी? देखो नानी की कहानी में।",
+  "tags": ["बकरी के बच्चे और भेड़िया", "goat and wolf story hindi", "bakri aur bhediya", "stranger safety story for kids", "hindi kahani bacchon ki"],
+  "thumb": 13,
+  "short": {"host": "goat", "name": {"hi": "टिन्नी बकरी", "en": "Tinni the goat"}, "bg": "field", "count": "basket", "upto": 4,
+            "sound": "में में!", "end": {"hi": "भेड़िये ने गाना गाया, फिर क्या हुआ? पूरी कहानी नानी के साथ देखो!", "en": "The wolf sang the song. What happened next? Watch the full story with Nani!"}}
+}

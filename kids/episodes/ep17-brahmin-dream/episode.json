@@ -1,0 +1,773 @@
+{
+  "slug": "ep17-brahmin-dream",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Pot of Dreams",
+    "hi": "सपनों का घड़ा"
+  },
+  "thumbTitle": {
+    "en": "The Pot of Dreams",
+    "hi": "सपनों का घड़ा"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), the Brahmin's dream. Softened: he dances in his dream and kicks the pot by accident; he laughs, then works for a real cow.",
+  "musicSeed": 171,
+  "thumbScene": "brahmindream",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी पंडित जी और सपनों के घड़े की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of Pandit ji and the pot of dreams!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में भोला पंडित रहते थे। उन्हें सपने देखना बहुत पसंद था।",
+        "en": "Bhola Pandit lived in a village. He loved to dream."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.94,
+          "s": 1.7,
+          "action": "think"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "एक दिन एक किसान ने उन्हें आटे से भरा घड़ा दिया।",
+        "en": "One day a farmer gave him a pot full of flour."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.22,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy"
+        },
+        {
+          "who": "pandit",
+          "x": 0.78,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.5,
+          "y": 0.85,
+          "s": 1.15,
+          "kind": "full"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पंडित जी बोले, वाह! इतना सारा आटा! धन्यवाद भाई!",
+        "en": "Pandit ji said, Wow! So much flour! Thank you, brother!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.36,
+          "y": 0.94,
+          "s": 1.7,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.66,
+          "y": 0.85,
+          "s": 1.35,
+          "kind": "full"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "घर आकर उन्होंने घड़ा रस्सी से टाँग दिया।",
+        "en": "Back home, he hung the pot up with a rope."
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "point"
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.57,
+          "y": 0.865,
+          "s": 1.5,
+          "kind": "hang"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर वे खाट पर लेट गए और घड़े को देखने लगे।",
+        "en": "Then he lay down on his cot and looked at the pot."
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cotpandit",
+          "x": 0.4,
+          "y": 0.865,
+          "s": 1.5,
+          "action": "lie"
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.57,
+          "y": 0.865,
+          "s": 1.5,
+          "kind": "hang"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "वे बोले, मैं यह आटा बेचूँगा। मुझे बहुत पैसे मिलेंगे!",
+        "en": "He said, I will sell this flour. I will get lots of money!"
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cotpandit",
+          "x": 0.4,
+          "y": 0.865,
+          "s": 1.5,
+          "action": "lie",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.57,
+          "y": 0.865,
+          "s": 1.5,
+          "kind": "hang"
+        },
+        {
+          "what": "coinbubble",
+          "x": 0.33,
+          "y": 0.35,
+          "s": 1.15,
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "थोड़ी देर में पंडित जी सो गए।",
+        "en": "After a little while, Pandit ji fell asleep."
+      },
+      "bg": "room",
+      "mood": "night",
+      "actors": [
+        {
+          "who": "cotpandit",
+          "x": 0.4,
+          "y": 0.865,
+          "s": 1.5,
+          "action": "sleep"
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.57,
+          "y": 0.865,
+          "s": 1.5,
+          "kind": "hang"
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "सपने में उन्होंने बहुत सारी बकरियाँ खरीदीं। में में!",
+        "en": "In his dream he bought lots of goats. Baa, baa!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy"
+        },
+        {
+          "who": "goat",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "bleat"
+        },
+        {
+          "who": "goat",
+          "x": 0.33,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy"
+        },
+        {
+          "who": "goat",
+          "x": 0.67,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "goat",
+          "x": 0.8,
+          "y": 0.88,
+          "s": 1.35,
+          "action": "bleat",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर बड़ी बड़ी गायें आ गईं। और बहुत सारा दूध!",
+        "en": "Then big cows came along. And lots of milk!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.24,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "moo"
+        },
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy"
+        },
+        {
+          "who": "cow",
+          "x": 0.76,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर पंडित जी ने एक बड़ा सा महल बनाया। वाह!",
+        "en": "Then Pandit ji built a great big palace. Wow!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "महल में सब नाचने लगे। धिन धिन ता! धिन धिन ता!",
+        "en": "In the palace everyone began to dance. Dhin dhin ta! Dhin dhin ta!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.22,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy"
+        },
+        {
+          "who": "pandit",
+          "x": 0.5,
+          "y": 0.91,
+          "s": 1.5,
+          "action": "dance"
+        },
+        {
+          "who": "cow",
+          "x": 0.78,
+          "y": 0.9,
+          "s": 1.2,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bunting",
+          "x": 0.5,
+          "y": 0.16,
+          "s": 1
+        },
+        {
+          "what": "notes",
+          "x": 0.36,
+          "y": 0.36,
+          "s": 0.9
+        },
+        {
+          "what": "notes",
+          "x": 0.64,
+          "y": 0.36,
+          "s": 0.9
+        },
+        {
+          "what": "dreamframe",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "नाचते नाचते पंडित जी ने ज़ोर से पैर उठाया! धड़ाम!",
+        "en": "Dancing and dancing, Pandit ji kicked up his foot! Crash!"
+      },
+      "bg": "room",
+      "mood": "night",
+      "actors": [
+        {
+          "who": "cotpandit",
+          "x": 0.4,
+          "y": 0.865,
+          "s": 1.5,
+          "action": "kick"
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.57,
+          "y": 0.865,
+          "s": 1.5,
+          "kind": "fall",
+          "at": 0.66
+        }
+      ],
+      "minSec": 4.5
+    },
+    {
+      "text": {
+        "hi": "अरे! घड़ा टूट गया। सारा आटा नीचे गिर गया।",
+        "en": "Oh no! The pot broke. All the flour fell down."
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.32,
+          "y": 0.93,
+          "s": 1.6,
+          "action": "surprised",
+          "kind": "flour"
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.7,
+          "y": 0.84,
+          "s": 1.5,
+          "kind": "broken"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पंडित जी आटे से सफ़ेद हो गए! चुनमुन बकरी हँसने लगी।",
+        "en": "Pandit ji was all white with flour! Chunmun the goat began to laugh."
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.36,
+          "y": 0.95,
+          "s": 1.8,
+          "action": "sorry",
+          "kind": "flour"
+        },
+        {
+          "who": "goat",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.6,
+          "action": "bleat",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "वे बोले, न पैसे, न गाय, न महल! यह तो बस सपना था!",
+        "en": "He said, No money, no cow, no palace! It was only a dream!"
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.36,
+          "y": 0.94,
+          "s": 1.7,
+          "action": "surprised",
+          "kind": "flour",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flourpot",
+          "x": 0.7,
+          "y": 0.84,
+          "s": 1.5,
+          "kind": "broken"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर पंडित जी भी हँस पड़े। अब मैं मेहनत भी करूँगा!",
+        "en": "Then Pandit ji laughed too. Now I will work hard as well!"
+      },
+      "bg": "room",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.36,
+          "y": 0.94,
+          "s": 1.7,
+          "action": "laugh",
+          "kind": "flour",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "अगले दिन से वे रोज़ बच्चों को पढ़ाने लगे।",
+        "en": "From the next day, he taught the children every day."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.28,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "read"
+        },
+        {
+          "who": "sonu",
+          "x": 0.58,
+          "y": 0.93,
+          "s": 1,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "akku",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1,
+          "action": "idle",
+          "flip": true
+        },
+        {
+          "who": "tikku",
+          "x": 0.86,
+          "y": 0.93,
+          "s": 1,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "और धीरे धीरे उन्होंने एक सच्ची गाय खरीद ली! गाय बोली, माँ!",
+        "en": "And little by little, he bought a real cow! The cow said, Moo!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.3,
+          "y": 0.93,
+          "s": 1.5,
+          "action": "happy"
+        },
+        {
+          "who": "cow",
+          "x": 0.68,
+          "y": 0.92,
+          "s": 1.5,
+          "action": "moo",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? सपने देखो, और मेहनत भी करो।",
+        "en": "So children, what did we learn? Dream, and work hard too."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "pandit",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "सपने देखो, मेहनत भी करो!",
+        "en": "Dream, and work hard too!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "pandit",
+          "x": 0.72,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep17-brahmin-dream/hi/ep17-brahmin-dream-hi.mp4",
+      "thumb": "kids/episodes/ep17-brahmin-dream/hi/thumb.png",
+      "sheet": "kids/episodes/ep17-brahmin-dream/hi/sheet.jpg",
+      "seconds": 104,
+      "status": "uploaded",
+      "url": "https://youtu.be/lQ_-52bF3Jo",
+      "visibility": "public"
+    }
+  }
+}

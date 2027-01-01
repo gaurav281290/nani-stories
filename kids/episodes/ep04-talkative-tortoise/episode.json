@@ -1,0 +1,852 @@
+{
+ "slug": "ep04-talkative-tortoise",
+ "format": "long",
+ "langs": [
+  "hi"
+ ],
+ "engine": "human",
+ "title": {
+  "en": "The Talkative Tortoise",
+  "hi": "बातूनी कछुआ"
+ },
+ "thumbTitle": {
+  "en": "The Talkative Tortoise",
+  "hi": "बातूनी कछुआ"
+ },
+ "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), 'The Tortoise and the Geese', and the Kacchapa Jataka (Cowell). Softened: the tortoise lands safely in a pond.",
+ "musicSeed": 41,
+ "thumbScene": "tortoise",
+ "scenes": [
+  {
+   "text": {
+    "en": "Namaste, children! Today Nani has a story about a chatty tortoise. He talked a lot, a whole lot!",
+    "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक बातूनी कछुए की कहानी। वह बहुत, बहुत बातें करता था!"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "minSec": 5,
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.86,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "In a pretty pond lived a tortoise named Kambu. He had two best friends, two geese.",
+    "hi": "एक सुंदर तालाब में कम्बू नाम का एक कछुआ रहता था। उसके दो पक्के दोस्त थे, दो हंस।"
+   },
+   "bg": "pond",
+   "mood": "day",
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.35,
+    "y": 0.7
+   },
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.17,
+     "y": 0.86,
+     "s": 1.19,
+     "action": "happy"
+    },
+    {
+     "who": "goose",
+     "x": 0.31,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "idle"
+    },
+    {
+     "who": "goose",
+     "x": 0.43,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.04,
+     "y": 0.8,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Kambu talked all day long. Chatter, chatter, chatter! In the morning, in the evening, even while eating!",
+    "hi": "कम्बू दिन भर बोलता रहता। बक-बक-बक! सुबह भी, शाम भी, खाते समय भी!"
+   },
+   "bg": "pond",
+   "mood": "day",
+   "cam": {
+    "zoom": [
+     1.05,
+     1.2
+    ],
+    "x": 0.3,
+    "y": 0.68
+   },
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 1.36,
+     "action": "talk",
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.42,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.04,
+     "y": 0.8,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "One year, the rain did not come. The sun was very hot. The pond began to dry up.",
+    "hi": "एक बार बारिश नहीं हुई। धूप बहुत तेज़ थी। तालाब का पानी सूखने लगा।"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 1.19,
+     "action": "sad"
+    },
+    {
+     "who": "goose",
+     "x": 0.44,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "sad"
+    },
+    {
+     "who": "goose",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "The geese said, Kambu, there is no water left here. We will fly far away to a big lake.",
+    "hi": "हंस बोले, कम्बू, यहाँ पानी नहीं बचा। हम दूर एक बड़ी झील पर उड़कर जाएँगे।"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "cam": {
+    "zoom": [
+     1,
+     1.12
+    ],
+    "x": 0.4,
+    "y": 0.7
+   },
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 1.19,
+     "action": "sad"
+    },
+    {
+     "who": "goose",
+     "x": 0.44,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "talk",
+     "flip": true,
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "worried",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "Kambu cried, But I cannot fly! Please take me with you!",
+    "hi": "कम्बू रो पड़ा, पर मैं तो उड़ नहीं सकता! मुझे भी ले चलो ना!"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "cam": {
+    "zoom": [
+     1.05,
+     1.22
+    ],
+    "x": 0.3,
+    "y": 0.68
+   },
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.28,
+     "y": 0.86,
+     "s": 1.36,
+     "action": "sad",
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.44,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "worried",
+     "flip": true
+    },
+    {
+     "who": "goose",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "sad",
+     "flip": true
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "The geese thought, and ting! They had an idea. They brought a strong stick.",
+    "hi": "हंसों ने सोचा, और टिंग! उन्हें एक तरकीब सूझी। वे एक मज़बूत लकड़ी ले आए।"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.18,
+     "y": 0.86,
+     "s": 1.19,
+     "action": "idle"
+    },
+    {
+     "who": "goose",
+     "x": 0.44,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "think",
+     "flip": true
+    },
+    {
+     "who": "goose",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "think",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "bulb",
+     "x": 0.49,
+     "y": 0.4,
+     "s": 0.8,
+     "at": 0.25
+    },
+    {
+     "what": "stick",
+     "x": 0.4,
+     "y": 0.92,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Kambu, hold the middle of the stick with your mouth. We will hold the ends and fly.",
+    "hi": "कम्बू, तुम लकड़ी को बीच में मुँह से पकड़ो। हम दोनों किनारे पकड़कर उड़ेंगे।"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.18,
+     "y": 0.86,
+     "s": 1.19,
+     "action": "happy"
+    },
+    {
+     "who": "goose",
+     "x": 0.44,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "talk",
+     "flip": true,
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 0.6,
+     "y": 0.8,
+     "s": 1.4,
+     "action": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "stick",
+     "x": 0.4,
+     "y": 0.92,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "But remember, don't say a single word on the way! If you open your mouth, you will fall!",
+    "hi": "पर याद रखना, रास्ते में एक भी शब्द मत बोलना! मुँह खोला, तो गिर जाओगे!"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "cam": {
+    "zoom": [
+     1.05,
+     1.18
+    ],
+    "x": 0.36,
+    "y": 0.66
+   },
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.2,
+     "y": 0.86,
+     "s": 1.27,
+     "action": "nod"
+    },
+    {
+     "who": "goose",
+     "x": 0.44,
+     "y": 0.8,
+     "s": 1.54,
+     "action": "worried",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "stick",
+     "x": 0.4,
+     "y": 0.92,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Kambu nodded, yes yes! He held the stick tight. And whoosh! Up went all three.",
+    "hi": "कम्बू ने सिर हिलाया, हाँ हाँ! उसने लकड़ी कसकर पकड़ ली। और फुर्र! तीनों उड़ चले।"
+   },
+   "bg": "pond",
+   "mood": "hot",
+   "minSec": 5,
+   "actors": [
+    {
+     "who": "flight",
+     "x": 0.45,
+     "y": 0.74,
+     "s": 0.8,
+     "action": "carry",
+     "to": {
+      "x": 0.62,
+      "y": 0.3
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "They flew high, very high. Below, the fields, trees and village looked tiny.",
+    "hi": "वे ऊँचे, बहुत ऊँचे उड़ते गए। नीचे खेत, पेड़ और गाँव छोटे-छोटे दिख रहे थे।"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "cam": {
+    "zoom": [
+     1,
+     1.08
+    ],
+    "x": 0.5,
+    "y": 0.45
+   },
+   "actors": [
+    {
+     "who": "flight",
+     "x": 0.5,
+     "y": 0.36,
+     "s": 0.95,
+     "action": "carry"
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "Down below, the village animals looked up and laughed, Look! A flying tortoise! Ha ha ha!",
+    "hi": "नीचे गाँव के जानवर ऊपर देखकर हँसने लगे, अरे देखो! उड़ता हुआ कछुआ! हा हा हा!"
+   },
+   "bg": "village",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "flight",
+     "x": 0.15,
+     "y": 0.2,
+     "s": 0.5,
+     "action": "carry",
+     "to": {
+      "x": 0.85,
+      "y": 0.16
+     }
+    },
+    {
+     "who": "monkey",
+     "x": 0.25,
+     "y": 0.92,
+     "s": 1,
+     "action": "happy",
+     "talk": true
+    },
+    {
+     "who": "hare",
+     "x": 0.5,
+     "y": 0.92,
+     "s": 1.2,
+     "action": "laugh"
+    },
+    {
+     "who": "crow",
+     "x": 0.74,
+     "y": 0.9,
+     "s": 1,
+     "flip": true,
+     "action": "happy"
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Kambu got cross. He just had to say something!",
+    "hi": "कम्बू को गुस्सा आ गया। उसे कुछ बोलना था!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "cam": {
+    "zoom": [
+     1.05,
+     1.4
+    ],
+    "x": 0.47,
+    "y": 0.48
+   },
+   "minSec": 4,
+   "actors": [
+    {
+     "who": "flight",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 0.95,
+     "action": "angry"
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "He opened his mouth, Why are you laughing?",
+    "hi": "उसने मुँह खोला, तुम क्यों हँसते हो?"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "cam": {
+    "zoom": [
+     1.3,
+     1.3
+    ],
+    "x": 0.47,
+    "y": 0.5
+   },
+   "minSec": 3.5,
+   "actors": [
+    {
+     "who": "flight",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 0.95,
+     "action": "oops"
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "Oh no no no! Kambu began to fall!",
+    "hi": "अरे रे रे! कम्बू नीचे गिरने लगा!"
+   },
+   "bg": "sky",
+   "mood": "day",
+   "minSec": 4.5,
+   "actors": [
+    {
+     "who": "flight",
+     "x": 0.5,
+     "y": 0.3,
+     "s": 0.95,
+     "action": "empty",
+     "to": {
+      "x": 0.7,
+      "y": 0.22
+     }
+    },
+    {
+     "who": "tortoise",
+     "x": 0.47,
+     "y": 0.55,
+     "s": 1.2,
+     "action": "fall",
+     "to": {
+      "x": 0.42,
+      "y": 1.25
+     }
+    }
+   ],
+   "props": []
+  },
+  {
+   "text": {
+    "en": "But he was lucky! He fell right into a pond. SPLASH!",
+    "hi": "पर किस्मत अच्छी थी! वह सीधा एक तालाब में गिरा। छपाक!"
+   },
+   "bg": "pond",
+   "mood": "day",
+   "minSec": 4.5,
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.55,
+     "y": -0.1,
+     "s": 1.3,
+     "action": "fall",
+     "jumpTo": {
+      "x": 0.66,
+      "y": 0.88
+     },
+     "vanishAt": 0.56
+    }
+   ],
+   "props": [
+    {
+     "what": "splash",
+     "x": 0.66,
+     "y": 0.82,
+     "s": 1.5,
+     "at": 0.55
+    },
+    {
+     "what": "reeds",
+     "x": 0.04,
+     "y": 0.8,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Kambu was not hurt. But he felt very silly. The geese flew down and said, See, Kambu?",
+    "hi": "कम्बू को चोट नहीं लगी। पर वह बहुत शर्मिंदा था। हंस नीचे उतरे और बोले, देखा, कम्बू?"
+   },
+   "bg": "pond",
+   "mood": "day",
+   "actors": [
+    {
+     "who": "tortoise",
+     "x": 0.66,
+     "y": 0.84,
+     "s": 1.3,
+     "action": "swim"
+    },
+    {
+     "who": "goose",
+     "x": 1.2,
+     "y": 0.25,
+     "s": 1.3,
+     "action": "fly",
+     "flip": true,
+     "to": {
+      "x": 0.3,
+      "y": 0.82
+     },
+     "talk": true
+    },
+    {
+     "who": "goose",
+     "x": 1.35,
+     "y": 0.2,
+     "s": 1.3,
+     "action": "fly",
+     "flip": true,
+     "to": {
+      "x": 0.2,
+      "y": 0.84
+     }
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.04,
+     "y": 0.8,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Kambu said, Yes friends, I should have thought first, and then spoken.",
+    "hi": "कम्बू बोला, हाँ दोस्तों, मुझे पहले सोचना चाहिए था, फिर बोलना चाहिए था।"
+   },
+   "bg": "pond",
+   "mood": "day",
+   "cam": {
+    "zoom": [
+     1,
+     1.15
+    ],
+    "x": 0.5,
+    "y": 0.72
+   },
+   "actors": [
+    {
+     "who": "goose",
+     "x": 0.2,
+     "y": 0.84,
+     "s": 1.4,
+     "action": "idle"
+    },
+    {
+     "who": "goose",
+     "x": 0.32,
+     "y": 0.82,
+     "s": 1.4,
+     "action": "happy"
+    },
+    {
+     "who": "tortoise",
+     "x": 0.7,
+     "y": 0.82,
+     "s": 1.4,
+     "action": "swim",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "props": [
+    {
+     "what": "reeds",
+     "x": 0.04,
+     "y": 0.8,
+     "s": 1
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "So children, what did we learn? Think before you speak! And sometimes it is good to stay quiet.",
+    "hi": "तो बच्चों, हमने क्या सीखा? बोलने से पहले सोचो! और कभी-कभी चुप रहना भी अच्छा होता है।"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "card": {
+    "en": "Think before you speak!",
+    "hi": "पहले सोचो, फिर बोलो!"
+   },
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "talk": true
+    },
+    {
+     "who": "tortoise",
+     "x": 0.82,
+     "y": 0.86,
+     "s": 1,
+     "action": "happy",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    }
+   ]
+  },
+  {
+   "text": {
+    "en": "Bye-bye, children! See you again in Nani's stories.",
+    "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।"
+   },
+   "bg": "garden",
+   "mood": "day",
+   "minSec": 4,
+   "actors": [
+    {
+     "who": "nani",
+     "x": 0.42,
+     "y": 0.98,
+     "s": 1.55,
+     "action": "wave",
+     "talk": true
+    },
+    {
+     "who": "tortoise",
+     "x": 0.82,
+     "y": 0.86,
+     "s": 1,
+     "action": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "flower",
+     "x": 0.06,
+     "y": 0.99,
+     "s": 1.3
+    },
+    {
+     "what": "flower",
+     "x": 0.14,
+     "y": 0.98,
+     "s": 1.1,
+     "color": "#f06595"
+    },
+    {
+     "what": "flower",
+     "x": 0.88,
+     "y": 0.99,
+     "s": 1.3,
+     "color": "#fcc419"
+    },
+    {
+     "what": "flower",
+     "x": 0.95,
+     "y": 0.97,
+     "s": 1.1,
+     "color": "#cc5de8"
+    },
+    {
+     "what": "rangoli",
+     "x": 0.72,
+     "y": 0.97,
+     "s": 0.5
+    }
+   ]
+  }
+ ],
+ "renders": {
+  "hi": {
+   "file": "kids/episodes/ep04-talkative-tortoise/hi/ep04-talkative-tortoise-hi.mp4",
+   "thumb": "kids/episodes/ep04-talkative-tortoise/hi/thumb.png",
+   "sheet": "kids/episodes/ep04-talkative-tortoise/hi/sheet.jpg",
+   "seconds": 125,
+   "status": "uploaded",
+   "url": "https://youtu.be/Dp-utLt1K7g",
+   "visibility": "public",
+   "subtitles": "en"
+  }
+ }
+}

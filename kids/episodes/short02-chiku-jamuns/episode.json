@@ -1,0 +1,315 @@
+{
+  "slug": "short02-chiku-jamuns",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count jamuns with Chiku!",
+    "hi": "चीकू के साथ जामुन गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count with Chiku!",
+    "hi": "चीकू के साथ गिनो!"
+  },
+  "source": "Original counting short based on our retelling of the public-domain Panchatantra tale.",
+  "musicSeed": 29,
+  "scenes": [
+    {
+      "text": {
+        "en": "Hello! I am Chiku the monkey. I live in a jamun tree!",
+        "hi": "नमस्ते! मैं हूँ चीकू बंदर। मैं जामुन के पेड़ पर रहता हूँ!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.24,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "reeds",
+          "x": 0.93,
+          "y": 0.99,
+          "s": 1.4
+        }
+      ],
+      "minSec": 4.5,
+      "actors": [
+        {
+          "who": "monkey",
+          "x": 0.28,
+          "y": 0.6,
+          "s": 1.3,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1.2,
+          1.05
+        ],
+        "x": 0.3,
+        "y": 0.55
+      }
+    },
+    {
+      "text": {
+        "en": "And this is my friend, Magru the crocodile. He is hungry!",
+        "hi": "और यह है मेरा दोस्त, मगरू मगरमच्छ। उसे भूख लगी है!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.24,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "reeds",
+          "x": 0.93,
+          "y": 0.99,
+          "s": 1.4
+        }
+      ],
+      "actors": [
+        {
+          "who": "croc",
+          "x": 1.4,
+          "y": 0.8,
+          "s": 2,
+          "flip": true,
+          "action": "swim",
+          "to": {
+            "x": 0.68,
+            "y": 0.8
+          }
+        },
+        {
+          "who": "monkey",
+          "x": 0.28,
+          "y": 0.6,
+          "s": 1.3,
+          "action": "sit"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Let's give him sweet jamuns. Count with me!",
+        "hi": "चलो, उसे मीठे जामुन दें। मेरे साथ गिनो!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.24,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "reeds",
+          "x": 0.93,
+          "y": 0.99,
+          "s": 1.4
+        },
+        {
+          "what": "bulb",
+          "x": 0.3,
+          "y": 0.36,
+          "s": 0.9,
+          "at": 0.2
+        }
+      ],
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.68,
+          "y": 0.8,
+          "s": 2,
+          "flip": true,
+          "action": "idle",
+          "talk": false
+        },
+        {
+          "who": "monkey",
+          "x": 0.28,
+          "y": 0.6,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One, yum! Two, yum! Three, yum! Four, yum! Five, yum!",
+        "hi": "एक, वाह! दो, वाह! तीन, वाह! चार, वाह! पाँच, वाह!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.24,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "reeds",
+          "x": 0.93,
+          "y": 0.99,
+          "s": 1.4
+        }
+      ],
+      "minSec": 11,
+      "count": true,
+      "drops": {
+        "n": 5,
+        "from": {
+          "x": 0.36,
+          "y": 0.54
+        },
+        "to": {
+          "x": 0.4,
+          "y": 0.78
+        }
+      },
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.68,
+          "y": 0.8,
+          "s": 2,
+          "flip": true,
+          "action": "eat"
+        },
+        {
+          "who": "monkey",
+          "x": 0.28,
+          "y": 0.6,
+          "s": 1.3,
+          "action": "throw"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Yum, yum! Thank you, Chiku! How many jamuns did Magru eat? Five!",
+        "hi": "वाह, कितने मीठे! धन्यवाद, चीकू! मगरू ने कितने जामुन खाए? पाँच!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.24,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "reeds",
+          "x": 0.93,
+          "y": 0.99,
+          "s": 1.4
+        }
+      ],
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.68,
+          "y": 0.8,
+          "s": 2,
+          "flip": true,
+          "action": "laugh",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.28,
+          "y": 0.6,
+          "s": 1.3,
+          "action": "happy"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "en": "But is Magru a true friend? Watch the full story with Nani!",
+        "hi": "पर क्या मगरू सच्चा दोस्त है? पूरी कहानी नानी के साथ देखो!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "props": [
+        {
+          "what": "jamuntree",
+          "x": 0.24,
+          "y": 0.8,
+          "s": 1.05
+        },
+        {
+          "what": "reeds",
+          "x": 0.93,
+          "y": 0.99,
+          "s": 1.4
+        }
+      ],
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "croc",
+          "x": 0.68,
+          "y": 0.8,
+          "s": 2,
+          "flip": true,
+          "action": "idle"
+        },
+        {
+          "who": "monkey",
+          "x": 0.28,
+          "y": 0.6,
+          "s": 1.3,
+          "action": "think",
+          "talk": true
+        }
+      ]
+    }
+  ],
+  "thumbScene": "monkey",
+  "renders": {
+    "en": {
+      "file": "kids/episodes/short02-chiku-jamuns/en/short02-chiku-jamuns-en.mp4",
+      "thumb": "kids/episodes/short02-chiku-jamuns/en/thumb.png",
+      "sheet": "kids/episodes/short02-chiku-jamuns/en/sheet.jpg",
+      "seconds": 36,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/i_xmPuqcIG4",
+      "visibility": "private"
+    },
+    "hi": {
+      "file": "kids/episodes/short02-chiku-jamuns/hi/short02-chiku-jamuns-hi.mp4",
+      "thumb": "kids/episodes/short02-chiku-jamuns/hi/thumb.png",
+      "sheet": "kids/episodes/short02-chiku-jamuns/hi/sheet.jpg",
+      "seconds": 39,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/RFsfuq0Hyv4",
+      "visibility": "public",
+      "subtitles": "en"
+    }
+  }
+}

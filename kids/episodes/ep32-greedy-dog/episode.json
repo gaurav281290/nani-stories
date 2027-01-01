@@ -1,0 +1,834 @@
+{
+  "slug": "ep32-greedy-dog",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Greedy Dog",
+    "hi": "लालची कुत्ता"
+  },
+  "thumbTitle": {
+    "en": "Two bones?",
+    "hi": "दो हड्डियाँ?"
+  },
+  "source": "Retold in our own words from the ancient (public-domain) Aesop fable The Dog and His Reflection (e.g. Townsend 1867 translation). Softened: Kalu the crow (our own character) explains the reflection, and Bholu learns to be happy with what he has.",
+  "musicSeed": 321,
+  "thumbScene": "greedydog",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक लालची कुत्ते की कहानी।",
+        "en": "Namaste, children! Today Nani will tell the story of a greedy dog."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में भोलू कुत्ता रहता था। भोलू को हड्डियाँ बहुत पसंद थीं।",
+        "en": "In a village lived Bholu the dog. Bholu loved bones very much."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "tint": "#e03131",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "bonewish",
+          "x": 0.62,
+          "y": 0.32,
+          "s": 0.9,
+          "n": [
+            1
+          ],
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन भोलू को बहुत भूख लगी। वह खाना ढूँढने निकला।",
+        "en": "One day Bholu felt very hungry. He went out to look for food."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.15,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "walk",
+          "tint": "#e03131",
+          "talk": true,
+          "to": {
+            "x": 0.45,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सूँघ, सूँघ! अरे वाह! भोलू को एक बड़ी हड्डी मिली!",
+        "en": "Sniff, sniff! Oh wow! Bholu found a big bone!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "tint": "#e03131",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "bone",
+          "x": 0.74,
+          "y": 0.84,
+          "s": 0.8
+        },
+        {
+          "what": "sparkles",
+          "x": 0.74,
+          "y": 0.76,
+          "s": 0.8,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू ने हड्डी मुँह में दबाई। अब मैं घर जाकर इसे आराम से खाऊँगा!",
+        "en": "Bholu held the bone in his mouth. Now I will go home and eat it slowly!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "tint": "#e03131",
+          "talk": true,
+          "bone": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू हड्डी लेकर, खुश होकर घर की ओर चला।",
+        "en": "Bholu happily set off for home with the bone."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "walk",
+          "tint": "#e03131",
+          "bone": true,
+          "to": {
+            "x": 0.62,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "रास्ते में एक नदी आई। नदी पर लकड़ी का एक पुल था।",
+        "en": "On the way there was a river. There was a wooden bridge over the river."
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.07,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "walk",
+          "tint": "#e03131",
+          "bone": true,
+          "to": {
+            "x": 0.22,
+            "y": 0.59
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू धीरे धीरे पुल पर चलने लगा। टक, टक, टक!",
+        "en": "Bholu began to walk slowly on the bridge. Tap, tap, tap!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.22,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "walk",
+          "tint": "#e03131",
+          "bone": true,
+          "to": {
+            "x": 0.53,
+            "y": 0.59
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पुल के बीच में, भोलू ने नीचे पानी में देखा। अरे! वहाँ भी एक कुत्ता था!",
+        "en": "In the middle of the bridge, Bholu looked down at the water. Oh! There was a dog there too!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.53,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "idle",
+          "tint": "#e03131",
+          "bone": true
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.53,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "bone"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उस कुत्ते के मुँह में भी एक हड्डी थी। भोलू को लगा, वो हड्डी और बड़ी है!",
+        "en": "That dog also had a bone in its mouth. Bholu thought that bone was even bigger!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.53,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "idle",
+          "tint": "#e03131",
+          "bone": true
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.53,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "bone"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.25
+        ],
+        "x": 0.58,
+        "y": 0.65
+      }
+    },
+    {
+      "text": {
+        "hi": "लालची भोलू ने सोचा, मुझे वो हड्डी भी चाहिए! फिर मेरे पास दो हड्डियाँ होंगी!",
+        "en": "Greedy Bholu thought, I want that bone too! Then I will have two bones!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.53,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "idle",
+          "tint": "#e03131",
+          "bone": true
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.53,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "bone"
+        },
+        {
+          "what": "bonewish",
+          "x": 0.3,
+          "y": 0.25,
+          "s": 0.9,
+          "n": [
+            2
+          ],
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू ने हड्डी छीनने के लिए मुँह खोला, और ज़ोर से भौंका। भौं, भौं!",
+        "en": "Bholu opened his mouth to grab the bone, and barked loudly. Woof, woof!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.53,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "idle",
+          "tint": "#e03131",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.53,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "drop",
+          "at": 0.02
+        },
+        {
+          "what": "bone",
+          "x": 0.62,
+          "y": 0.76,
+          "s": 0.5,
+          "fallFrom": 0.42,
+          "at": 0.05
+        },
+        {
+          "what": "splash",
+          "x": 0.62,
+          "y": 0.76,
+          "s": 0.9,
+          "at": 0.22
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "छपाक! भोलू की अपनी हड्डी पानी में गिर गई, और बह गई!",
+        "en": "Splash! Bholu's own bone fell into the water and floated away!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.53,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "sad",
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.53,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "drop",
+          "at": 0,
+          "color": "sad"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "पानी हिला, और दूसरा कुत्ता भी उदास हो गया। उसकी हड्डी भी गायब थी!",
+        "en": "The water rippled, and the other dog looked sad too. Its bone was gone as well!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.53,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "sad",
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.53,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "none",
+          "color": "sad"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कालू कौआ बोला, काँव काँव! भोलू, वो तो तुम्हारी ही परछाईं थी, पानी में!",
+        "en": "Kalu the crow said, Caw caw! Bholu, that was only your own reflection in the water!"
+      },
+      "bg": "river",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.5,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "sad",
+          "tint": "#e03131"
+        },
+        {
+          "who": "crow",
+          "x": 0.86,
+          "y": 0.585,
+          "s": 0.8,
+          "action": "idle",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.5,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "none",
+          "color": "sad"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू बहुत उदास हुआ। ऊँ ऊँ! लालच में, मैंने अपनी हड्डी भी खो दी।",
+        "en": "Bholu was very sad. Whimper, whimper! Being greedy, I lost my own bone too."
+      },
+      "bg": "river",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.5,
+          "y": 0.59,
+          "s": 1.4,
+          "action": "sad",
+          "tint": "#e03131",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "logbridge",
+          "x": 0.62,
+          "y": 0.585,
+          "s": 1
+        },
+        {
+          "what": "dogreflect",
+          "x": 0.5,
+          "y": 0.632,
+          "s": 1.4,
+          "kind": "none",
+          "color": "sad"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "भोलू ने कहा, अब मैं कभी लालच नहीं करूँगा। जो मेरे पास है, उसी में खुश रहूँगा।",
+        "en": "Bholu said, I will never be greedy again. I will be happy with what I have."
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "idle",
+          "tint": "#e03131",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "घर पहुँचकर, भोलू को कटोरे में एक छोटी हड्डी मिली। भोलू बोला, एक ही बहुत है!",
+        "en": "At home, Bholu found a small bone in his bowl. Bholu said, one is plenty!"
+      },
+      "bg": "village",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.35,
+          "y": 0.9,
+          "s": 1.7,
+          "action": "happy",
+          "tint": "#e03131",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.82,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "tree",
+          "x": 0.08,
+          "y": 0.72,
+          "s": 1
+        },
+        {
+          "what": "bonebowl",
+          "x": 0.75,
+          "y": 0.86,
+          "s": 1.1,
+          "n": [
+            1,
+            1
+          ]
+        },
+        {
+          "what": "hearts",
+          "x": 0.45,
+          "y": 0.45,
+          "s": 1,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? लालच बुरी बात है। जो हमारे पास है, उसमें खुश रहो!",
+        "en": "So children, what did we learn? Greed is not good. Be happy with what you have!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.28,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "dog",
+          "x": 0.7,
+          "y": 0.95,
+          "s": 0.95,
+          "action": "happy",
+          "tint": "#e03131",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "card": {
+        "hi": "लालच मत करो!",
+        "en": "Don't be greedy!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! आज अपनी कोई चीज़ किसी दोस्त के साथ बाँटना!",
+        "en": "Bye-bye, children! Today, share something of yours with a friend!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.22,
+          "y": 0.98,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "dog",
+          "x": 0.66,
+          "y": 0.95,
+          "s": 0.95,
+          "action": "happy",
+          "tint": "#e03131",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep32-greedy-dog/hi/ep32-greedy-dog-hi.mp4",
+      "thumb": "kids/episodes/ep32-greedy-dog/hi/thumb.png",
+      "sheet": "kids/episodes/ep32-greedy-dog/hi/sheet.jpg",
+      "seconds": 118,
+      "status": "uploaded",
+      "url": "https://youtu.be/JquZXTFaUs8",
+      "visibility": "public"
+    }
+  }
+}

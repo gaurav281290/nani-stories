@@ -1,0 +1,32 @@
+{
+  "name": "fox-stork",
+  "title": {"hi": "लोमड़ी और सारस", "en": "The Fox and the Stork"},
+  "emoji": "🦊",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Fox and the Stork (Aesop's Fables, public domain). Gentle version: they say sorry and share a meal fairly at the end.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, लाली लोमड़ी और लंबू सारस की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Lali the fox and Lambu the stork."},
+  "scenes": [
+    {"hi": "एक जंगल में, लाली लोमड़ी और लंबू सारस रहते थे। दोनों दोस्त थे।", "en": "Lali the fox and Lambu the stork lived in a forest. They were friends.", "bg": "forest", "a": [["fox", "happy"], ["heron", "happy"]]},
+    {"hi": "लाली बोली: लंबू भैया, आज रात मेरे घर, खाना खाने आना!", "en": "Lali said: Brother Lambu, come to my house for dinner tonight!", "bg": "forest", "a": [["fox", "wave"], ["heron", "idle"]]},
+    {"hi": "लाली ने मन में सोचा: हि हि हि, आज मज़ा आएगा!", "en": "Lali thought to herself: Hee hee hee, today will be fun!", "bg": "forest", "a": [["fox", "laugh"]], "zoom": true},
+    {"hi": "शाम को लंबू आया। लाली ने चपटी थाली में, खिचड़ी परोसी।", "en": "In the evening Lambu came. Lali served khichdi on a flat plate.", "bg": "forest", "mood": "evening", "a": [["fox", "proud"], ["heron", "happy"]], "p": [["khichdi", "full"]]},
+    {"hi": "लाली ने चप चप चप, सारी खिचड़ी चाट ली। वाह, कितनी मज़ेदार!", "en": "Lali went lick, lick, lick and ate up all the khichdi. Wow, so tasty!", "bg": "forest", "mood": "evening", "a": [["fox", "happy"]], "p": [["khichdi", "full"]]},
+    {"hi": "लंबू की चोंच लंबी थी। टक टक टक! थाली से कुछ नहीं आया।", "en": "Lambu had a long beak. Tap, tap, tap! He got nothing from the plate.", "bg": "forest", "mood": "evening", "a": [["heron", "sad"]], "p": [["khichdi", "full"]], "zoom": true},
+    {"hi": "लंबू भूखा ही घर गया। लाली हँसी: हि हि हि!", "en": "Lambu went home hungry. Lali laughed: Hee hee hee!", "bg": "forest", "mood": "evening", "a": [["fox", "laugh"], ["heron", "sad"]]},
+    {"hi": "लंबू ने सोचा: अब मैं भी, लाली को खाने पर बुलाऊँगा।", "en": "Lambu thought: Now I will also invite Lali for a meal.", "bg": "forest", "mood": "night", "a": [["heron", "sly"]]},
+    {"hi": "अगले दिन लंबू बोला: लाली बहन, आज मेरे घर, खाना खाने आना!", "en": "The next day Lambu said: Sister Lali, come to my house for a meal today!", "bg": "pond", "a": [["heron", "happy"], ["fox", "happy"]]},
+    {"hi": "लंबू ने खाना, एक ऊँचे मटके में रखा।", "en": "Lambu put the food in a tall pot.", "bg": "pond", "a": [["heron", "happy"], ["fox", "idle"]], "p": [["matka", "water"]]},
+    {"hi": "लंबू ने लंबी चोंच अंदर डाली, और गप गप खाया। वाह!", "en": "Lambu put his long beak inside and ate, gulp, gulp. Wow!", "bg": "pond", "a": [["heron", "happy"]], "p": [["matka", "water"]]},
+    {"hi": "लाली का मुँह, मटके में नहीं गया। उसे कुछ नहीं मिला। ऊँ ऊँ!", "en": "Lali's mouth did not fit in the pot. She got nothing. Boo hoo!", "bg": "pond", "a": [["fox", "sad"]], "p": [["matka", "water"]], "zoom": true},
+    {"hi": "लाली बोली: माफ़ करना लंबू भैया। मैंने भी तुम्हें, भूखा भेजा था।", "en": "Lali said: I am sorry, Brother Lambu. I also sent you home hungry.", "bg": "pond", "a": [["fox", "sad"], ["heron", "idle"]]},
+    {"hi": "लंबू हँसा: चलो, अब ऐसा खाना परोसें, जो हम दोनों खा सकें!", "en": "Lambu laughed: Come, now let's serve food that both of us can eat!", "bg": "pond", "a": [["heron", "happy"], ["fox", "happy"]], "p": [["fairbadge", "fair"]], "say": 0},
+    {"hi": "दोनों ने बराबर बाँटकर, साथ साथ खाया। चप चप, गप गप! वाह!", "en": "They shared it equally and ate together. Lick, lick, gulp, gulp! Wow!", "bg": "pond", "a": [["fox", "happy"], ["heron", "happy"]], "p": ["foodtable"], "zoom": true}
+  ],
+  "moral": {"hi": "दूसरों के साथ वैसा ही करो, जैसा तुम अपने लिए चाहते हो।", "en": "Treat others the way you want to be treated."},
+  "card": {"hi": "सबके साथ अच्छा करो!", "en": "Treat others well!"},
+  "describe": "लाली लोमड़ी लंबू सारस को चपटी थाली में खाना देती है, और लंबू उसे ऊँचे मटके में! फिर दोनों क्या सीखते हैं? देखो नानी की कहानी में।",
+  "tags": ["लोमड़ी और सारस", "fox and stork story hindi", "lomdi aur saras", "aesop fables hindi", "moral stories for kids"],
+  "thumb": 14,
+  "short": {"host": "fox", "name": {"hi": "लाली लोमड़ी", "en": "Lali the fox"}, "bg": "forest", "count": "grapevine", "upto": 4,
+            "sound": "हि हि हि!", "end": {"hi": "लाली और लंबू ने क्या खाया? पूरी कहानी नानी के साथ देखो!", "en": "What did Lali and Lambu eat? Watch the full story with Nani!"}}
+}

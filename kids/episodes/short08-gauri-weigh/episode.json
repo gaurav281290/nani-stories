@@ -1,0 +1,172 @@
+{
+  "slug": "short08-gauri-weigh",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Heavy or light?",
+    "hi": "भारी या हल्का?"
+  },
+  "thumbTitle": {
+    "en": "Heavy or light?",
+    "hi": "भारी या हल्का?"
+  },
+  "source": "Original heavy-and-light short based on our retelling of the public-domain Panchatantra tale The Mice That Ate Iron (Ryder 1925).",
+  "musicSeed": 83,
+  "thumbScene": "weigh",
+  "scenes": [
+    {
+      "text": {
+        "en": "Moo moo! I am Gauri the cow. Let's play, heavy or light!",
+        "hi": "मू मू! मैं हूँ गौरी गाय। चलो खेलें, भारी या हल्का!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "cow",
+          "x": 0.43,
+          "y": 0.85,
+          "s": 2.3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 4.5,
+      "cam": {
+        "zoom": [
+          1.08,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.72
+      }
+    },
+    {
+      "text": {
+        "en": "Watermelon or flower? Which is heavy? The watermelon is heavy!",
+        "hi": "तरबूज़ या फूल? कौन भारी? तरबूज़ भारी!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "scale",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 2.1,
+          "kind": "watermelon|flower",
+          "heavy": "left",
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "Feather or clay pot? Which is heavy? The pot is heavy!",
+        "hi": "पंख या मटका? कौन भारी? मटका भारी!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "scale",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 2.1,
+          "kind": "feather|pot",
+          "heavy": "right",
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "Stone or leaf? Which is light? The leaf is light!",
+        "hi": "पत्थर या पत्ता? कौन हल्का? पत्ता हल्का!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "scale",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 2.1,
+          "kind": "stone|leaf",
+          "heavy": "left",
+          "at": 0.55
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "Cow or little bird? Which is heavy? The cow is heavy! Well done, children!",
+        "hi": "गाय या चिड़िया? कौन भारी? गाय भारी! शाबाश बच्चों!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "scale",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 2.1,
+          "kind": "cow|sparrow",
+          "heavy": "left",
+          "at": 0.5
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "Can a little bird fly away with a cow? Watch the full story with Nani!",
+        "hi": "क्या चिड़िया गाय को उड़ा सकती है? पूरी कहानी नानी के साथ देखो!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "seth",
+          "x": 0.36,
+          "y": 0.95,
+          "s": 1.9,
+          "action": "surprised"
+        }
+      ],
+      "props": [
+        {
+          "what": "bigbubble",
+          "x": 0.68,
+          "y": 0.5,
+          "s": 1.1,
+          "kind": "bird",
+          "at": 0.15
+        }
+      ],
+      "minSec": 5
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short08-gauri-weigh/hi/short08-gauri-weigh-hi.mp4",
+      "thumb": "kids/episodes/short08-gauri-weigh/hi/thumb.png",
+      "sheet": "kids/episodes/short08-gauri-weigh/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/JbBjye7ashE",
+      "visibility": "public"
+    }
+  }
+}

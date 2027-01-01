@@ -1,0 +1,322 @@
+{
+  "slug": "short03-golu-carrots",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count carrots with Golu!",
+    "hi": "गोलू के साथ गाजर गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count with Golu!",
+    "hi": "गोलू के साथ गिनो!"
+  },
+  "source": "Original counting short based on our retelling of the public-domain Panchatantra tale.",
+  "musicSeed": 37,
+  "thumbScene": "lion",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste! I am Golu the hare. I love carrots!",
+        "hi": "नमस्ते! मैं हूँ गोलू खरगोश। मुझे गाजर बहुत पसंद है!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 4.5,
+      "cam": {
+        "zoom": [
+          1.15,
+          1
+        ],
+        "x": 0.4,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.3,
+          "y": 0.84,
+          "s": 2.3,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "basket",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.8,
+          "n": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Today I will put carrots in my basket. Count with me!",
+        "hi": "आज मैं अपनी टोकरी में गाजर रखूँगा। मेरे साथ गिनो!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.3,
+          "y": 0.84,
+          "s": 2.3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "basket",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.8,
+          "n": [
+            0,
+            0
+          ]
+        },
+        {
+          "what": "bulb",
+          "x": 0.33,
+          "y": 0.5,
+          "s": 1.2,
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One, wow! Two, wow! Three, wow! Four, wow! Five, wow!",
+        "hi": "एक, वाह! दो, वाह! तीन, वाह! चार, वाह! पाँच, वाह!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 11,
+      "count": true,
+      "drops": {
+        "n": 5,
+        "from": {
+          "x": 0.42,
+          "y": 0.64
+        },
+        "to": {
+          "x": 0.74,
+          "y": 0.74
+        },
+        "fruit": "carrot"
+      },
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.3,
+          "y": 0.84,
+          "s": 2.3,
+          "action": "throw"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "basket",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.8,
+          "n": [
+            0,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How many carrots are in the basket? Five!",
+        "hi": "टोकरी में कितनी गाजर हैं? पाँच!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.3,
+          "y": 0.84,
+          "s": 2.3,
+          "action": "laugh",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "basket",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.8,
+          "n": [
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But wait! ROAR! Who is this?",
+        "hi": "पर रुको! दहाड़! यह कौन आया?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "lion",
+          "x": 1.4,
+          "y": 0.86,
+          "s": 1.5,
+          "flip": true,
+          "action": "roar",
+          "to": {
+            "x": 0.74,
+            "y": 0.86
+          }
+        },
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.84,
+          "s": 2.3,
+          "action": "scared"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 1.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "How did little Golu beat the big lion? Watch the full story with Nani!",
+        "hi": "छोटे गोलू ने बड़े शेर को कैसे हराया? पूरी कहानी नानी के साथ देखो!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "lion",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 1.5,
+          "flip": true,
+          "action": "idle"
+        },
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.84,
+          "s": 2.3,
+          "action": "think",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.12,
+          "y": 0.8,
+          "s": 1.3
+        },
+        {
+          "what": "bush",
+          "x": 0.9,
+          "y": 0.8,
+          "s": 1.3
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short03-golu-carrots/hi/short03-golu-carrots-hi.mp4",
+      "thumb": "kids/episodes/short03-golu-carrots/hi/thumb.png",
+      "sheet": "kids/episodes/short03-golu-carrots/hi/sheet.jpg",
+      "seconds": 37,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/tjzrjEcgXmI",
+      "visibility": "public"
+    }
+  }
+}

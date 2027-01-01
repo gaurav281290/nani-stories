@@ -1,0 +1,205 @@
+{
+  "slug": "short07-chunmun-sounds",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Who said that?",
+    "hi": "यह कौन बोला?"
+  },
+  "thumbTitle": {
+    "en": "Who said that?",
+    "hi": "यह कौन बोला?"
+  },
+  "source": "Original animal-sounds short based on our retelling of the public-domain Panchatantra tale of the Brahman, the goat and the rogues (Ryder 1925).",
+  "musicSeed": 73,
+  "thumbScene": "goat",
+  "scenes": [
+    {
+      "text": {
+        "en": "Meh meh! I am Chunmun the goat. Come, guess the sound!",
+        "hi": "में में! मैं हूँ चुनमुन बकरी। चलो, आवाज़ पहचानो!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.45,
+          "y": 0.8,
+          "s": 2.6,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 4.5,
+      "cam": {
+        "zoom": [
+          1.1,
+          1
+        ],
+        "x": 0.5,
+        "y": 0.72
+      }
+    },
+    {
+      "text": {
+        "hi": "भौं भौं! कौन बोला? यह है कुत्ता!",
+        "en": "Bow wow! Who said that? It's the dog!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.48,
+          "y": 0.74,
+          "s": 2.4,
+          "action": "happy",
+          "talk": true,
+          "appearAt": 0.62
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.3,
+          "top": true
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "hi": "काँव काँव! कौन बोला? यह है काला कौआ!",
+        "en": "Caw caw! Who said that? It's the black crow!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 2,
+          "action": "happy",
+          "talk": true,
+          "appearAt": 0.62
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.3,
+          "top": true
+        }
+      ],
+      "minSec": 4
+    },
+    {
+      "text": {
+        "en": "Coo coo! Coo coo! Who said that? The dove!",
+        "hi": "गुटर गूँ! गुटर गूँ! यह कौन बोला? कबूतर!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dove",
+          "x": 0.48,
+          "y": 0.72,
+          "s": 2.8,
+          "action": "happy",
+          "talk": true,
+          "appearAt": 0.62
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.3,
+          "top": true
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "Meh meh! Meh meh! Who said that? Me, Chunmun the goat! Well done!",
+        "hi": "में में! में में! यह कौन बोला? मैं, चुनमुन बकरी! शाबाश!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.45,
+          "y": 0.74,
+          "s": 2.5,
+          "action": "happy",
+          "talk": true,
+          "appearAt": 0.58
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.5,
+          "y": 0.84,
+          "s": 2.3,
+          "top": true
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "en": "One day, three tricksters called me a dog! Watch the full story with Nani!",
+        "hi": "एक दिन तीन ठगों ने मुझे कुत्ता कह दिया! पूरी कहानी नानी के साथ देखो!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "pandit",
+          "x": 0.45,
+          "y": 0.95,
+          "s": 1.9,
+          "action": "surprised",
+          "goat": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bubble",
+          "x": 0.72,
+          "y": 0.44,
+          "s": 1.25,
+          "kind": "dog",
+          "at": 0.3
+        }
+      ],
+      "minSec": 5
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short07-chunmun-sounds/hi/short07-chunmun-sounds-hi.mp4",
+      "thumb": "kids/episodes/short07-chunmun-sounds/hi/thumb.png",
+      "sheet": "kids/episodes/short07-chunmun-sounds/hi/sheet.jpg",
+      "seconds": 32,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/dUwHBnsP-og",
+      "visibility": "public"
+    }
+  }
+}

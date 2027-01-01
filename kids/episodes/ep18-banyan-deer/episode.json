@@ -1,0 +1,835 @@
+{
+  "slug": "ep18-banyan-deer",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Sona the Golden Deer",
+    "hi": "सोना हिरण"
+  },
+  "thumbTitle": {
+    "en": "Sona the Golden Deer",
+    "hi": "सोना हिरण"
+  },
+  "source": "Retold in our own words from the public-domain Jataka (Cowell 1895-1907), Nigrodhamiga Jataka, the Banyan Deer. Softened: the king only keeps deer in a pen; nobody is hurt, and all are set free.",
+  "musicSeed": 181,
+  "thumbScene": "banyandeer",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी सोना हिरण की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of Sona the deer!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में बरगद का बड़ा सा पेड़ था। वहाँ बहुत सारे हिरण रहते थे।",
+        "en": "In a forest there was a great big banyan tree. Many deer lived there."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.16,
+          "y": 0.9,
+          "s": 1.05,
+          "action": "idle",
+          "kind": "herd"
+        },
+        {
+          "who": "deer",
+          "x": 0.36,
+          "y": 0.93,
+          "s": 1.1,
+          "action": "happy",
+          "kind": "doe"
+        },
+        {
+          "who": "deer",
+          "x": 0.68,
+          "y": 0.93,
+          "s": 1.1,
+          "action": "happy",
+          "kind": "herd",
+          "flip": true
+        },
+        {
+          "who": "deer",
+          "x": 0.86,
+          "y": 0.9,
+          "s": 1.05,
+          "action": "idle",
+          "kind": "herd",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सोना उनका राजा था। वह सुनहरा था, और बहुत दयालु था।",
+        "en": "Sona was their king. He was golden, and very kind."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.46,
+          "y": 0.94,
+          "s": 1.8,
+          "action": "happy",
+          "kind": "king"
+        },
+        {
+          "who": "deer",
+          "x": 0.78,
+          "y": 0.93,
+          "s": 0.95,
+          "action": "happy",
+          "kind": "fawn",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "पास के महल में एक राजा रहते थे। उन्हें हिरण बहुत पसंद थे।",
+        "en": "In a palace nearby lived a king. He liked deer very much."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 1.35,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 1.05
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा बोले, मुझे रोज़ एक नया हिरण चाहिए! मैं उसे बाड़े में रखूँगा।",
+        "en": "The king said, I want a new deer every day! I will keep it in my pen."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.2,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "point",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.59,
+          "y": 0.83,
+          "s": 1,
+          "action": "sad",
+          "kind": "herd"
+        },
+        {
+          "who": "deer",
+          "x": 0.81,
+          "y": 0.83,
+          "s": 1,
+          "action": "sad",
+          "kind": "herd",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "pen",
+          "x": 0.69,
+          "y": 0.88,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "सारे हिरण डर गए। कोई अपना घर छोड़ना नहीं चाहता था।",
+        "en": "All the deer were afraid. Nobody wanted to leave home."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.13,
+          "y": 0.91,
+          "s": 1.15,
+          "action": "scared",
+          "kind": "herd"
+        },
+        {
+          "who": "deer",
+          "x": 0.35,
+          "y": 0.94,
+          "s": 1.2,
+          "action": "scared",
+          "kind": "doe"
+        },
+        {
+          "who": "deer",
+          "x": 0.66,
+          "y": 0.94,
+          "s": 1.2,
+          "action": "scared",
+          "kind": "herd",
+          "flip": true
+        },
+        {
+          "who": "deer",
+          "x": 0.88,
+          "y": 0.91,
+          "s": 1.15,
+          "action": "scared",
+          "kind": "herd",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन मीना हिरणी की बारी आई। उसका बच्चा बहुत छोटा था।",
+        "en": "One day it was Meena the deer's turn. Her baby was very little."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.38,
+          "y": 0.94,
+          "s": 1.65,
+          "action": "sad",
+          "kind": "doe"
+        },
+        {
+          "who": "deer",
+          "x": 0.7,
+          "y": 0.93,
+          "s": 0.95,
+          "action": "idle",
+          "kind": "fawn",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "मीना रोने लगी। मैं चली गई, तो मेरे छुटकू का ध्यान कौन रखेगा?",
+        "en": "Meena began to cry. If I go, who will take care of my Chhutku?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.24,
+          "y": 0.93,
+          "s": 0.95,
+          "action": "sad",
+          "kind": "fawn"
+        },
+        {
+          "who": "deer",
+          "x": 0.52,
+          "y": 0.94,
+          "s": 1.75,
+          "action": "sad",
+          "kind": "doe",
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "सोना ने प्यार से कहा, मत रो मीना। तुम यहीं रहो।",
+        "en": "Sona said lovingly, Do not cry, Meena. You stay right here."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.3,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "idle",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.72,
+          "y": 0.94,
+          "s": 1.4,
+          "action": "sad",
+          "kind": "doe",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "तुम्हारी जगह मैं जाऊँगा!",
+        "en": "I will go in your place!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.46,
+          "y": 0.97,
+          "s": 2,
+          "action": "happy",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.82,
+          "y": 0.94,
+          "s": 1,
+          "action": "happy",
+          "kind": "fawn",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 3.5
+    },
+    {
+      "text": {
+        "hi": "सोना अकेला महल की ओर चल पड़ा। टप टप! टप टप!",
+        "en": "Sona set off for the palace all alone. Tap tap! Tap tap!"
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.14,
+          "y": 0.93,
+          "s": 1.35,
+          "action": "walk",
+          "kind": "king",
+          "to": {
+            "x": 0.56,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "palace",
+          "x": 0.82,
+          "y": 0.76,
+          "s": 0.6
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा हैरान रह गए। अरे! हिरणों का राजा खुद आया है?",
+        "en": "The king was amazed. Oh! The king of the deer has come himself?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.28,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "idle",
+          "kind": "king"
+        },
+        {
+          "who": "raja",
+          "x": 0.74,
+          "y": 0.95,
+          "s": 1.65,
+          "action": "surprised",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "सोना बोला, मीना का बच्चा बहुत छोटा है। उसे अपनी माँ चाहिए।",
+        "en": "Sona said, Meena's baby is very little. He needs his mother."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.34,
+          "y": 0.95,
+          "s": 1.85,
+          "action": "idle",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "raja",
+          "x": 0.8,
+          "y": 0.95,
+          "s": 1.4,
+          "action": "think",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "इसलिए मीना की जगह मैं आया हूँ।",
+        "en": "So I have come in Meena's place."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.34,
+          "y": 0.95,
+          "s": 1.85,
+          "action": "kind",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "raja",
+          "x": 0.8,
+          "y": 0.95,
+          "s": 1.4,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 3.5
+    },
+    {
+      "text": {
+        "hi": "राजा का दिल पिघल गया। तुम कितने दयालु हो, सोना! मुझे माफ़ करो।",
+        "en": "The king's heart melted. How kind you are, Sona! Please forgive me."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.28,
+          "y": 0.94,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "king"
+        },
+        {
+          "who": "raja",
+          "x": 0.7,
+          "y": 0.95,
+          "s": 1.7,
+          "action": "sorry",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "राजा बोले, मीना भी आज़ाद, तुम भी आज़ाद, सब हिरण आज़ाद!",
+        "en": "The king said, Meena is free, you are free, all the deer are free!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.22,
+          "y": 0.94,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.59,
+          "y": 0.83,
+          "s": 1,
+          "action": "happy",
+          "kind": "herd"
+        },
+        {
+          "who": "deer",
+          "x": 0.81,
+          "y": 0.83,
+          "s": 1,
+          "action": "happy",
+          "kind": "herd",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "pen",
+          "x": 0.69,
+          "y": 0.88,
+          "s": 1,
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बाड़े का फाटक खुल गया! हिरण खुशी से दौड़ पड़े।",
+        "en": "The gate of the pen opened! The deer ran off happily."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.42,
+          "y": 0.86,
+          "s": 1.1,
+          "action": "run",
+          "kind": "herd",
+          "to": {
+            "x": 0.86,
+            "y": 0.92
+          }
+        },
+        {
+          "who": "deer",
+          "x": 0.24,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "run",
+          "kind": "herd",
+          "to": {
+            "x": 0.62,
+            "y": 0.95
+          }
+        },
+        {
+          "who": "deer",
+          "x": 0.06,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "run",
+          "kind": "king",
+          "to": {
+            "x": 0.34,
+            "y": 0.96
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "pen",
+          "x": 0.4,
+          "y": 0.8,
+          "s": 0.95,
+          "kind": "open"
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "राजा ने कहा, अब इस जंगल में कोई किसी जानवर को नहीं पकड़ेगा!",
+        "en": "The king said, From now on, nobody will catch any animal in this forest!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "raja",
+          "x": 0.5,
+          "y": 0.95,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.2,
+          "y": 0.93,
+          "s": 1.2,
+          "action": "happy"
+        },
+        {
+          "who": "deer",
+          "x": 0.8,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "happy",
+          "kind": "king",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "सब बरगद के नीचे नाचने लगे। छुटकू बोला, धन्यवाद, सोना राजा!",
+        "en": "Everyone danced under the banyan. Chhutku said, Thank you, King Sona!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "deer",
+          "x": 0.18,
+          "y": 0.92,
+          "s": 1.15,
+          "action": "happy",
+          "kind": "doe"
+        },
+        {
+          "who": "deer",
+          "x": 0.4,
+          "y": 0.95,
+          "s": 1.1,
+          "action": "happy",
+          "kind": "fawn",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.66,
+          "y": 0.94,
+          "s": 1.4,
+          "action": "happy",
+          "kind": "king",
+          "flip": true
+        },
+        {
+          "who": "deer",
+          "x": 0.88,
+          "y": 0.9,
+          "s": 1.05,
+          "action": "happy",
+          "kind": "herd",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "banyan",
+          "x": 0.5,
+          "y": 0.8,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? दया सबसे बड़ी ताकत है।",
+        "en": "So children, what did we learn? Kindness is the greatest strength."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.2,
+          "action": "happy",
+          "kind": "king",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "दया सबसे बड़ी ताकत है!",
+        "en": "Kindness is the greatest strength!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "deer",
+          "x": 0.72,
+          "y": 0.93,
+          "s": 1.2,
+          "action": "happy",
+          "kind": "king",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep18-banyan-deer/hi/ep18-banyan-deer-hi.mp4",
+      "thumb": "kids/episodes/ep18-banyan-deer/hi/thumb.png",
+      "sheet": "kids/episodes/ep18-banyan-deer/hi/sheet.jpg",
+      "seconds": 102,
+      "status": "uploaded",
+      "url": "https://youtu.be/c0_T-OXh7A8",
+      "visibility": "public"
+    }
+  }
+}

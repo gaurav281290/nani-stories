@@ -1,0 +1,32 @@
+{
+  "name": "fox-goat-well",
+  "title": {"hi": "लोमड़ी और बकरी", "en": "The Fox and the Goat"},
+  "emoji": "🐐",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Fox and the Goat (Aesop's Fables, public domain). Gentle version: a kind farmer helps the goat out of the well.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, मीनू लोमड़ी और मुन्नी बकरी की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Meenu the fox and Munni the goat."},
+  "scenes": [
+    {"hi": "एक गर्म दिन, मीनू लोमड़ी को बहुत प्यास लगी।", "en": "One hot day, Meenu the fox was very thirsty.", "bg": "field", "mood": "hot", "a": [["fox", "walk"]]},
+    {"hi": "उसे एक कुआँ दिखा। मीनू ने झुककर देखा: पानी!", "en": "She saw a well. Meenu bent down and looked: water!", "bg": "field", "mood": "hot", "a": [["fox", "happy"]], "p": ["well"]},
+    {"hi": "मीनू ज़्यादा झुकी, और छप! वह कुएँ में गिर गई।", "en": "Meenu leaned too far, and splash! She fell into the well.", "bg": "field", "mood": "hot", "a": [["fox", "sad"]], "p": ["splash"], "zoom": true},
+    {"hi": "पानी कम था, मीनू को चोट नहीं लगी। पर दीवारें ऊँची थीं। बाहर कैसे निकलूँ?", "en": "The water was shallow and Meenu was not hurt. But the walls were high. How do I get out?", "bg": "field", "mood": "hot", "a": [["fox", "sad"]], "p": ["well"]},
+    {"hi": "तभी मुन्नी बकरी आई। मैं मैं! मुझे भी प्यास लगी है।", "en": "Just then Munni the goat came. Maa, maa! I am thirsty too.", "bg": "field", "mood": "hot", "a": [["goat", "bleat"]], "p": ["well"]},
+    {"hi": "मीनू ने चालाकी से सोचा: अहा! एक तरकीब!", "en": "Meenu thought slyly: Aha! A trick!", "bg": "field", "mood": "hot", "a": [["fox", "think"], ["goat", "happy"]], "p": ["well"]},
+    {"hi": "मीनू बोली: मुन्नी बहन, यहाँ का पानी मीठा मीठा है! नीचे आ जाओ!", "en": "Meenu said: Sister Munni, the water here is so sweet! Come down!", "bg": "field", "mood": "hot", "a": [["fox", "happy"], ["goat", "happy"]], "p": ["well"]},
+    {"hi": "मुन्नी ने बिना सोचे, छलाँग लगा दी। छपाक!", "en": "Without thinking, Munni jumped in. Splash!", "bg": "field", "mood": "hot", "a": [["goat", "happy"]], "p": ["splash"], "zoom": true},
+    {"hi": "मीनू मुन्नी की पीठ पर चढ़ी। फुदक! और कुएँ से बाहर आ गई!", "en": "Meenu climbed onto Munni's back. Hop! And she got out of the well!", "bg": "field", "a": [["fox", "laugh"], ["goat", "sad"]], "p": ["well"]},
+    {"hi": "मीनू हँसी: हि हि! अगली बार कूदने से पहले, सोचना! और वह चली गई।", "en": "Meenu laughed: Hee hee! Next time, think before you jump! And she went away.", "bg": "field", "a": [["fox", "walk"]]},
+    {"hi": "मुन्नी अकेली रह गई। मैं मैं! कोई मेरी मदद करो!", "en": "Munni was left alone. Maa, maa! Somebody, please help me!", "bg": "field", "a": [["goat", "sad"]], "p": ["well"], "zoom": true},
+    {"hi": "हरि काका किसान ने आवाज़ सुनी। अरे! कुएँ में बकरी?", "en": "Uncle Hari the farmer heard her. Oh! A goat in the well?", "bg": "field", "a": [["farmer", "surprised"]], "p": ["well"]},
+    {"hi": "हरि काका एक लंबा तख़्ता लाए, और कुएँ में टिका दिया।", "en": "Uncle Hari brought a long plank and rested it inside the well.", "bg": "field", "a": [["farmer", "point"]], "p": ["planks"]},
+    {"hi": "मुन्नी तख़्ते पर, टप टप टप चढ़ी, और बाहर आ गई। वाह!", "en": "Munni climbed up the plank, tap, tap, tap, and came out. Wow!", "bg": "field", "a": [["goat", "happy"], ["farmer", "happy"]]},
+    {"hi": "मुन्नी बोली: धन्यवाद काका! अब मैं, कूदने से पहले ज़रूर देखूँगी।", "en": "Munni said: Thank you, Uncle! Now I will always look before I jump.", "bg": "field", "a": [["goat", "bleat"], ["farmer", "laugh"]]}
+  ],
+  "moral": {"hi": "कूदने से पहले, अच्छी तरह देखो और सोचो।", "en": "Look and think carefully before you leap."},
+  "card": {"hi": "कूदने से पहले देखो!", "en": "Look before you leap!"},
+  "describe": "मीनू लोमड़ी कुएँ में गिर जाती है, और मुन्नी बकरी को बातों में फँसा लेती है। फिर मुन्नी बाहर कैसे आती है? देखो नानी की कहानी में।",
+  "tags": ["लोमड़ी और बकरी", "fox and goat story hindi", "lomdi aur bakri", "look before you leap", "aesop fables hindi"],
+  "thumb": 6,
+  "short": {"host": "goat", "name": {"hi": "मुन्नी बकरी", "en": "Munni the goat"}, "bg": "field", "count": "potrow", "upto": 4,
+            "sound": "मैं मैं!", "end": {"hi": "मुन्नी कुएँ से बाहर कैसे आई? पूरी कहानी नानी के साथ देखो!", "en": "How did Munni get out of the well? Watch the full story with Nani!"}}
+}

@@ -1,0 +1,857 @@
+{
+  "slug": "ep01-thirsty-crow",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "title": {
+    "en": "The Thirsty Crow",
+    "hi": "प्यासा कौआ"
+  },
+  "thumbTitle": {
+    "en": "The Thirsty Crow",
+    "hi": "प्यासा कौआ"
+  },
+  "voice": {
+    "en": "af_heart",
+    "hi": "hf_alpha"
+  },
+  "speed": {
+    "en": 0.88,
+    "hi": 0.88
+  },
+  "musicSeed": 7,
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste, children! Come, sit with Nani in the story garden.",
+        "hi": "नमस्ते बच्चों! आओ, नानी के पास कहानी बगिया में बैठो।"
+      },
+      "minSec": 5,
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Today's story is about a clever crow named Kalu. Shall we begin?",
+        "hi": "आज की कहानी है एक चतुर कौए की, जिसका नाम था कालू। चलो, शुरू करें?"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.08
+        ],
+        "x": 0.55,
+        "y": 0.6
+      },
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 0.9,
+          "flip": true,
+          "action": "hop"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "It was a hot, hot summer day. The sun was shining bright in the sky.",
+        "hi": "गर्मी का दिन था। आसमान में सूरज बहुत तेज़ चमक रहा था।"
+      },
+      "bg": "village",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1.1,
+          1
+        ],
+        "x": 0.8,
+        "y": 0.2
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": -0.1,
+          "y": 0.42,
+          "s": 0.8,
+          "action": "fly",
+          "to": {
+            "x": 1.1,
+            "y": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Kalu the crow was flying high. He was very, very thirsty. Caw! Caw! I need water!",
+        "hi": "कालू कौआ ऊपर उड़ रहा था। उसे बहुत ज़ोर की प्यास लगी थी। काँव! काँव! मुझे पानी चाहिए!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.45
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.2,
+          "y": 0.45,
+          "s": 1.1,
+          "action": "fly",
+          "talk": true,
+          "to": {
+            "x": 0.58,
+            "y": 0.5
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.86,
+          "y": 0.8,
+          "kind": "dry"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "He looked here, and he looked there. The pond was dry. The well was dry too.",
+        "hi": "उसने इधर देखा, उधर देखा। तालाब सूखा था। कुआँ भी सूखा था।"
+      },
+      "bg": "village",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.15,
+          "y": 0.35,
+          "s": 0.9,
+          "action": "fly",
+          "to": {
+            "x": 0.78,
+            "y": 0.38
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "well",
+          "x": 0.58,
+          "y": 0.9,
+          "s": 1.1,
+          "dry": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Then, under a big neem tree, Kalu saw a clay pot!",
+        "hi": "तभी, एक बड़े नीम के पेड़ के नीचे, कालू को मिट्टी का एक घड़ा दिखा!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.6,
+        "y": 0.75
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 1.05,
+          "y": 0.3,
+          "s": 1,
+          "flip": true,
+          "action": "fly",
+          "to": {
+            "x": 0.8,
+            "y": 0.4
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Hooray! Water! Kalu flew down to the pot, flapping his wings.",
+        "hi": "वाह! पानी! कालू पंख फड़फड़ाते हुए घड़े के पास उतरा।"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.85,
+          "y": 0.4,
+          "s": 1.1,
+          "flip": true,
+          "action": "fly",
+          "talk": true,
+          "to": {
+            "x": 0.47,
+            "y": 0.88
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But oh no! The water was at the very bottom. His beak could not reach it.",
+        "hi": "पर अरे! पानी तो घड़े में बहुत नीचे था। उसकी चोंच पानी तक नहीं पहुँची।"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.25
+        ],
+        "x": 0.57,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.1,
+          "action": "drink"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Kalu tried again and again. But the water was too low. Poor Kalu felt sad.",
+        "hi": "कालू ने बार-बार कोशिश की। पर पानी बहुत नीचे था। बेचारा कालू उदास हो गया।"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.47,
+          "y": 0.88,
+          "s": 1.1,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.18
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Then Kalu stopped and thought. He saw some little pebbles lying on the ground.",
+        "hi": "फिर कालू रुका और सोचने लगा। उसने ज़मीन पर कुछ छोटे-छोटे कंकड़ देखे।"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1,
+          1.15
+        ],
+        "x": 0.3,
+        "y": 0.8
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.45,
+          "y": 0.88,
+          "s": 1.1,
+          "flip": true,
+          "action": "think"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.2,
+          "y": 0.92,
+          "n": [
+            10,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Ting! Kalu had a clever idea!",
+        "hi": "टिंग! कालू को एक बढ़िया तरकीब सूझी!"
+      },
+      "minSec": 3,
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.45,
+          "y": 0.88,
+          "s": 1.1,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.18
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.2,
+          "y": 0.92,
+          "n": [
+            10,
+            10
+          ]
+        },
+        {
+          "what": "bulb",
+          "x": 0.5,
+          "y": 0.5,
+          "s": 1.1,
+          "at": 0.05
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "He picked up one pebble in his beak, and dropped it into the pot. Plop!",
+        "hi": "उसने चोंच में एक कंकड़ उठाया, और घड़े में डाल दिया। छपाक!"
+      },
+      "minSec": 7,
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.22,
+          "y": 0.88,
+          "s": 1.1,
+          "path": {
+            "from": {
+              "x": 0.24,
+              "y": 0.88
+            },
+            "to": {
+              "x": 0.53,
+              "y": 0.86
+            },
+            "loops": 2
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.18,
+            0.4
+          ],
+          "pebbles": [
+            0,
+            4
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.2,
+          "y": 0.92,
+          "n": [
+            10,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One pebble, two pebbles, three pebbles, four! Plop, plop, plop! The water came up, up, up!",
+        "hi": "एक कंकड़, दो कंकड़, तीन कंकड़, चार! छपाक, छपाक! पानी ऊपर, ऊपर, ऊपर आया!"
+      },
+      "minSec": 10,
+      "bg": "field",
+      "mood": "hot",
+      "count": true,
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.22,
+          "y": 0.88,
+          "s": 1.1,
+          "path": {
+            "from": {
+              "x": 0.24,
+              "y": 0.88
+            },
+            "to": {
+              "x": 0.53,
+              "y": 0.86
+            },
+            "loops": 4
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.4,
+            0.86
+          ],
+          "pebbles": [
+            4,
+            12
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.2,
+          "y": 0.92,
+          "n": [
+            8,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Now the water was at the top. Kalu drank and drank. Gulp, gulp, gulp! Aah!",
+        "hi": "अब पानी ऊपर तक आ गया। कालू ने जी भर के पानी पिया। गट, गट, गट! आहा!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "cam": {
+        "zoom": [
+          1.1,
+          1.25
+        ],
+        "x": 0.57,
+        "y": 0.72
+      },
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.1,
+          "action": "drink"
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.86,
+            0.86
+          ],
+          "pebbles": [
+            12,
+            12
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.2,
+          "y": 0.92,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Happy Kalu said thank you to the pot, and flew away. Caw! Caw!",
+        "hi": "खुश होकर कालू ने घड़े को धन्यवाद कहा, और उड़ गया। काँव! काँव!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "crow",
+          "x": 0.48,
+          "y": 0.86,
+          "s": 1.1,
+          "action": "fly",
+          "talk": true,
+          "to": {
+            "x": 1.15,
+            "y": 0.2
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.25,
+          "y": 0.8,
+          "s": 1.1
+        },
+        {
+          "what": "pot",
+          "x": 0.62,
+          "y": 0.9,
+          "water": [
+            0.86,
+            0.86
+          ],
+          "pebbles": [
+            12,
+            12
+          ]
+        },
+        {
+          "what": "pebbles",
+          "x": 0.2,
+          "y": 0.92,
+          "n": [
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "So children, what did we learn? When we think hard and never give up, we can solve any problem!",
+        "hi": "तो बच्चों, हमने क्या सीखा? अगर हम सोचें और हार न मानें, तो हर मुश्किल हल हो सकती है!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "card": {
+        "en": "Think hard, never give up!",
+        "hi": "सोचो, और हार मत मानो!"
+      },
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 0.9,
+          "flip": true,
+          "action": "idle"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bye bye, children! Come back soon for another story from Nani.",
+        "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने ज़रूर आना।"
+      },
+      "minSec": 4,
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "crow",
+          "x": 0.74,
+          "y": 0.86,
+          "s": 0.9,
+          "flip": true,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 0.6
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "en": {
+      "file": "kids/episodes/ep01-thirsty-crow/en/ep01-thirsty-crow-en.mp4",
+      "thumb": "kids/episodes/ep01-thirsty-crow/en/thumb.png",
+      "sheet": "kids/episodes/ep01-thirsty-crow/en/sheet.jpg",
+      "seconds": 102,
+      "status": "uploaded",
+      "url": "https://youtu.be/Ty2zkYrbm5k",
+      "visibility": "private"
+    },
+    "hi": {
+      "file": "kids/episodes/ep01-thirsty-crow/hi/ep01-thirsty-crow-hi.mp4",
+      "thumb": "kids/episodes/ep01-thirsty-crow/hi/thumb.png",
+      "sheet": "kids/episodes/ep01-thirsty-crow/hi/sheet.jpg",
+      "seconds": 110,
+      "status": "uploaded",
+      "url": "https://youtu.be/vcSLWX87iiY",
+      "visibility": "public",
+      "subtitles": "en"
+    }
+  },
+  "engine": "human"
+}

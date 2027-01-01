@@ -1,0 +1,194 @@
+{
+  "slug": "short20-battu-onemany",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "One or many?",
+    "hi": "एक या बहुत सारे?"
+  },
+  "thumbTitle": {
+    "en": "One or many?",
+    "hi": "एक या बहुत सारे?"
+  },
+  "source": "Original one/many game Short based on our retelling of the public-domain Sammodamana Jataka (Cowell 1895-1907).",
+  "musicSeed": 203,
+  "thumbScene": "onemany",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ बट्टू बटेर। चलो खेलें, एक या बहुत सारे!",
+        "en": "Namaste! I am Battu the quail. Let's play one or many!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.46,
+          "y": 0.86,
+          "s": 2.9,
+          "action": "happy",
+          "kind": "king",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह हाथी देखो। एक या बहुत सारे? एक!",
+        "en": "Look at this elephant. One or many? One!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "elephant",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "onemany",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "one",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ये चूहे देखो। एक या बहुत सारे? बहुत सारे!",
+        "en": "Look at these mice. One or many? Many!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "mouserow",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.55,
+          "n": [
+            5,
+            5
+          ]
+        },
+        {
+          "what": "onemany",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "many",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह कछुआ देखो। एक या बहुत सारे? एक!",
+        "en": "Look at this tortoise. One or many? One!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "tortoise",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.9,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "onemany",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "one",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "ये बटेर देखो। एक या बहुत सारे? बहुत सारे!",
+        "en": "Look at these quails. One or many? Many!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "quailrow",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.45
+        },
+        {
+          "what": "onemany",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "many",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "बट्टू बटेर की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch Battu the quail's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "king",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short20-battu-onemany/hi/short20-battu-onemany-hi.mp4",
+      "thumb": "kids/episodes/short20-battu-onemany/hi/thumb.png",
+      "sheet": "kids/episodes/short20-battu-onemany/hi/sheet.jpg",
+      "seconds": 33,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/_ek66Y6gBko",
+      "visibility": "public"
+    }
+  }
+}

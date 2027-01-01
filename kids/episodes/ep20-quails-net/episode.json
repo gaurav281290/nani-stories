@@ -1,0 +1,1029 @@
+{
+  "slug": "ep20-quails-net",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Quails and the Net",
+    "hi": "बटेर और जाल"
+  },
+  "thumbTitle": {
+    "en": "The Quails and the Net",
+    "hi": "बटेर और जाल"
+  },
+  "source": "Retold in our own words from the public-domain Jataka (Cowell 1895-1907), Sammodamana Jataka, no. 33. Softened: the quarrelling quails say sorry in time and everyone gets away.",
+  "musicSeed": 201,
+  "thumbScene": "quailsnet",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी बटेर और जाल की कहानी!",
+        "en": "Namaste, children! Today Nani will tell the story of the quails and the net!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "एक जंगल में बहुत सारे बटेर रहते थे। छोटे छोटे, गोल मटोल!",
+        "en": "Lots of quails lived in a forest. Tiny and round and plump!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.26,
+          "y": 0.85,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.41,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "peck",
+          "kind": "a"
+        },
+        {
+          "who": "quail",
+          "x": 0.57,
+          "y": 0.85,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "minu"
+        },
+        {
+          "who": "quail",
+          "x": 0.72,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "idle",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.1,
+          "y": 0.9,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उनका राजा था बट्टू बटेर। वह बहुत समझदार था।",
+        "en": "Their king was Battu the quail. He was very wise."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.42,
+          "y": 0.85,
+          "s": 2.3,
+          "action": "happy",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.68,
+          "y": 0.85,
+          "s": 1.3,
+          "action": "happy",
+          "kind": "a",
+          "flip": true
+        },
+        {
+          "who": "quail",
+          "x": 0.81,
+          "y": 0.85,
+          "s": 1.3,
+          "action": "idle",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "tree",
+          "x": 0.1,
+          "y": 0.9,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन जंगल में एक शिकारी आया। वह बड़ा सा जाल लाया था।",
+        "en": "One day a hunter came to the forest. He had brought a big net."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 1,
+          "y": 0.93,
+          "s": 1.33,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.72,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.36,
+          "y": 0.82,
+          "s": 1.6,
+          "kind": "spread"
+        },
+        {
+          "what": "grains",
+          "x": 0.36,
+          "y": 0.82,
+          "s": 1.4
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बटेर दाना खाने आए, और धप्प! जाल उनके ऊपर गिर गया!",
+        "en": "The quails came to eat the grain, and thump! The net fell on top of them!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.5,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "king"
+        },
+        {
+          "who": "quail",
+          "x": 0.64,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "minu"
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बट्टू बोला, डरो मत! सब मिलकर पंख हिलाओ। एक, दो, तीन, उड़ो!",
+        "en": "Battu said, Don't be afraid! Everyone flap your wings together. One, two, three, fly!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "happy",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.5,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "happy",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.64,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "happy",
+          "kind": "minu"
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        },
+        {
+          "what": "bulb",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 0.8,
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फर्र फर्र! सारे बटेर जाल लेकर उड़ गए! शिकारी देखता रह गया।",
+        "en": "Flutter flutter! All the quails flew away with the net! The hunter just stood and stared."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quailflock",
+          "x": 0.42,
+          "y": 0.58,
+          "s": 1.1,
+          "action": "carry",
+          "to": {
+            "x": 0.4,
+            "y": 0.12
+          }
+        },
+        {
+          "who": "hunter",
+          "x": 0.86,
+          "y": 0.93,
+          "s": 1.26,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "उन्होंने जाल एक काँटेदार झाड़ी पर गिरा दिया, और उड़कर घर आ गए।",
+        "en": "They dropped the net on a thorny bush, and flew back home."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quailflock",
+          "x": 0.42,
+          "y": 0.28,
+          "s": 0.95,
+          "action": "free",
+          "to": {
+            "x": 0.3,
+            "y": 0.14
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "netbush",
+          "x": 0.7,
+          "y": 0.84,
+          "s": 1.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "शिकारी रोज़ आता, और बटेर रोज़ जाल लेकर उड़ जाते!",
+        "en": "The hunter came every day, and every day the quails flew off with the net!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quailflock",
+          "x": 0.6,
+          "y": 0.16,
+          "s": 0.85,
+          "action": "carry",
+          "to": {
+            "x": 0.25,
+            "y": 0.12
+          }
+        },
+        {
+          "who": "hunter",
+          "x": 0.95,
+          "y": 0.93,
+          "s": 1.26,
+          "action": "run",
+          "flip": true,
+          "to": {
+            "x": 0.62,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "शिकारी बोला, ये सब साथ हैं, इसलिए मैं इन्हें नहीं पकड़ सकता।",
+        "en": "The hunter said, They are all together, that is why I can't catch them."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.42,
+          "y": 0.85,
+          "s": 1.5,
+          "action": "tired",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "netbush",
+          "x": 0.8,
+          "y": 0.84,
+          "s": 1.2
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "एक दिन दाना खाते समय, चीनू का पैर मीनू के पैर पर पड़ गया।",
+        "en": "One day, while eating grain, Chinu stepped on Minu's foot."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.4,
+          "y": 0.85,
+          "s": 2.1,
+          "action": "walk",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.62,
+          "y": 0.85,
+          "s": 2.1,
+          "action": "scared",
+          "kind": "minu",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "grains",
+          "x": 0.5,
+          "y": 0.86,
+          "s": 1.5
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मीनू बोली, देखकर चलो! चीनू बोला, तुम देखकर चलो!",
+        "en": "Minu said, Watch where you walk! Chinu said, You watch where you walk!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.32,
+          "y": 0.85,
+          "s": 2.1,
+          "action": "angry",
+          "kind": "chinu",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.68,
+          "y": 0.85,
+          "s": 2.1,
+          "action": "angry",
+          "kind": "minu",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "squabble",
+          "x": 0.5,
+          "y": 0.36,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "दोनों झगड़ने लगे। बट्टू ने समझाया, पर किसी ने नहीं सुना।",
+        "en": "They both started to quarrel. Battu tried to calm them, but nobody listened."
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.38,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "angry",
+          "kind": "chinu",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.62,
+          "y": 0.85,
+          "s": 1.7,
+          "action": "angry",
+          "kind": "minu",
+          "talk": true,
+          "flip": true
+        },
+        {
+          "who": "quail",
+          "x": 0.14,
+          "y": 0.85,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "king"
+        },
+        {
+          "who": "quail",
+          "x": 0.88,
+          "y": 0.85,
+          "s": 1.3,
+          "action": "sad",
+          "kind": "a",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "squabble",
+          "x": 0.5,
+          "y": 0.4,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी, धप्प! शिकारी का जाल फिर से गिर गया।",
+        "en": "Just then, thump! The hunter's net fell on them again."
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.5,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "king"
+        },
+        {
+          "who": "quail",
+          "x": 0.64,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "minu",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीनू बोला, जाल तुम उठाओ! मीनू बोली, नहीं, तुम उठाओ!",
+        "en": "Chinu said, You lift the net! Minu said, No, you lift it!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "angry",
+          "kind": "chinu",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.5,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "sad",
+          "kind": "king"
+        },
+        {
+          "who": "quail",
+          "x": 0.64,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "angry",
+          "kind": "minu",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        },
+        {
+          "what": "squabble",
+          "x": 0.5,
+          "y": 0.36,
+          "s": 0.85
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "कोई नहीं उड़ा। जाल वहीं पड़ा रहा। और शिकारी पास आने लगा!",
+        "en": "Nobody flew. The net stayed right there. And the hunter came closer!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.2,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.34,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "king"
+        },
+        {
+          "who": "quail",
+          "x": 0.48,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "scared",
+          "kind": "minu"
+        },
+        {
+          "who": "hunter",
+          "x": 1,
+          "y": 0.93,
+          "s": 1.33,
+          "action": "walk",
+          "flip": true,
+          "to": {
+            "x": 0.78,
+            "y": 0.93
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.34,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "बट्टू बोला, झगड़ा छोड़ो! जब हम साथ हैं, तब हम मज़बूत हैं!",
+        "en": "Battu said, Stop quarrelling! When we are together, we are strong!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.36,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "sad",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.5,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "happy",
+          "kind": "king",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.64,
+          "y": 0.85,
+          "s": 1.35,
+          "action": "sad",
+          "kind": "minu",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.65,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "चीनू बोला, मुझे माफ़ कर दो, मीनू। मीनू बोली, मुझे भी माफ़ कर दो!",
+        "en": "Chinu said, Please forgive me, Minu. Minu said, Please forgive me too!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.4,
+          "y": 0.85,
+          "s": 1.6,
+          "action": "sad",
+          "kind": "chinu",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.6,
+          "y": 0.85,
+          "s": 1.6,
+          "action": "happy",
+          "kind": "minu",
+          "talk": true,
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "net",
+          "x": 0.5,
+          "y": 0.88,
+          "s": 1.75,
+          "kind": "over",
+          "top": true
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "फिर सबने मिलकर पंख हिलाए। एक, दो, तीन, फर्र! जाल उड़ गया!",
+        "en": "Then they all flapped their wings together. One, two, three, whoosh! Up went the net!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "quailflock",
+          "x": 0.42,
+          "y": 0.58,
+          "s": 1.1,
+          "action": "carry",
+          "to": {
+            "x": 0.4,
+            "y": 0.12
+          }
+        },
+        {
+          "who": "hunter",
+          "x": 0.86,
+          "y": 0.93,
+          "s": 1.26,
+          "action": "surprised",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "शिकारी थककर अपने घर चला गया। वह फिर कभी नहीं आया।",
+        "en": "The tired hunter went home. He never came back again."
+      },
+      "bg": "field",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "hunter",
+          "x": 0.5,
+          "y": 0.93,
+          "s": 1.3,
+          "action": "walk",
+          "to": {
+            "x": 0.88,
+            "y": 0.93
+          }
+        },
+        {
+          "who": "quailflock",
+          "x": 0.3,
+          "y": 0.2,
+          "s": 0.85,
+          "action": "free"
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "और चीनू और मीनू बन गए सबसे पक्के दोस्त!",
+        "en": "And Chinu and Minu became the very best of friends!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "quail",
+          "x": 0.4,
+          "y": 0.85,
+          "s": 2.1,
+          "action": "happy",
+          "kind": "chinu",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.62,
+          "y": 0.85,
+          "s": 2.1,
+          "action": "happy",
+          "kind": "minu",
+          "flip": true
+        },
+        {
+          "who": "quail",
+          "x": 0.15,
+          "y": 0.85,
+          "s": 1.5,
+          "action": "happy",
+          "kind": "king"
+        },
+        {
+          "who": "quail",
+          "x": 0.86,
+          "y": 0.85,
+          "s": 1.3,
+          "action": "happy",
+          "kind": "b",
+          "flip": true
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? झगड़ा छोड़ो, मिलकर रहो!",
+        "en": "So children, what did we learn? Stop quarrelling, stay together!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.66,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "happy",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.82,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "happy",
+          "kind": "minu",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ],
+      "card": {
+        "hi": "झगड़ा छोड़ो, मिलकर रहो!",
+        "en": "Stop quarrelling, stay together!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।",
+        "en": "Bye-bye, children! See you again in Nani's stories."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.34,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "quail",
+          "x": 0.66,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "happy",
+          "kind": "chinu"
+        },
+        {
+          "who": "quail",
+          "x": 0.82,
+          "y": 0.93,
+          "s": 1.15,
+          "action": "happy",
+          "kind": "minu",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep20-quails-net/hi/ep20-quails-net-hi.mp4",
+      "thumb": "kids/episodes/ep20-quails-net/hi/thumb.png",
+      "sheet": "kids/episodes/ep20-quails-net/hi/sheet.jpg",
+      "seconds": 113,
+      "status": "uploaded",
+      "url": "https://youtu.be/DweImNXed3w",
+      "visibility": "public"
+    }
+  }
+}

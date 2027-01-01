@@ -1,0 +1,31 @@
+{
+  "name": "deer-crow-jackal",
+  "title": {"hi": "हिरन, कौआ और सियार", "en": "The Deer, the Crow and the Jackal"},
+  "emoji": "🦌",
+  "type": "लोक कथा",
+  "source": "Retold in our own words from the Hitopadesha (The Book of Good Counsels, tr. Edwin Arnold, 1861; public domain), the story of the deer, the crow and the jackal. Gentle version: the jackal just slinks away ashamed.",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, चीकू हिरन, काकू कौए और चालू सियार की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Cheeku the deer, Kaku the crow and Chalu the jackal."},
+  "scenes": [
+    {"hi": "एक जंगल में, चीकू हिरन और काकू कौआ, पक्के दोस्त थे।", "en": "In a forest, Cheeku the deer and Kaku the crow were best friends.", "bg": "forest", "a": [["deer", "happy"], ["crow", "happy"]]},
+    {"hi": "एक दिन, चालू सियार आया: नमस्ते हिरन भाई! मुझे भी दोस्त बना लो।", "en": "One day, Chalu the jackal came: Namaste, brother deer! Make me your friend too.", "bg": "forest", "a": [["jackal", "happy"], ["deer", "idle"]]},
+    {"hi": "काकू बोला: चीकू, सोच समझकर दोस्त बनाना!", "en": "Kaku said: Cheeku, think carefully before you make a friend!", "bg": "forest", "a": [["crow", "think"], ["deer", "idle"]]},
+    {"hi": "पर चीकू बोला: कोई बात नहीं काकू। चलो, सब दोस्त बनें!", "en": "But Cheeku said: It's all right, Kaku. Come, let's all be friends!", "bg": "forest", "a": [["deer", "happy"], ["jackal", "happy"]]},
+    {"hi": "एक दिन सियार बोला: चलो, मैं तुम्हें, हरी हरी फसल वाला खेत दिखाता हूँ!", "en": "One day the jackal said: Come, I will show you a field full of green crops!", "bg": "field", "a": [["jackal", "walk"], ["deer", "walk"]]},
+    {"hi": "चीकू रोज़ खेत में जाता, और मज़े से फसल खाता। कुरकुर!", "en": "Every day Cheeku went to the field and happily ate the crops. Munch munch!", "bg": "field", "a": [["deer", "happy"]], "p": ["wheat"]},
+    {"hi": "बिरजू किसान ने देखा: मेरी फसल कौन खा रहा है? मैं जाल लगाऊँगा!", "en": "Birju the farmer saw it: Who is eating my crops? I will set a net!", "bg": "field", "a": [["farmer", "think"]], "p": [["net", "spread"]]},
+    {"hi": "अगले दिन, चीकू का पैर, जाल में फँस गया। ओह!", "en": "The next day, Cheeku's foot got stuck in the net. Oh no!", "bg": "field", "a": [["deer", "scared"]], "p": [["net", "over"]], "zoom": true},
+    {"hi": "चीकू बोला: सियार भाई! मेरी मदद करो! जाल काट दो!", "en": "Cheeku said: Brother jackal! Help me! Cut the net!", "bg": "field", "a": [["deer", "sad"], ["jackal", "idle"]], "p": [["net", "over"]]},
+    {"hi": "पर सियार बोला: आज मैं, जाल को नहीं छूऊँगा। और वह चला गया।", "en": "But the jackal said: Today I will not touch a net. And he walked away.", "bg": "field", "a": [["jackal", "walk"], ["deer", "sad"]]},
+    {"hi": "शाम को काकू, ढूँढते ढूँढते आया: चीकू! तुम कहाँ हो?", "en": "In the evening Kaku came searching: Cheeku! Where are you?", "bg": "field", "mood": "evening", "a": [["crow", "fly"], ["deer", "sad"]]},
+    {"hi": "काकू बोला: डरो मत! एक तरकीब है। चुपचाप लेट जाओ, जैसे सो रहे हो।", "en": "Kaku said: Don't be afraid! I have a plan. Lie down quietly, as if you are asleep.", "bg": "field", "mood": "evening", "a": [["crow", "think"], ["deer", "idle"]], "zoom": true},
+    {"hi": "सुबह किसान आया: अरे, हिरन तो सो रहा है! उसने जाल खोल दिया।", "en": "In the morning the farmer came: Oh, the deer is asleep! He opened the net.", "bg": "field", "a": [["farmer", "surprised"], ["deer", "idle"]], "p": [["net", "torn"]]},
+    {"hi": "तभी काकू बोला: काँव! और चीकू उछलकर, फुर्र से भाग गया!", "en": "Just then Kaku called: Caw! And Cheeku jumped up and ran away, whoosh!", "bg": "field", "a": [["crow", "happy"], ["deer", "run"]], "zoom": true},
+    {"hi": "सियार शरमा कर दूर चला गया। चीकू बोला: काकू, तुम ही मेरे सच्चे दोस्त हो!", "en": "The jackal went far away, ashamed. Cheeku said: Kaku, you are my true friend!", "bg": "forest", "a": [["jackal", "walk"], ["deer", "happy"], ["crow", "happy"]], "say": 1}
+  ],
+  "moral": {"hi": "सच्चा दोस्त वही है, जो मुसीबत में साथ दे।", "en": "A true friend is one who helps you in trouble."},
+  "card": {"hi": "सच्चे दोस्त पहचानो!", "en": "Know your true friends!"},
+  "describe": "चीकू हिरन जाल में फँस जाता है, और चालू सियार भाग जाता है! फिर काकू कौआ अपनी तरकीब से उसे बचाता है। देखो नानी की कहानी में।",
+  "tags": ["हिरन कौआ और सियार", "deer crow jackal story hindi", "hitopadesha stories hindi", "true friend story for kids", "dosti ki kahani"],
+  "thumb": 14,
+  "short": {"host": "deer", "name": {"hi": "चीकू हिरन", "en": "Cheeku the deer"}, "bg": "forest", "count": "pebbles", "upto": 4, "sound": "फुर्र!", "end": {"hi": "चीकू जाल से कैसे निकला? पूरी कहानी नानी के साथ देखो!", "en": "How did Cheeku get out of the net? Watch the full story with Nani!"}}
+}

@@ -1,0 +1,277 @@
+{
+  "slug": "short32-bholu-bones",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Count the bones!",
+    "hi": "हड्डियाँ गिनो!"
+  },
+  "thumbTitle": {
+    "en": "Count with Bholu!",
+    "hi": "भोलू के साथ गिनो!"
+  },
+  "source": "Original counting Short based on our retelling of the ancient (public-domain) Aesop fable The Dog and His Reflection.",
+  "musicSeed": 323,
+  "thumbScene": "bonecount",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ भोलू कुत्ता। मेरे कटोरे में हड्डियाँ आ रही हैं। मेरे साथ गिनो!",
+        "en": "Namaste! I am Bholu the dog. Bones are coming into my bowl. Count with me!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true,
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "bonebowl",
+          "x": 0.7,
+          "y": 0.76,
+          "s": 1.35,
+          "n": [
+            0,
+            0
+          ],
+          "at": 0.3
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "देखो, एक हड्डी! एक!",
+        "en": "Look, one bone! One!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true,
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "bonebowl",
+          "x": 0.7,
+          "y": 0.76,
+          "s": 1.35,
+          "n": [
+            0,
+            1
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.12,
+          "s": 1.1,
+          "n": [
+            1,
+            1
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "दो हड्डियाँ! एक, दो!",
+        "en": "Two bones! One, two!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true,
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "bonebowl",
+          "x": 0.7,
+          "y": 0.76,
+          "s": 1.35,
+          "n": [
+            1,
+            2
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.12,
+          "s": 1.1,
+          "n": [
+            2,
+            2
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "तीन हड्डियाँ! एक, दो, तीन!",
+        "en": "Three bones! One, two, three!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true,
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "bonebowl",
+          "x": 0.7,
+          "y": 0.76,
+          "s": 1.35,
+          "n": [
+            2,
+            3
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.12,
+          "s": 1.1,
+          "n": [
+            3,
+            3
+          ],
+          "at": 0.35
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "और चार! वाह, कितनी सारी हड्डियाँ!",
+        "en": "And four! Wow, so many bones!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "dog",
+          "x": 0.26,
+          "y": 0.92,
+          "s": 1.6,
+          "action": "happy",
+          "talk": true,
+          "tint": "#e03131"
+        }
+      ],
+      "props": [
+        {
+          "what": "bonebowl",
+          "x": 0.7,
+          "y": 0.76,
+          "s": 1.35,
+          "n": [
+            3,
+            4
+          ],
+          "at": 0.3
+        },
+        {
+          "what": "stepbadge",
+          "x": 0.5,
+          "y": 0.12,
+          "s": 1.1,
+          "n": [
+            4,
+            4
+          ],
+          "at": 0.35
+        },
+        {
+          "what": "sparkles",
+          "x": 0.5,
+          "y": 0.3,
+          "s": 1,
+          "at": 0.4
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "पर लालच मत करना! भोलू की पूरी कहानी नानी के साथ देखो!",
+        "en": "But don't be greedy! Watch Bholu's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.27,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "dog",
+          "x": 0.76,
+          "y": 0.92,
+          "s": 1.1,
+          "action": "happy",
+          "tint": "#e03131",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short32-bholu-bones/hi/short32-bholu-bones-hi.mp4",
+      "thumb": "kids/episodes/short32-bholu-bones/hi/thumb.png",
+      "sheet": "kids/episodes/short32-bholu-bones/hi/sheet.jpg",
+      "seconds": 36,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/fIFNTBIm474",
+      "visibility": "public"
+    }
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "slug": "ep42-frog-well",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "कुएँ का मेंढक",
+    "en": "The Frog in the Well"
+  },
+  "thumbTitle": {
+    "hi": "कुएँ का मेंढक",
+    "en": "The Frog in the Well"
+  },
+  "source": "Retold in our own words from the old Indian saying of the frog in the well (Kupa-manduka, ancient Sanskrit tradition; public domain). Gentle version: the goose invites the frog out and he happily sees the big pond.",
+  "musicSeed": 542,
+  "thumbFrom": 11,
+  "bank": "01-frog-well.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, टर्रू मेंढक की कहानी, जो एक कुएँ में रहता था।",
+        "en": "Namaste, children! Today Nani will tell the story of Tarru the frog, who lived in a well."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.42,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक गाँव में, एक पुराना कुआँ था। उस कुएँ में, टर्रू मेंढक रहता था।",
+        "en": "In a village there was an old well. Tarru the frog lived in that well."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टर्रू रोज़ गाता था: टर्र टर्र! मेरा कुआँ, सबसे बड़ा!",
+        "en": "Every day Tarru sang: Croak, croak! My well is the biggest!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "croak",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "एक दिन, एक हंसी उड़ती उड़ती आई, और कुएँ के पास बैठ गई।",
+        "en": "One day a goose came flying and sat down near the well."
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goose",
+          "x": 0.3,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "fly"
+        },
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टर्रू बोला: नमस्ते! तुम कहाँ से आई हो?",
+        "en": "Tarru said: Namaste! Where have you come from?"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "goose",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "well",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "हंसी बोली: मैं बड़े तालाब से आई हूँ। वह बहुत बहुत बड़ा है!",
+        "en": "The goose said: I have come from the big pond. It is very, very big!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "goose",
+          "x": 0.72,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "talk",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टर्रू ने एक छलाँग लगाई। छप! क्या तालाब इतना बड़ा है?",
+        "en": "Tarru took one jump. Splash! Is the pond this big?"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "goose",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "splash",
+          "x": 0.5,
+          "y": 0.74,
+          "s": 1.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "हंसी हँसी: नहीं टर्रू, उससे भी बहुत बड़ा!",
+        "en": "The goose laughed: No, Tarru, much bigger than that!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "idle"
+        },
+        {
+          "who": "goose",
+          "x": 0.72,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टर्रू ने सोचा: मेरे कुएँ से बड़ा? ऐसा कैसे हो सकता है?",
+        "en": "Tarru thought: Bigger than my well? How can that be?"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "idle",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "hut",
+          "x": 0.93,
+          "y": 0.72,
+          "s": 0.9
+        },
+        {
+          "what": "thinkbubble",
+          "x": 0.72,
+          "y": 0.3,
+          "s": 1.2,
+          "kind": "q"
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "हंसी बोली: चलो, मेरे साथ चलो। मैं तुम्हें दिखाती हूँ!",
+        "en": "The goose said: Come, come with me. I will show you!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goose",
+          "x": 0.3,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "walk",
+          "talk": true
+        },
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टर्रू हंसी के पीछे पीछे, फुदकता गया। फुदक, फुदक, फुदक!",
+        "en": "Tarru hopped along behind the goose. Hop, hop, hop!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goose",
+          "x": 0.3,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "walk"
+        },
+        {
+          "who": "frog",
+          "x": 0.72,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true,
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "और फिर, टर्रू ने देखा, एक बड़ा, चमकता तालाब! कमल, मछलियाँ, और ढेर सारा पानी!",
+        "en": "And then Tarru saw a big, shining pond! Lotuses, fish and lots of water!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "fish",
+          "x": 0.72,
+          "y": 0.81,
+          "s": 1.15,
+          "action": "peekhappy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "टर्रू बोला: वाह! दुनिया तो मेरे कुएँ से, बहुत बहुत बड़ी है!",
+        "en": "Tarru said: Wow! The world is much, much bigger than my well!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.3,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "goose",
+          "x": 0.72,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "टर्रू ने नए दोस्त बनाए, और रोज़ कुछ नया सीखने लगा। टर्र टर्र!",
+        "en": "Tarru made new friends and learned something new every day. Croak, croak!"
+      },
+      "bg": "pond",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "frog",
+          "x": 0.2,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "croak",
+          "talk": true
+        },
+        {
+          "who": "fish",
+          "x": 0.5,
+          "y": 0.81,
+          "s": 1.15,
+          "action": "peekhappy"
+        },
+        {
+          "who": "goose",
+          "x": 0.8,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "reeds",
+          "x": 0.04,
+          "y": 0.97,
+          "s": 1
+        },
+        {
+          "what": "reeds",
+          "x": 0.96,
+          "y": 0.97,
+          "s": 1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? दुनिया बहुत बड़ी है। हमेशा कुछ नया सीखते रहो।",
+        "en": "So children, what did we learn? The world is very big. Always keep learning something new."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.28,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "frog",
+          "x": 0.75,
+          "y": 0.88,
+          "s": 1.5,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "card": {
+        "hi": "हमेशा कुछ नया सीखो!",
+        "en": "Always learn something new!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+        "en": "Bye bye, children! Do come back for Nani's next story."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.5,
+          "x": 0.22,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "goose",
+          "x": 0.72,
+          "y": 0.8,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep42-frog-well/hi/ep42-frog-well-hi.mp4",
+      "thumb": "kids/episodes/ep42-frog-well/hi/thumb.png",
+      "sheet": "kids/episodes/ep42-frog-well/hi/sheet.jpg",
+      "seconds": 83,
+      "status": "uploaded",
+      "tries": 1,
+      "url": "https://youtu.be/daKQvMlWYi8",
+      "visibility": "public",
+      "publishedAt": "2026-12-30T17:39"
+    }
+  }
+}

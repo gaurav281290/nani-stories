@@ -1,0 +1,185 @@
+{
+  "slug": "short22-golu-roundtriangle",
+  "format": "short",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "Round or triangle?",
+    "hi": "गोल या तिकोना?"
+  },
+  "thumbTitle": {
+    "en": "Round or triangle?",
+    "hi": "गोल या तिकोना?"
+  },
+  "source": "Original shapes game Short based on our retelling of the public-domain Sasa Jataka (Cowell 1895-1907).",
+  "musicSeed": 223,
+  "thumbScene": "roundtriangle",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते! मैं हूँ गोलू खरगोश। चलो खेलें, गोल या तिकोना!",
+        "en": "Namaste! I am Golu the hare. Let's play round or triangle!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "hare",
+          "x": 0.48,
+          "y": 0.88,
+          "s": 3.2,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह चाँद देखो। गोल या तिकोना? गोल!",
+        "en": "Look at this moon. Round or triangle? Round!"
+      },
+      "bg": "field",
+      "mood": "night",
+      "actors": [],
+      "props": [
+        {
+          "what": "haremoon",
+          "x": 0.5,
+          "y": 0.53,
+          "s": 1.4,
+          "kind": "plain"
+        },
+        {
+          "what": "shapebadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "round",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह समोसा देखो। गोल या तिकोना? तिकोना!",
+        "en": "Look at this samosa. Round or triangle? Triangle!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "samosa",
+          "x": 0.5,
+          "y": 0.72,
+          "s": 2.2
+        },
+        {
+          "what": "shapebadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "triangle",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह रोटी देखो। गोल या तिकोना? गोल!",
+        "en": "Look at this roti. Round or triangle? Round!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "roti",
+          "x": 0.5,
+          "y": 0.7,
+          "s": 2.2
+        },
+        {
+          "what": "shapebadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "round",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "यह पहाड़ देखो। गोल या तिकोना? तिकोना!",
+        "en": "Look at this mountain. Round or triangle? Triangle!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [],
+      "props": [
+        {
+          "what": "mountain",
+          "x": 0.5,
+          "y": 0.68,
+          "s": 1.7
+        },
+        {
+          "what": "shapebadge",
+          "x": 0.5,
+          "y": 0.17,
+          "s": 1.35,
+          "kind": "triangle",
+          "at": 0.78
+        }
+      ],
+      "minSec": 5
+    },
+    {
+      "text": {
+        "hi": "गोलू खरगोश की पूरी कहानी नानी के साथ देखो!",
+        "en": "Watch Golu the hare's full story with Nani!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.29,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.75,
+          "y": 0.9,
+          "s": 1.9,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [],
+      "minSec": 4
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/short22-golu-roundtriangle/hi/short22-golu-roundtriangle-hi.mp4",
+      "thumb": "kids/episodes/short22-golu-roundtriangle/hi/thumb.png",
+      "sheet": "kids/episodes/short22-golu-roundtriangle/hi/sheet.jpg",
+      "seconds": 34,
+      "status": "uploaded",
+      "url": "https://youtube.com/shorts/Wy0m-K9hDYs",
+      "visibility": "public"
+    }
+  }
+}

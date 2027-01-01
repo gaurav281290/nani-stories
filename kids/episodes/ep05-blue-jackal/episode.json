@@ -1,0 +1,964 @@
+{
+  "slug": "ep05-blue-jackal",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "en": "The Blue Jackal",
+    "hi": "नीला सियार"
+  },
+  "thumbTitle": {
+    "en": "The Blue Jackal",
+    "hi": "नीला सियार"
+  },
+  "source": "Retold in our own words from the public-domain Panchatantra (Ryder 1925), 'The Blue Jackal'. Softened: the jackal is not harmed; he runs to the river, the dye washes off, and he makes up with his friends.",
+  "musicSeed": 51,
+  "thumbScene": "jackal",
+  "scenes": [
+    {
+      "text": {
+        "en": "Namaste, children! Today Nani has a story about a jackal who turned blue one day!",
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी एक सियार की कहानी, जो एक दिन नीला हो गया!"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "minSec": 5,
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "In a big forest lived a jackal named Chandu. One day, he was very, very hungry.",
+        "hi": "एक बड़े जंगल में चंदू नाम का एक सियार रहता था। एक दिन उसे बहुत, बहुत भूख लगी।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.12
+        ],
+        "x": 0.5,
+        "y": 0.65
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.45,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sad"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Looking for food, he walked and walked, all the way to the village.",
+        "hi": "खाना ढूँढते-ढूँढते वह चलता गया, चलता गया, और गाँव में पहुँच गया।"
+      },
+      "bg": "village",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.05,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "walk",
+          "to": {
+            "x": 0.6,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Suddenly the village dogs started barking. Woof woof! Chandu got scared and ran!",
+        "hi": "अचानक गाँव के कुत्ते भौंकने लगे, भौं भौं! चंदू डर गया और भागा!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.15
+        ],
+        "x": 0.45,
+        "y": 0.7
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.6,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "scared",
+          "flip": true,
+          "to": {
+            "x": 0.35,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": []
+    },
+    {
+      "text": {
+        "en": "Running fast, he fell right into a washerman's big tub of blue colour. Splash!",
+        "hi": "तेज़ी से भागते हुए, वह एक धोबी के नीले रंग के बड़े टब में गिर गया। छपाक!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "minSec": 4.5,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.2,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "run",
+          "jumpTo": {
+            "x": 0.62,
+            "y": 0.78
+          },
+          "vanishAt": 0.56
+        }
+      ],
+      "props": [
+        {
+          "what": "vat",
+          "x": 0.62,
+          "y": 0.93,
+          "s": 1.5,
+          "color": "#3b5bdb"
+        },
+        {
+          "what": "splash",
+          "x": 0.62,
+          "y": 0.72,
+          "s": 1.4,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "When he climbed out, he was all blue! Blue from his nose to his tail!",
+        "hi": "जब वह बाहर निकला, तो वह पूरा नीला हो गया था! नाक से पूँछ तक, नीला-नीला!"
+      },
+      "bg": "village",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.15
+        ],
+        "x": 0.45,
+        "y": 0.7
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.36,
+          "y": 0.9,
+          "s": 1.45,
+          "action": "scared",
+          "tint": "#3b5bdb"
+        }
+      ],
+      "props": [
+        {
+          "what": "vat",
+          "x": 0.75,
+          "y": 0.93,
+          "s": 1.5,
+          "color": "#3b5bdb"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chandu went back to the forest. All the animals got scared. Oh! What strange animal is this?",
+        "hi": "चंदू जंगल लौटा। सारे जानवर उसे देखकर डर गए। अरे! यह कौन सा अजीब जानवर है?"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "idle",
+          "tint": "#3b5bdb"
+        },
+        {
+          "who": "monkey",
+          "x": 0.66,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "scared",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "hare",
+          "x": 0.84,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "scared",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Chandu thought, and ting! He had a clever idea.",
+        "hi": "चंदू ने सोचा, और टिंग! उसे एक चालाक तरकीब सूझी।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.2
+        ],
+        "x": 0.5,
+        "y": 0.65
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.42,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "think",
+          "tint": "#3b5bdb"
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "bulb",
+          "x": 0.6,
+          "y": 0.32,
+          "s": 0.8,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "He said, Don't be afraid! I have been sent to be your king. My name is King Neelu!",
+        "hi": "वह बोला, डरो मत! मुझे तुम्हारा राजा बनाकर भेजा गया है। मेरा नाम है नीलू महाराज!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.32,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "proud",
+          "tint": "#3b5bdb",
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.7,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "sit",
+          "flip": true
+        },
+        {
+          "who": "hare",
+          "x": 0.86,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "scared",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "All the animals bowed down. The lion too, the monkey too, the rabbit too!",
+        "hi": "सब जानवरों ने सिर झुकाया। शेर ने भी, बंदर ने भी, खरगोश ने भी!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.22,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "proud",
+          "tint": "#3b5bdb",
+          "crown": true
+        },
+        {
+          "who": "lion",
+          "x": 0.52,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "look",
+          "flip": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1,
+          "action": "sit",
+          "flip": true
+        },
+        {
+          "who": "hare",
+          "x": 0.88,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "bow",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Now Neelu was the king. Everyone brought him fruit and food. He just sat and rested all day.",
+        "hi": "अब नीलू राजा बन गया। सब उसके लिए फल और खाना लाते। वह दिन भर आराम से बैठा रहता।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.45,
+        "y": 0.65
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "tint": "#3b5bdb",
+          "crown": true
+        },
+        {
+          "who": "hare",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 1.3,
+          "action": "throw",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        },
+        {
+          "what": "basket",
+          "x": 0.53,
+          "y": 0.9,
+          "s": 1.1,
+          "n": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "But Neelu sent his old jackal friends far away. Go away! You are not like me!",
+        "hi": "पर नीलू ने अपने पुराने सियार दोस्तों को दूर भगा दिया। जाओ! तुम मेरे जैसे नहीं हो!"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.28,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "angry",
+          "tint": "#3b5bdb",
+          "crown": true,
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.62,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "sad",
+          "to": {
+            "x": 1.05,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "jackal",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 1,
+          "action": "sad",
+          "to": {
+            "x": 1.3,
+            "y": 0.9
+          }
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "One evening, far away, the jackals began to sing. Hoo-aa, hoo-aa!",
+        "hi": "एक शाम, दूर से सियार गाने लगे, हुआँ-हुआँ!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "minSec": 4.5,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.62,
+          "y": 0.78,
+          "s": 0.6,
+          "action": "howl"
+        },
+        {
+          "who": "jackal",
+          "x": 0.78,
+          "y": 0.79,
+          "s": 0.55,
+          "action": "howl"
+        },
+        {
+          "who": "jackal",
+          "x": 0.22,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "idle",
+          "tint": "#3b5bdb",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Neelu could not stop himself. He lifted his nose and sang loudly, Hoo-aa! Hoo-aa!",
+        "hi": "नीलू से रहा नहीं गया। उसने भी मुँह ऊपर किया और ज़ोर से गाया, हुआँ! हुआँ!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "cam": {
+        "zoom": [
+          1.05,
+          1.2
+        ],
+        "x": 0.45,
+        "y": 0.6
+      },
+      "minSec": 4.5,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.4,
+          "y": 0.9,
+          "s": 1.5,
+          "action": "howl",
+          "tint": "#3b5bdb",
+          "crown": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "All the animals were surprised. Oh! He is a jackal! Our king is just a jackal!",
+        "hi": "सब जानवर चौंक गए। अरे! यह तो सियार है! हमारा राजा तो एक सियार है!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.22,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "scared",
+          "tint": "#3b5bdb",
+          "crown": true
+        },
+        {
+          "who": "lion",
+          "x": 0.55,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "idle",
+          "flip": true,
+          "talk": true
+        },
+        {
+          "who": "monkey",
+          "x": 0.74,
+          "y": 0.9,
+          "s": 1,
+          "action": "laugh",
+          "flip": true
+        },
+        {
+          "who": "hare",
+          "x": 0.88,
+          "y": 0.88,
+          "s": 1.2,
+          "action": "laugh",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "The lion gave a big roar. Neelu ran away, straight to the river!",
+        "hi": "शेर ज़ोर से दहाड़ा। नीलू डरकर भागा, सीधा नदी की तरफ़!"
+      },
+      "bg": "forest",
+      "mood": "evening",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.35,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "run",
+          "tint": "#3b5bdb",
+          "flip": true,
+          "to": {
+            "x": -0.3,
+            "y": 0.9
+          }
+        },
+        {
+          "who": "lion",
+          "x": 0.68,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "roar",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Into the river he went, splash! The blue colour washed away. Chandu was a jackal again.",
+        "hi": "नदी में छपाक! नीला रंग धुल गया। चंदू फिर से अपने असली रंग में आ गया।"
+      },
+      "bg": "river",
+      "mood": "day",
+      "minSec": 5,
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.15,
+          "y": 0.7,
+          "s": 1.1,
+          "action": "run",
+          "tint": "#3b5bdb",
+          "jumpTo": {
+            "x": 0.5,
+            "y": 0.86
+          },
+          "vanishAt": 0.56
+        },
+        {
+          "who": "jackal",
+          "x": 0.17,
+          "y": 0.72,
+          "s": 1.1,
+          "action": "sad",
+          "appearAt": 0.66
+        }
+      ],
+      "props": [
+        {
+          "what": "splash",
+          "x": 0.5,
+          "y": 0.82,
+          "s": 1.5,
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "He went to his jackal friends and said, I am sorry, friends! From now on, I will be just me.",
+        "hi": "वह अपने सियार दोस्तों के पास गया और बोला, माफ़ करना दोस्तों! अब मैं जैसा हूँ, वैसा ही रहूँगा।"
+      },
+      "bg": "forest",
+      "mood": "day",
+      "cam": {
+        "zoom": [
+          1,
+          1.1
+        ],
+        "x": 0.5,
+        "y": 0.65
+      },
+      "actors": [
+        {
+          "who": "jackal",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.62,
+          "y": 0.9,
+          "s": 1.1,
+          "action": "happy",
+          "flip": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.82,
+          "y": 0.9,
+          "s": 1,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.08,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "bush",
+          "x": 0.93,
+          "y": 0.86,
+          "s": 0.95
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "So children, what did we learn? Be yourself! A king made of lies does not last long.",
+        "hi": "तो बच्चों, हमने क्या सीखा? जैसे हो, वैसे ही रहो! झूठ से बना राजा ज़्यादा दिन नहीं चलता।"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "card": {
+        "en": "Be yourself!",
+        "hi": "जैसे हो, वैसे रहो!"
+      },
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 0.85,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        }
+      ]
+    },
+    {
+      "text": {
+        "en": "Bye-bye, children! See you again in Nani's stories.",
+        "hi": "टाटा बच्चों! फिर मिलेंगे नानी की कहानियों में।"
+      },
+      "bg": "garden",
+      "mood": "day",
+      "minSec": 4,
+      "actors": [
+        {
+          "who": "nani",
+          "x": 0.42,
+          "y": 0.98,
+          "s": 1.55,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "jackal",
+          "x": 0.74,
+          "y": 0.88,
+          "s": 0.85,
+          "action": "happy"
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "flower",
+          "x": 0.88,
+          "y": 0.99,
+          "s": 1.3,
+          "color": "#fcc419"
+        },
+        {
+          "what": "flower",
+          "x": 0.95,
+          "y": 0.97,
+          "s": 1.1,
+          "color": "#cc5de8"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.97,
+          "s": 0.5
+        }
+      ]
+    }
+  ],
+  "renders": {
+    "hi": {
+      "file": "kids/episodes/ep05-blue-jackal/hi/ep05-blue-jackal-hi.mp4",
+      "thumb": "kids/episodes/ep05-blue-jackal/hi/thumb.png",
+      "sheet": "kids/episodes/ep05-blue-jackal/hi/sheet.jpg",
+      "seconds": 126,
+      "status": "uploaded",
+      "url": "https://youtu.be/wjbSjPOLEL4",
+      "visibility": "public"
+    }
+  }
+}

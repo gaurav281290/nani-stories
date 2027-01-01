@@ -1,0 +1,32 @@
+{
+  "name": "bundle-sticks",
+  "title": {"hi": "लकड़ियों का गट्ठर", "en": "The Bundle of Sticks"},
+  "emoji": "🪵",
+  "type": "ईसप की कहानी",
+  "source": "Retold in our own words from Aesop's fable The Old Man and His Sons, or The Bundle of Sticks (Aesop's Fables, public domain).",
+  "intro": {"hi": "नमस्ते बच्चों! आज नानी सुनाएगी, हरिया किसान और उसके दो बेटों की कहानी।", "en": "Namaste, children! Today Nani will tell the story of Hariya the farmer and his two sons."},
+  "scenes": [
+    {"hi": "एक गाँव में हरिया किसान रहता था। उसके दो बेटे थे, रामू और गोपाल।", "en": "Hariya the farmer lived in a village. He had two sons, Ramu and Gopal.", "bg": "village", "a": [["farmer", "happy"]]},
+    {"hi": "पर रामू और गोपाल, रोज़ झगड़ते थे। मेरा! नहीं, मेरा!", "en": "But Ramu and Gopal quarrelled every day. Mine! No, mine!", "bg": "village", "a": [["ramu", "point"], ["gopal", "surprised"]], "p": ["squabble"], "zoom": true},
+    {"hi": "हरिया दुखी था। मेरे बेटे, मिलकर क्यों नहीं रहते?", "en": "Hariya was sad. Why don't my sons get along?", "bg": "village", "a": [["farmer", "sad"]]},
+    {"hi": "फिर हरिया ने सोचा: अहा! मैं उन्हें एक बात सिखाऊँगा।", "en": "Then Hariya thought: Aha! I will teach them something.", "bg": "village", "a": [["farmer", "think"]], "p": ["bulb"]},
+    {"hi": "हरिया बोला: रामू, यह एक लकड़ी लो, और इसे तोड़ो।", "en": "Hariya said: Ramu, take this one stick and break it.", "bg": "village", "a": [["farmer", "point"], ["ramu", "idle"]], "p": ["stick"]},
+    {"hi": "रामू ने लकड़ी पकड़ी, और खट! लकड़ी टूट गई। आसान!", "en": "Ramu held the stick and, snap! The stick broke. Easy!", "bg": "village", "a": [["ramu", "happy"]], "p": ["stick"], "zoom": true},
+    {"hi": "अब हरिया ने, बहुत सारी लकड़ियाँ एक साथ बाँध दीं। गोपाल, इसे तोड़ो!", "en": "Now Hariya tied many sticks together. Gopal, break this!", "bg": "village", "a": [["farmer", "point"], ["gopal", "think"]], "p": ["branches"]},
+    {"hi": "गोपाल ने ज़ोर लगाया। ऊँह! ऊँह! गट्ठर नहीं टूटा!", "en": "Gopal pushed hard. Ugh! Ugh! The bundle did not break!", "bg": "village", "a": [["gopal", "surprised"]], "p": ["branches"]},
+    {"hi": "रामू ने भी ज़ोर लगाया। ऊँह! ऊँह! फिर भी नहीं टूटा!", "en": "Ramu also pushed hard. Ugh! Ugh! It still did not break!", "bg": "village", "a": [["ramu", "think"]], "p": ["branches"]},
+    {"hi": "दोनों हैरान थे। बापू, यह गट्ठर क्यों नहीं टूटता?", "en": "Both were amazed. Father, why doesn't this bundle break?", "bg": "village", "a": [["ramu", "surprised"], ["farmer", "idle"], ["gopal", "surprised"]]},
+    {"hi": "हरिया मुस्कुराया: एक लकड़ी जल्दी टूटती है। साथ बँधी लकड़ियाँ नहीं टूटतीं।", "en": "Hariya smiled: One stick breaks easily. Sticks tied together do not break.", "bg": "village", "a": [["farmer", "happy"]], "p": ["branches"], "zoom": true},
+    {"hi": "तुम दोनों भी ऐसे ही हो। अकेले कमज़ोर, साथ में मज़बूत!", "en": "You two are just the same. Alone you are weak, together you are strong!", "bg": "village", "a": [["farmer", "point"], ["ramu", "idle"], ["gopal", "think"]]},
+    {"hi": "रामू और गोपाल बोले: माफ़ करना बापू। अब हम नहीं झगड़ेंगे।", "en": "Ramu and Gopal said: Sorry, Father. We won't quarrel any more.", "bg": "village", "a": [["ramu", "sorry"], ["gopal", "sorry"]]},
+    {"hi": "दोनों ने हाथ मिलाया। आज से हम, पक्के भाई, पक्के दोस्त!", "en": "They shook hands. From today we are true brothers and true friends!", "bg": "village", "a": [["ramu", "happy"], ["gopal", "laugh"]], "p": ["hearts"]},
+    {"hi": "अब दोनों साथ साथ, खेत में काम करते थे। हरिया बहुत खुश था!", "en": "Now the two worked together in the field. Hariya was very happy!", "bg": "field", "a": [["ramu", "walk"], ["farmer", "happy"], ["gopal", "walk"]], "say": 1}
+  ],
+  "moral": {"hi": "मिलकर रहो। साथ में हम सबसे मज़बूत हैं।", "en": "Stay together. Together we are strongest."},
+  "card": {"hi": "मिलकर रहो, मज़बूत रहो!", "en": "Together we are strong!"},
+  "describe": "रामू और गोपाल रोज़ झगड़ते हैं। फिर बापू उन्हें लकड़ियों के गट्ठर से एक प्यारी सीख देते हैं! देखो नानी की कहानी में।",
+  "tags": ["लकड़ियों का गट्ठर", "bundle of sticks story hindi", "unity is strength story", "ekta mein bal hai", "aesop fables hindi"],
+  "thumb": 9,
+  "short": {"host": "farmer", "name": {"hi": "हरिया किसान", "en": "Hariya the farmer"}, "bg": "village", "count": "basket", "upto": 4,
+            "sound": "खट खट!", "end": {"hi": "एक लकड़ी टूटी, पर गट्ठर क्यों नहीं? पूरी कहानी नानी के साथ देखो!", "en": "One stick broke, so why not the bundle? Watch the full story with Nani!"}}
+}
