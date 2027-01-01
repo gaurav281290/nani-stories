@@ -75,11 +75,12 @@ function humanVoices(texts, lang, log) {
   if (todo.length) { log(`human voice: generating ${todo.length} lines`); gen(todo); }
   // quality gate: whisper must hear (nearly) the script; otherwise retry with another seed, keep the best take
   const minScore = lang === "en" ? 0.8 : 0.6;
-  const qaFile = path.join(VOICE_CACHE, "qa.json");
-  const qa = fs.existsSync(qaFile) ? JSON.parse(fs.readFileSync(qaFile, "utf8")) : {};
+  const qaFile = path.join(VOICE_CACHE, process.env.VOICE_SHARD ? `qa-part-${process.env.VOICE_SHARD}.json` : "qa.json");
+  const qa = {}; // cloud: voice lines may be made on several computers, each leaving its own qa-part-N.json
+  for (const f of fs.readdirSync(VOICE_CACHE).filter((f) => /^qa.*\.json$/.test(f))) Object.assign(qa, JSON.parse(fs.readFileSync(path.join(VOICE_CACHE, f), "utf8")));
   texts.forEach((text, i) => {
     const key = path.basename(files[i]);
-    if (qa[key]?.score >= minScore) return;
+    if (qa[key] && (qa[key].score >= minScore || qa[key].done)) return; // done: retakes already tried (maybe on another computer)
     let best = { score: clipScore(files[i], text, lang), seed: 0 };
     for (let seed = 1; seed <= 3 && best.score < minScore; seed++) {
       const tmp = files[i].replace(/\.wav$/, `.s${seed}.wav`);
@@ -88,7 +89,7 @@ function humanVoices(texts, lang, log) {
       log(`  line ${i + 1}: retake ${seed} score ${sc.toFixed(2)} (was ${best.score.toFixed(2)})`);
       if (sc > best.score) { fs.renameSync(tmp, files[i]); best = { score: sc, seed }; } else fs.rmSync(tmp);
     }
-    qa[key] = { ...best, text };
+    qa[key] = { ...best, text, done: true };
     if (best.score < minScore) log(`  WARNING line ${i + 1} still unclear (score ${best.score.toFixed(2)}): ${text}`);
   });
   fs.writeFileSync(qaFile, JSON.stringify(qa, null, 1));
@@ -292,6 +293,15 @@ const langs = arg("--lang") ? [arg("--lang")] : ep.langs || ["hi"]; // channel i
 const still = arg("--still") != null ? Number(arg("--still")) : null;
 const engine = arg("--voice") || ep.engine || "human"; // default: Indic Parler-TTS human-like voice; "kokoro" = fast fallback
 ep.renders ||= {};
+// cloud: --voice-only I/N makes (and quality-checks) only every N-th voice line starting at I, then stops
+if (arg("--voice-only")) {
+  const [i, n] = arg("--voice-only").split("/").map(Number);
+  for (const lang of langs) {
+    const texts = ep.scenes.map((s) => s.text[lang]).filter((_, k) => k % n === i);
+    if (texts.length) humanVoices(texts, lang, (m) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${ep.slug}/${lang} part ${i}: ${m}`));
+  }
+  process.exit(0);
+}
 for (const lang of langs) {
   fs.mkdirSync(path.join(epDir, lang), { recursive: true });
   const log = (m) => { const line = `[${new Date().toISOString().slice(11, 19)}] ${ep.slug}/${lang}: ${m}`; console.log(line); fs.appendFileSync(path.join(epDir, "render.log"), line + "\n"); };
