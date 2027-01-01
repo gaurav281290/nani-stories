@@ -1,0 +1,73 @@
+name: daily story
+# One run = the next story from kids/bank/ (or an unfinished one) -> voice on 8 computers -> story + Short videos
+# -> the same automatic checks as the Mac -> a GitHub release per video. The server uploads releases to YouTube.
+on:
+  workflow_dispatch:
+concurrency: { group: daily-story, cancel-in-progress: false }
+permissions: { contents: read }
+env:
+  HF_HUB_DISABLE_TELEMETRY: "1"
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    outputs:
+      episodes: ${{ steps.next.outputs.episodes }}
+      any: ${{ steps.next.outputs.any }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: next
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: python3 kids/pipeline/cloud.py next
+      - name: remember the used story
+        if: steps.next.outputs.any == 'yes'
+        run: |
+          git config user.name "Nani's Story Garden"; git config user.email "nani@users.noreply.github.com"
+          git add kids/bank kids/episodes
+          git diff --cached --quiet || { git commit -qm "Story for $(date -u +%F): ${{ steps.next.outputs.episodes }}"; git push -q; }
+  voice:
+    needs: pick
+    if: needs.pick.outputs.any == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}" }
+    strategy:
+      matrix: { part: [0, 1, 2, 3, 4, 5, 6, 7] }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/actions/setup
+      - env: { EPISODES: "${{ needs.pick.outputs.episodes }}", PART: "${{ matrix.part }}" }
+        run: |
+          for e in $EPISODES; do
+            VOICE_SHARD=$PART node kids/studio/scripts/make_story.mjs "kids/episodes/$e/episode.json" --voice-only "$PART/8"
+          done
+      - uses: actions/upload-artifact@v4
+        with: { name: "voice-${{ matrix.part }}", path: kids/cache/voice, retention-days: 3 }
+  make:
+    needs: [pick, voice]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions: { contents: write }
+    env: { HF_TOKEN: "${{ secrets.HF_TOKEN }}", GH_TOKEN: "${{ github.token }}", EPISODES: "${{ needs.pick.outputs.episodes }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/actions/setup
+      - uses: actions/download-artifact@v4
+        with: { pattern: "voice-*", path: kids/cache/voice, merge-multiple: true }
+      - name: make the videos
+        run: |
+          for e in $EPISODES; do node kids/studio/scripts/make_story.mjs "kids/episodes/$e/episode.json"; done
+      - name: automatic checks
+        run: python3 kids/pipeline/cloud.py check $EPISODES
+      - name: hand the videos to the server uploader
+        run: python3 kids/pipeline/cloud.py release $EPISODES
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: contact-sheets
+          retention-days: 14
+          path: |
+            kids/episodes/*/hi/sheet.jpg
+            kids/episodes/*/render.log

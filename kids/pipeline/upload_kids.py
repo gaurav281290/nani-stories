@@ -21,6 +21,7 @@ import asyncio
 import csv
 import datetime as dt
 import json
+import os
 import re
 import subprocess
 import sys
@@ -55,7 +56,7 @@ def log_csv(v: dict) -> None:
 
 async def type_into(page: Page, box, text: str):
     await box.click()
-    await page.keyboard.press("Meta+A")
+    await page.keyboard.press("ControlOrMeta+A")
     await page.keyboard.press("Backspace")
     for i, line in enumerate(text.split("\n")):
         if i:
@@ -156,7 +157,7 @@ async def upload_one(page: Page, channel: str, v: dict) -> str:
 
 
 async def run(channel: str, videos: list[dict], on_done) -> None:
-    subprocess.run([str(KIDS / "pipeline/nani_chrome.sh")], check=True)
+    subprocess.run([os.environ.get("NANI_CHROME", str(KIDS / "pipeline/nani_chrome.sh"))], check=True)  # server: nani_chrome_linux.sh
     SHOTS.mkdir(parents=True, exist_ok=True)
     async with async_playwright() as p:
         browser = await p.chromium.connect_over_cdp(CDP)

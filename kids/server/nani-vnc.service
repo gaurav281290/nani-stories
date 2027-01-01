@@ -1,0 +1,9 @@
+[Unit]
+Description=VNC view of display :98 on a private unix socket (owner's YouTube sign-in via SSH tunnel). Not enabled at boot.
+Requires=nani-xvfb.service
+After=nani-xvfb.service
+
+[Service]
+User=nani
+ExecStart=/usr/bin/x11vnc -display :98 -rfbport 0 -noipv6 -localhost -unixsock /opt/nani/vnc/vnc.sock -rfbauth /opt/nani/vnc/passwd -forever -quiet
+MemoryMax=150M

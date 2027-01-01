@@ -1,0 +1,9 @@
+[Unit]
+Description=Check for new Nani videos 30 minutes after the last tick finished
+
+[Timer]
+OnBootSec=7min
+OnUnitInactiveSec=30min
+
+[Install]
+WantedBy=timers.target

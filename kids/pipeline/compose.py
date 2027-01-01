@@ -106,7 +106,7 @@ def kit():
 
 
 def next_number():
-    nums = [int(m.group(1)) for p in EPISODES.iterdir() if (m := re.match(r"(?:ep|short)(\d+)-", p.name))]
+    nums = [int(m.group(1)) for p in EPISODES.iterdir() if (m := re.match(r"(?:ep|short)(\d+)-", p.name)) and int(m.group(1)) < 900]  # 9xx = test episodes
     return max(nums, default=0) + 1
 
 

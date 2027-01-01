@@ -298,7 +298,11 @@ if (arg("--voice-only")) {
   const [i, n] = arg("--voice-only").split("/").map(Number);
   for (const lang of langs) {
     const texts = ep.scenes.map((s) => s.text[lang]).filter((_, k) => k % n === i);
-    if (texts.length) humanVoices(texts, lang, (m) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${ep.slug}/${lang} part ${i}: ${m}`));
+    // the log also goes to cache/voice/log-part-I-<slug>.txt so the render computer can add it to render.log (voice warnings count in the checks)
+    const vlog = path.join(VOICE_CACHE, `log-part-${i}-${ep.slug}.txt`);
+    fs.mkdirSync(VOICE_CACHE, { recursive: true });
+    const log = (m) => { const line = `[${new Date().toISOString().slice(11, 19)}] ${ep.slug}/${lang}: ${m}`; console.log(line); fs.appendFileSync(vlog, line + "\n"); };
+    if (texts.length) humanVoices(texts, lang, log);
   }
   process.exit(0);
 }
