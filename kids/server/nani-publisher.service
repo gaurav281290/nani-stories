@@ -15,7 +15,8 @@ Environment=XAUTHORITY=/opt/nani/state/Xauthority
 ExecStartPre=+/usr/bin/git -C /opt/nani/repo pull -q --ff-only
 ExecStart=/opt/nani/venv/bin/python kids/pipeline/cloud_publisher.py
 TimeoutStartSec=90min
-MemoryMax=700M
+MemoryHigh=850M
+MemoryMax=1100M
 MemorySwapMax=1G
 CPUQuota=100%
 Nice=10
