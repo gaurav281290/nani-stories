@@ -1,0 +1,759 @@
+{
+  "slug": "ep46-fox-goat-well",
+  "format": "long",
+  "langs": [
+    "hi"
+  ],
+  "engine": "human",
+  "title": {
+    "hi": "लोमड़ी और बकरी",
+    "en": "The Fox and the Goat"
+  },
+  "thumbTitle": {
+    "hi": "लोमड़ी और बकरी",
+    "en": "The Fox and the Goat"
+  },
+  "source": "Retold in our own words from Aesop's fable The Fox and the Goat (Aesop's Fables, public domain). Gentle version: a kind farmer helps the goat out of the well.",
+  "musicSeed": 546,
+  "thumbFrom": 7,
+  "bank": "05-fox-goat-well.json",
+  "scenes": [
+    {
+      "text": {
+        "hi": "नमस्ते बच्चों! आज नानी सुनाएगी, मीनू लोमड़ी और मुन्नी बकरी की कहानी।",
+        "en": "Namaste, children! Today Nani will tell the story of Meenu the fox and Munni the goat."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.42,
+          "action": "wave",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        },
+        {
+          "what": "rangoli",
+          "x": 0.72,
+          "y": 0.86,
+          "s": 0.8
+        }
+      ],
+      "minSec": 6
+    },
+    {
+      "text": {
+        "hi": "एक गर्म दिन, मीनू लोमड़ी को बहुत प्यास लगी।",
+        "en": "One hot day, Meenu the fox was very thirsty."
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.5,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "walk",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "उसे एक कुआँ दिखा। मीनू ने झुककर देखा: पानी!",
+        "en": "She saw a well. Meenu bent down and looked: water!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.3,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मीनू ज़्यादा झुकी, और छप! वह कुएँ में गिर गई।",
+        "en": "Meenu leaned too far, and splash! She fell into the well."
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.3,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.74,
+          "s": 1.3
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "पानी कम था, मीनू को चोट नहीं लगी। पर दीवारें ऊँची थीं। बाहर कैसे निकलूँ?",
+        "en": "The water was shallow and Meenu was not hurt. But the walls were high. How do I get out?"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.3,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तभी मुन्नी बकरी आई। मैं मैं! मुझे भी प्यास लगी है।",
+        "en": "Just then Munni the goat came. Maa, maa! I am thirsty too."
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "bleat",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मीनू ने चालाकी से सोचा: अहा! एक तरकीब!",
+        "en": "Meenu thought slyly: Aha! A trick!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.2,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "think",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मीनू बोली: मुन्नी बहन, यहाँ का पानी मीठा मीठा है! नीचे आ जाओ!",
+        "en": "Meenu said: Sister Munni, the water here is so sweet! Come down!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.2,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मुन्नी ने बिना सोचे, छलाँग लगा दी। छपाक!",
+        "en": "Without thinking, Munni jumped in. Splash!"
+      },
+      "bg": "field",
+      "mood": "hot",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "splash",
+          "x": 0.72,
+          "y": 0.74,
+          "s": 1.3
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "मीनू मुन्नी की पीठ पर चढ़ी। फुदक! और कुएँ से बाहर आ गई!",
+        "en": "Meenu climbed onto Munni's back. Hop! And she got out of the well!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.2,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "laugh",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.8,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "sad",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.5,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मीनू हँसी: हि हि! अगली बार कूदने से पहले, सोचना! और वह चली गई।",
+        "en": "Meenu laughed: Hee hee! Next time, think before you jump! And she went away."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "fox",
+          "x": 0.5,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "walk",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मुन्नी अकेली रह गई। मैं मैं! कोई मेरी मदद करो!",
+        "en": "Munni was left alone. Maa, maa! Somebody, please help me!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "sad",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ],
+      "cam": {
+        "zoom": [
+          1,
+          1.18
+        ],
+        "x": 0.3,
+        "y": 0.7
+      }
+    },
+    {
+      "text": {
+        "hi": "हरि काका किसान ने आवाज़ सुनी। अरे! कुएँ में बकरी?",
+        "en": "Uncle Hari the farmer heard her. Oh! A goat in the well?"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.3,
+          "y": 0.95,
+          "s": 1.35,
+          "action": "surprised",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "well",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "हरि काका एक लंबा तख़्ता लाए, और कुएँ में टिका दिया।",
+        "en": "Uncle Hari brought a long plank and rested it inside the well."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "farmer",
+          "x": 0.3,
+          "y": 0.95,
+          "s": 1.35,
+          "action": "point",
+          "talk": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        },
+        {
+          "what": "planks",
+          "x": 0.72,
+          "y": 0.8,
+          "s": 0.9
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मुन्नी तख़्ते पर, टप टप टप चढ़ी, और बाहर आ गई। वाह!",
+        "en": "Munni climbed up the plank, tap, tap, tap, and came out. Wow!"
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "talk": true
+        },
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.35,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "मुन्नी बोली: धन्यवाद काका! अब मैं, कूदने से पहले ज़रूर देखूँगी।",
+        "en": "Munni said: Thank you, Uncle! Now I will always look before I jump."
+      },
+      "bg": "field",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "goat",
+          "x": 0.3,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "bleat",
+          "talk": true
+        },
+        {
+          "who": "farmer",
+          "x": 0.72,
+          "y": 0.95,
+          "s": 1.35,
+          "action": "laugh",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "bush",
+          "x": 0.05,
+          "y": 0.86,
+          "s": 1.0
+        },
+        {
+          "what": "bush",
+          "x": 0.95,
+          "y": 0.86,
+          "s": 1.1
+        }
+      ]
+    },
+    {
+      "text": {
+        "hi": "तो बच्चों, हमने क्या सीखा? कूदने से पहले, अच्छी तरह देखो और सोचो।",
+        "en": "So children, what did we learn? Look and think carefully before you leap."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.55,
+          "x": 0.28,
+          "action": "idle",
+          "talk": true
+        },
+        {
+          "who": "fox",
+          "x": 0.75,
+          "y": 0.94,
+          "s": 1.3,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "card": {
+        "hi": "कूदने से पहले देखो!",
+        "en": "Look before you leap!"
+      }
+    },
+    {
+      "text": {
+        "hi": "टाटा बच्चों! नानी की अगली कहानी सुनने, ज़रूर आना।",
+        "en": "Bye bye, children! Do come back for Nani's next story."
+      },
+      "bg": "garden",
+      "mood": "day",
+      "actors": [
+        {
+          "who": "nani",
+          "y": 0.98,
+          "s": 1.5,
+          "x": 0.22,
+          "action": "wave",
+          "talk": true
+        },
+        {
+          "who": "goat",
+          "x": 0.72,
+          "y": 0.9,
+          "s": 1.4,
+          "action": "happy",
+          "flip": true
+        }
+      ],
+      "props": [
+        {
+          "what": "flower",
+          "x": 0.06,
+          "y": 0.99,
+          "s": 1.3
+        },
+        {
+          "what": "flower",
+          "x": 0.14,
+          "y": 0.98,
+          "s": 1.1,
+          "color": "#f06595"
+        }
+      ],
+      "minSec": 4
+    }
+  ]
+}
