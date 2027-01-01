@@ -33,12 +33,11 @@ runs:
       with: { path: ~/.cache/huggingface, key: hf-models-v1 }
     - uses: actions/cache@v4
       with:
-        path: |
-          studio/whisper.cpp/main
-          kids/models
-        key: whisper-small-v1
+        path: kids/models
+        key: whisper-model-small-v1
     - shell: bash
       run: |
+        # built on every computer: GitHub computers differ in processor, a copy built on one can crash on another
         if [ ! -x studio/whisper.cpp/main ]; then
           git clone -q https://github.com/ggml-org/whisper.cpp /tmp/wcpp && cd /tmp/wcpp && git checkout -q 7395c70a748753e3800b63e3422a2b558a097c80
           make -j4 main >/dev/null && mkdir -p "$GITHUB_WORKSPACE/studio/whisper.cpp" && cp main "$GITHUB_WORKSPACE/studio/whisper.cpp/main"
